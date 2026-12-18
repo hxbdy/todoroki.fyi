@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+    <link rel="icon" href="../../img/Thumbnail.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>§2 2次曲線　解答例｜6章 図形と式｜とどろき英数塾</title>
+    <meta name="description" content="新 基礎数学 改訂版（大日本図書）問題集「6章 §2 2次曲線」の途中式つき解答例。円・放物線・楕円・双曲線の方程式と、不等式の表す領域を扱います。">
+    <link rel="canonical" href="https://todoroki.fyi/kaitou/basic/ch6-s2.html">
+    <link rel="stylesheet" href="../../css/sanitize.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/tex.css">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:title" content="§2 2次曲線　解答例｜新 基礎数学 改訂版（大日本図書）">
+    <meta property="og:description" content="新 基礎数学 改訂版（大日本図書）問題集「6章 §2 2次曲線」の途中式つき解答例。円・放物線・楕円・双曲線の方程式と、不等式の表す領域を扱います。">
+    <meta property="og:image" content="../../img/Thumbnail.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="とどろき英数塾">
+    <meta property="og:url" content="https://todoroki.fyi/kaitou/basic/ch6-s2.html">
+</head>
+<body id="top" class="u-fixed-bg">
+    <div id="wrapper">
+        <header class="p-header">
+            <div class="l-inner p-header__inner">
+                <div class="p-header__logo">
+                    <a href="../../">
+                        <h1 class="p-header__ttl">とどろき英数塾</h1>
+                    </a>
+                </div>
+                <div class="p-header__menu-wrapper">
+                    <button type="button" id="js-hamburger" class="p-header__hamburger c-hamburger" aria-label="メニューを開閉する" aria-controls="global-nav" aria-expanded="false">
+                        <span class="c-hamburger__line"></span>
+                    </button>
+                    <nav id="global-nav" class="p-header__menu">
+                        <ul class="p-header__menu-list">
+                            <li class="p-header__menu-item u-bold"><a href="../../index_old.html" lang="ja">旧版へ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#basic" lang="ja">基礎数学</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#linear" lang="ja">線形代数</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#integ1" lang="ja">微分積分Ⅰ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#integ2" lang="ja">微分積分Ⅱ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#probab" lang="ja">確率統計</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#applied" lang="ja">応用数学</a></li>
+                            <li class="p-header__menu-item u-bold"><a href="../../contact.html" lang="ja">連絡先</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="p-header__sns">
+                    <a href="https://discord.com/invite/dCeU9BKnT7" target="_blank" rel="noopener noreferrer">
+                        <img src="../../img/discord-mark-black.svg" alt="" width="22" height="18">
+                        <span class="p-header__discord">高専生のDiscord</span>
+                    </a>
+                    <br>
+                    <a href="../../about.html" target="_self">
+                        <span class="p-header__discord">運営者情報</span>
+                    </a>
+                    <br>
+                    <a href="../../privacy.html" target="_self">
+                        <span class="p-header__discord">プライバシーポリシー</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main class="l-top-main">
+            <div class="header-white"></div>
+            <div class="tex-container">
+                <article class="tex-page">
+                    <div class="tex-page__head">
+                        <div class="title">§2 2次曲線　解答例</div>
+                        <p class="tex-page__meta">
+                            新 基礎数学 改訂版（大日本図書）　6章 図形と式
+                        </p>
+                        <p class="tex-page__links">
+                            問題集 381~424　／　<a href="../../math_pdf_file/basic_mathematics/Chapter6/pdf/%E7%AC%AC6%E7%AB%A0%C2%A72%202%E6%AC%A1%E6%9B%B2%E7%B7%9A_381~424.pdf" target="_blank" rel="noopener">PDF版を開く</a>　／　<a href="../../index.html#basic">一覧へもどる</a>
+                        </p>
+                    </div>
+                    <div class="tex-page__body">
+<div class="tex-heading"><strong>6章 図形と式</strong><br>
+  <strong>2　2次曲線</strong><br>
+  <strong>BASIC</strong></div><h2 class="tex-number">381 (1)</h2><div class="tex-math">\begin{align*}
+(x-2)^2 + (y-3)^2 = 5
+\end{align*}</div><h2 class="tex-number">381 (2)</h2><p class="tex-intertext">\((x-1)^2 + (y+2)^2 = r^2\) とする。点 \((3, 1)\) を通るので</p><div class="tex-math">\begin{align*}
+(3-1)^2 + (1+2)^2 &amp;= r^2 \nr
+  r^2 &amp;= 4 + 9 \nr
+  &amp;= 13
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+(x-1)^2 + (y+2)^2 &amp;= 13
+\end{align*}</div><h2 class="tex-number">381 (3)</h2><div class="tex-math">\begin{align*}
+\text{中心は } &amp;\left( \frac{2+4}{2}, \ \frac{1-3}{2} \right) = (3, -1) \nr
+  \text{半径は } &amp;\sqrt{(3-2)^2 + (-1-1)^2} = \sqrt{5} \nr
+  \therefore \ &amp;(x-3)^2 + (y+1)^2 = 5
+\end{align*}</div><h2 class="tex-number">382 (1)</h2><div class="tex-math">\begin{align*}
+x^2 + y^2 + 4x - 6y + 4 &amp;= 0 \nr
+  (x+2)^2 - 4 + (y-3)^2 - 9 + 4 &amp;= 0 \nr
+  (x+2)^2 + (y-3)^2 &amp;= 9
+\end{align*}</div><p class="tex-intertext">中心 \((-2, 3)\)，半径 \(3\)</p><h2 class="tex-number">382 (2)</h2><div class="tex-math">\begin{align*}
+3x^2 + 3y^2 - 6x - 8y &amp;= 0 \nr
+  x^2 + y^2 - 2x - \frac{8}{3}y &amp;= 0 \nr
+  (x-1)^2 - 1 + \left( y - \frac{4}{3} \right)^2 - \frac{16}{9} &amp;= 0 \nr
+  (x-1)^2 + \left( y - \frac{4}{3} \right)^2 &amp;= \frac{25}{9}
+\end{align*}</div><p class="tex-intertext">中心 \(\left( 1, \frac{4}{3} \right)\)，半径 \(\frac{5}{3}\)</p><h2 class="tex-number">383</h2><p class="tex-intertext">\(x^2 + y^2 + mx + ny + l = 0\) とすると，\((1, 2), (-2, -1), (3, 0)\) を通るので</p><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    1 + 4 + m + 2n + l = 0 \quad \text{①} \\
+    4 + 1 - 2m - n + l = 0 \quad \text{②} \\
+    9 + 3m + l = 0 \quad \text{③}
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">①\(+\)②\(\times 2\) より</p><div class="tex-math">\begin{align*}
+&amp;15 - 3m + 3l = 0 \quad \cdots \text{④}
+\end{align*}</div><p class="tex-intertext">③\(+\)④ より</p><div class="tex-math">\begin{align*}
+&amp;24 + 4l = 0 \nr
+  &amp;l = -6
+\end{align*}</div><p class="tex-intertext">④より \(5 - m + l = 0\) なので</p><div class="tex-math">\begin{align*}
+&amp;m = -1
+\end{align*}</div><p class="tex-intertext">②より \(n = 5 - 2m + l\) なので</p><div class="tex-math">\begin{align*}
+&amp;n = 1
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+&amp;x^2 + y^2 - x + y - 6 = 0 \nr
+  &amp;\left( x - \frac{1}{2} \right)^2 - \frac{1}{4} \ret + \left( y + \frac{1}{2} \right)^2 - \frac{1}{4} - 6 = 0 \nr
+  &amp;\left( x - \frac{1}{2} \right)^2 + \left( y + \frac{1}{2} \right)^2 = \frac{13}{2}
+\end{align*}</div><p class="tex-intertext">中心 \(\left( \frac{1}{2}, -\frac{1}{2} \right)\)，半径 \(\sqrt{\frac{13}{2}}\)</p><h2 class="tex-number">384</h2><p class="tex-intertext">\(\mathrm{P}(x, y)\) とする。\(\mathrm{AP}^2 + \mathrm{BP}^2 = 13\) より</p><div class="tex-math">\begin{align*}
+&amp;(x-3)^2 + (y-4)^2 \ret + (x+1)^2 + (y-1)^2 = 13 \nr
+  &amp;x^2 - 6x + 9 + y^2 - 8y + 16 \nr
+  &amp;\quad + x^2 + 2x + 1 + y^2 - 2y + 1 = 13 \nr
+  &amp;2x^2 - 4x + 2y^2 - 10y + 14 = 0 \nr
+  &amp;x^2 - 2x + y^2 - 5y + 7 = 0 \nr
+  &amp;(x-1)^2 - 1 + \left( y - \frac{5}{2} \right)^2 \ret - \frac{25}{4} + 7 = 0 \nr
+  &amp;(x-1)^2 + \left( y - \frac{5}{2} \right)^2 = \frac{1}{4}
+\end{align*}</div><p class="tex-intertext">求める軌跡は 円 \((x-1)^2 + \left( y - \frac{5}{2} \right)^2 = \frac{1}{4}\)</p><h2 class="tex-number">385</h2><div class="tex-math">\begin{align*}
+&amp;\frac{x^2}{9} + \frac{y^2}{25} = 1 \nr
+  \text{焦点 } &amp;\left( 0, \ \pm \sqrt{25 - 9} \right) \nr
+  &amp;(0, \ \pm 4)
+\end{align*}</div><h2 class="tex-number">386 (1)</h2><div class="tex-math">\begin{align*}
+&amp;\frac{x^2}{4} + y^2 = 1 \nr
+  \text{長軸 } &amp;2\sqrt{4} = 4, \quad \text{短軸 } 2 \times 1 = 2 \nr
+  \text{焦点 } &amp;\left( \pm \sqrt{4 - 1}, \ 0 \right) \nr
+  &amp;\left( \pm \sqrt{3}, \ 0 \right)
+\end{align*}</div><h2 class="tex-number">386 (2)</h2><div class="tex-math">\begin{align*}
+&amp;4x^2 + 3y^2 = 12 \nr
+  &amp;\frac{x^2}{3} + \frac{y^2}{4} = 1 \nr
+  \text{長軸 } &amp;2\sqrt{4} = 4, \quad \text{短軸 } 2\sqrt{3} \nr
+  \text{焦点 } &amp;\left( 0, \ \pm \sqrt{4 - 3} \right) \nr
+  &amp;(0, \ \pm 1)
+\end{align*}</div><h2 class="tex-number">387</h2><p class="tex-intertext">\(\frac{x^2}{5^2} + \frac{y^2}{b^2} = 1 \ (b^2 &lt; 25)\) とおける。焦点の座標から</p><div class="tex-math">\begin{align*}
+3 &amp;= \sqrt{5^2 - b^2} \nr
+  b^2 &amp;= 4^2
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+\frac{x^2}{25} + \frac{y^2}{16} &amp;= 1
+\end{align*}</div><h2 class="tex-number">388</h2><p class="tex-intertext">\(\frac{x^2}{2^2} + \frac{y^2}{b^2} = 1 \ (b^2 &gt; 4)\) とおける。焦点の座標から</p><div class="tex-math">\begin{align*}
+\sqrt{b^2 - 2^2} &amp;= 1 \nr
+  b^2 &amp;= 5
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+\frac{x^2}{4} + \frac{y^2}{5} &amp;= 1
+\end{align*}</div><h2 class="tex-number">389 (1)</h2><div class="tex-math">\begin{align*}
+&amp;\frac{x^2}{4} - \frac{y^2}{12} = 1 \nr
+  \text{焦点 } &amp;\left( \pm \sqrt{4 + 12}, \ 0 \right) \nr
+  &amp;(\pm 4, \ 0) \nr
+  \text{漸近線 } &amp;y = \pm \frac{\sqrt{12}}{2} x \nr
+  &amp;y = \pm \sqrt{3} x
+\end{align*}</div><h2 class="tex-number">389 (2)</h2><div class="tex-math">\begin{align*}
+&amp;x^2 - 4y^2 = 4 \nr
+  &amp;\frac{x^2}{4} - y^2 = 1 \nr
+  \text{焦点 } &amp;\left( \pm \sqrt{4 + 1}, \ 0 \right) \nr
+  &amp;\left( \pm \sqrt{5}, \ 0 \right) \nr
+  \text{漸近線 } &amp;y = \pm \frac{1}{2} x
+\end{align*}</div><h2 class="tex-number">390</h2><p class="tex-intertext">\(x^2 - \frac{y^2}{b^2} = 1\) とおける。焦点の座標から</p><div class="tex-math">\begin{align*}
+3 &amp;= \sqrt{1 + b^2} \nr
+  b^2 &amp;= 8
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+x^2 - \frac{y^2}{8} &amp;= 1 \nr
+  \text{漸近線 } y &amp;= \pm 2\sqrt{2} x
+\end{align*}</div><h2 class="tex-number">391</h2><div class="tex-math">\begin{align*}
+&amp;\frac{x^2}{4} - \frac{y^2}{9} = -1 \nr
+  \text{焦点 } &amp;\left( 0, \ \pm \sqrt{4 + 9} \right) \nr
+  &amp;\left( 0, \ \pm \sqrt{13} \right) \nr
+  \text{漸近線 } &amp;y = \pm \frac{3}{2} x
+\end{align*}</div><h2 class="tex-number">392</h2><div class="tex-math">\begin{align*}
+y^2 = -4x
+\end{align*}</div><h2 class="tex-number">393 (1)</h2><div class="tex-math">\begin{align*}
+y^2 &amp;= 3x \nr
+  &amp;= 4 \cdot \frac{3}{4} x
+\end{align*}</div><p class="tex-intertext">焦点 \(\left( \frac{3}{4}, 0 \right)\)，準線 \(x = -\frac{3}{4}\)</p><h2 class="tex-number">393 (2)</h2><div class="tex-math">\begin{align*}
+y^2 &amp;= -x \nr
+  &amp;= 4 \cdot \left( -\frac{1}{4} \right) x
+\end{align*}</div><p class="tex-intertext">焦点 \(\left( -\frac{1}{4}, 0 \right)\)，準線 \(x = \frac{1}{4}\)</p><h2 class="tex-number">393 (3)</h2><div class="tex-math">\begin{align*}
+x^2 &amp;= -2y \nr
+  &amp;= 4 \cdot \left( -\frac{1}{2} \right) y
+\end{align*}</div><p class="tex-intertext">焦点 \(\left( 0, -\frac{1}{2} \right)\)，準線 \(y = \frac{1}{2}\)</p><h2 class="tex-number">393 (4)</h2><div class="tex-math">\begin{align*}
+3x^2 - 2y &amp;= 0 \nr
+  x^2 &amp;= 4 \cdot \frac{1}{6} y
+\end{align*}</div><p class="tex-intertext">焦点 \(\left( 0, \frac{1}{6} \right)\)，準線 \(y = -\frac{1}{6}\)</p><h2 class="tex-number">394</h2><p class="tex-intertext">交点の \(x\) 座標は \(x^2 = 2(x + k)\) の解</p><div class="tex-math">\begin{align*}
+x^2 - 2x - 2k &amp;= 0
+\end{align*}</div><p class="tex-intertext">判別式を \(D\) とすると，接するとき</p><div class="tex-math">\begin{align*}
+\frac{D}{4} &amp;= 1 + 2k = 0 \nr
+  k &amp;= -\frac{1}{2}
+\end{align*}</div><h2 class="tex-number">395</h2><p class="tex-intertext">接線を \(y = -x + b\) とする（\(b\)：定数）。楕円との交点の \(x\) 座標は</p><div class="tex-math">\begin{align*}
+\frac{x^2}{2} + \frac{(-x+b)^2}{4} &amp;= 1
+\end{align*}</div><p class="tex-intertext">の解。</p><div class="tex-math">\begin{align*}
+2x^2 + x^2 - 2bx + b^2 &amp;= 4 \nr
+  3x^2 - 2bx + b^2 - 4 &amp;= 0
+\end{align*}</div><p class="tex-intertext">判別式を \(D\) とすると，接するとき</p><div class="tex-math">\begin{align*}
+\frac{D}{4} &amp;= b^2 - 3(b^2 - 4) \nr
+  &amp;= -2b^2 + 12 = 0 \nr
+  b^2 &amp;= 6 \nr
+  b &amp;= \pm \sqrt{6}
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+y &amp;= -x \pm \sqrt{6}
+\end{align*}</div><h2 class="tex-number">396 (1)</h2><div class="tex-math">\begin{align*}
+2x + 3y = 13
+\end{align*}</div><h2 class="tex-number">396 (2)</h2><div class="tex-math">\begin{align*}
+3x - 2y = 13
+\end{align*}</div><h2 class="tex-number">396 (3)</h2><div class="tex-math">\begin{align*}
+\sqrt{13} x + 0 \cdot y &amp;= 13 \nr
+  x &amp;= \sqrt{13}
+\end{align*}</div><h2 class="tex-number">397</h2><p class="tex-intertext">内接円の中心を \(\mathrm{I}\) とすると（内接円の半径 \(r = \sqrt{3}\)）</p><div class="tex-math">\begin{align*}
+&amp;\triangle \mathrm{ABC} \ret = \triangle \mathrm{ABI} + \triangle \mathrm{BCI} + \triangle \mathrm{CAI} \nr
+  &amp;15\sqrt{3} = \frac{1}{2} \cdot \mathrm{AB} \cdot \sqrt{3} \ret + \frac{1}{2} \cdot 10 \cdot \sqrt{3} + \frac{1}{2} \cdot 14 \cdot \sqrt{3} \nr
+  &amp;30 = \mathrm{AB} + 10 + 14 \nr
+  &amp;\mathrm{AB} = 6
+\end{align*}</div><h2 class="tex-number">398</h2><div class="tex-math">\begin{align*}
+\frac{1}{2}(5 + 6 + 7) &amp;= 9 \nr
+  S &amp;= \sqrt{9 \cdot (9-5)(9-6)(9-7)} \nr
+  &amp;= 3\sqrt{4 \cdot 3 \cdot 2} \nr
+  &amp;= 6\sqrt{6} \nr
+  S &amp;= \frac{r}{2} \cdot (5 + 6 + 7) \nr
+  6\sqrt{6} &amp;= 9r \nr
+  r &amp;= \frac{2}{3}\sqrt{6}
+\end{align*}</div><h2 class="tex-number">399 (1)</h2><div class="tex-math">\begin{align*}
+&amp;y &gt; 2x + 1
+\end{align*}</div><p class="tex-intertext">直線 \(y = 2x + 1\) の上側の部分。境界線を除く。</p><h2 class="tex-number">399 (2)</h2><div class="tex-math">\begin{align*}
+5x + 4y &amp;\leqq 6 \nr
+  y &amp;\leqq -\frac{5}{4} x + \frac{3}{2}
+\end{align*}</div><p class="tex-intertext">直線 \(y = -\frac{5}{4} x + \frac{3}{2}\) の下側の部分。境界線を含む。</p><h2 class="tex-number">399 (3)</h2><div class="tex-math">\begin{align*}
+&amp;y &lt; (x-1)^2
+\end{align*}</div><p class="tex-intertext">放物線 \(y = (x-1)^2\) の下側の部分。境界線を除く。</p><h2 class="tex-number">399 (4)</h2><div class="tex-math">\begin{align*}
+x^2 + 2x + y - 1 &amp;\leqq 0 \nr
+  (x+1)^2 - 1 + y - 1 &amp;\leqq 0 \nr
+  y &amp;\leqq -(x+1)^2 + 2
+\end{align*}</div><p class="tex-intertext">放物線 \(y = -(x+1)^2 + 2\) の下側の部分。境界線を含む。</p><h2 class="tex-number">400 (1)</h2><div class="tex-math">\begin{align*}
+&amp;x^2 + y^2 \leqq 25
+\end{align*}</div><p class="tex-intertext">円 \(x^2 + y^2 = 25\) の内部。境界線を含む。</p><h2 class="tex-number">400 (2)</h2><div class="tex-math">\begin{align*}
+&amp;(x-1)^2 + (y-1)^2 &gt; 4
+\end{align*}</div><p class="tex-intertext">円 \((x-1)^2 + (y-1)^2 = 4\) の外部。境界線を除く。</p><h2 class="tex-number">400 (3)</h2><div class="tex-math">\begin{align*}
+x^2 + 4y^2 &amp;&gt; 4 \nr
+  \frac{x^2}{4} + y^2 &amp;&gt; 1
+\end{align*}</div><p class="tex-intertext">楕円 \(\frac{x^2}{4} + y^2 = 1\) の外部。境界線を除く。</p><h2 class="tex-number">401 (1)</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    x - y + 3 &gt; 0 \\
+    x^2 + y^2 &lt; 9
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">直線 \(y = x + 3\) の下側（\(y &lt; x + 3\)）かつ円 \(x^2 + y^2 = 9\) の内部。境界線を除く。</p><h2 class="tex-number">401 (2)</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    x^2 + y^2 \geqq 4 \\
+    x^2 + 9y^2 \leqq 9
+  \end{cases} \nr
+  &amp;\begin{cases}
+    x^2 + y^2 \geqq 4 \\
+    \frac{x^2}{9} + y^2 \leqq 1
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">円 \(x^2 + y^2 = 4\) の外部かつ楕円 \(\frac{x^2}{9} + y^2 = 1\) の内部。境界線を含む。</p><h2 class="tex-number">402 (1)</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    x^2 + y^2 &gt; 4 \\
+    y &lt; 0
+  \end{cases}
+\end{align*}</div><h2 class="tex-number">402 (2)</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    y &gt; -x + 1 \\
+    y &lt; x - 1
+  \end{cases}
+\end{align*}</div><h2 class="tex-number">403 (1)</h2><p class="tex-intertext">\((x, y)\) の存在領域は，\(y \leqq -\frac{3}{2}x + 3\)，\(y \leqq -\frac{2}{5}x + 2\)，\(x \geqq 0\)，\(y \geqq 0\) を満たす部分で，4点 \((0, 0)\)，\((2, 0)\)，\(\left( \frac{10}{11}, \frac{18}{11} \right)\)，\((0, 2)\) を頂点とする四角形の周および内部である。</p><p class="tex-intertext">\(x + y = k\) とすると \(y = -x + k\) は傾き \(-1\)，\(y\) 切片 \(k\) の直線を表す。</p><p class="tex-intertext">傾き \(-\frac{3}{2} &lt; -1 &lt; -\frac{2}{5}\) なので，\(\left( \frac{10}{11}, \frac{18}{11} \right)\) を通るとき \(y\) 切片は最大となる。</p><div class="tex-math">\begin{align*}
+\therefore \ \text{最大値は } &amp;\frac{28}{11}
+\end{align*}</div><h2 class="tex-number">403 (2)</h2><p class="tex-intertext">\(x - y = k\) とすると \(y = x - k\) は傾き \(1\)，\(y\) 切片 \(-k\) の直線を表す。</p><p class="tex-intertext">図より，\((2, 0)\) を通るとき \(y\) 切片は最小となる。</p><div class="tex-math">\begin{align*}
+\therefore \ \text{最大値は } &amp;2
+\end{align*}</div><hr class="tex-pagebreak"><div class="tex-heading"><strong>CHECK</strong></div><h2 class="tex-number">404 (1)</h2><div class="tex-math">\begin{align*}
+(x-2)^2 + (y+1)^2 = 9
+\end{align*}</div><h2 class="tex-number">404 (2)</h2><p class="tex-intertext">\(x^2 + y^2 + mx + ny + l = 0\) とすると，\((1, 2), (2, 2), (1, 3)\) を通るので</p><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    1 + 4 + m + 2n + l = 0 \quad \text{①} \\
+    4 + 4 + 2m + 2n + l = 0 \quad \text{②} \\
+    1 + 9 + m + 3n + l = 0 \quad \text{③}
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">②\(-\)①より</p><div class="tex-math">\begin{align*}
+&amp;m = -3
+\end{align*}</div><p class="tex-intertext">③\(-\)①より</p><div class="tex-math">\begin{align*}
+&amp;n = -5
+\end{align*}</div><p class="tex-intertext">①に代入して</p><div class="tex-math">\begin{align*}
+&amp;5 - 3 - 10 + l = 0 \nr
+  &amp;l = 8
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+&amp;x^2 + y^2 - 3x - 5y + 8 = 0
+\end{align*}</div><h2 class="tex-number">405</h2><div class="tex-math">\begin{align*}
+x^2 + y^2 - 4x + 6y - 12 &amp;= 0 \nr
+  (x-2)^2 - 4 + (y+3)^2 - 9 - 12 &amp;= 0 \nr
+  (x-2)^2 + (y+3)^2 &amp;= 25
+\end{align*}</div><p class="tex-intertext">中心 \((2, -3)\)，半径 \(5\)</p><h2 class="tex-number">406</h2><p class="tex-intertext">\(\mathrm{A}(-2, 3)\)，\(\mathrm{B}(6, -5)\)，\(\mathrm{AP} : \mathrm{BP} = 1 : 3\) とする。\(\mathrm{P}(x, y)\) とすると</p><div class="tex-math">\begin{align*}
+&amp;\mathrm{AP}^2 : \mathrm{BP}^2 = 1 : 9 \nr
+  &amp;9\mathrm{AP}^2 = \mathrm{BP}^2 \nr
+  &amp;9\{ (x+2)^2 + (y-3)^2 \} = (x-6)^2 + (y+5)^2 \nr
+  &amp;9(x^2 + 4x + 4 + y^2 - 6y + 9) \nr
+  &amp;\quad = x^2 - 12x + 36 + y^2 + 10y + 25 \nr
+  &amp;8x^2 + 48x + 8y^2 - 64y = 61 - 9 \times 13 \nr
+  &amp;x^2 + 6x + y^2 - 8y = -7 \nr
+  &amp;(x+3)^2 - 9 + (y-4)^2 - 16 = -7 \nr
+  &amp;(x+3)^2 + (y-4)^2 = 18
+\end{align*}</div><p class="tex-intertext">求める軌跡は 中心 \((-3, 4)\)，半径 \(3\sqrt{2}\) の円</p><h2 class="tex-number">407</h2><p class="tex-intertext">\(\frac{x^2}{16} + \frac{y^2}{b^2} = 1 \ (b^2 &lt; 16)\) とする。</p><div class="tex-math">\begin{align*}
+\sqrt{3} &amp;= \sqrt{16 - b^2} \nr
+  b^2 &amp;= 13
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+\frac{x^2}{16} + \frac{y^2}{13} &amp;= 1
+\end{align*}</div><h2 class="tex-number">408</h2><div class="tex-math">\begin{align*}
+\text{焦点 } &amp;\left( \pm \sqrt{15 - 7}, \ 0 \right) \nr
+  &amp;\left( \pm 2\sqrt{2}, \ 0 \right) \nr
+  \text{長軸 } &amp;2\sqrt{15}, \quad \text{短軸 } 2\sqrt{7}
+\end{align*}</div><h2 class="tex-number">409</h2><div class="tex-math">\begin{align*}
+\text{焦点 } &amp;\left( \pm \sqrt{4 + 8}, \ 0 \right) \nr
+  &amp;\left( \pm 2\sqrt{3}, \ 0 \right) \nr
+  \text{漸近線 } &amp;y = \pm \frac{2\sqrt{2}}{2} x \nr
+  &amp;y = \pm \sqrt{2} x
+\end{align*}</div><h2 class="tex-number">410</h2><p class="tex-intertext">\(a : b = 1 : 3\) より \(b = 3a\)。\((0, 1)\) を通るので，\(\frac{x^2}{a^2} - \frac{y^2}{9a^2} = -1\) とおける。</p><div class="tex-math">\begin{align*}
+0 - \frac{1}{9a^2} &amp;= -1 \nr
+  a^2 &amp;= \frac{1}{9} \nr
+  \therefore \ 9x^2 - y^2 &amp;= -1 \nr
+  \text{焦点 } &amp;\left( 0, \ \pm \sqrt{\frac{1}{9} + 1} \right) \nr
+  &amp;\left( 0, \ \pm \frac{\sqrt{10}}{3} \right)
+\end{align*}</div><h2 class="tex-number">411</h2><div class="tex-math">\begin{align*}
+y^2 &amp;= 4 \cdot \frac{1}{4} x
+\end{align*}</div><p class="tex-intertext">準線 \(x = -\frac{1}{4}\)，焦点 \(\left( \frac{1}{4}, 0 \right)\)</p><h2 class="tex-number">412</h2><div class="tex-math">\begin{align*}
+x^2 &amp;= 4 \cdot 3y \nr
+  x^2 &amp;= 12y
+\end{align*}</div><h2 class="tex-number">413</h2><p class="tex-intertext">焦点 \((4, 0)\)，軸 \(y = 0\)。焦点を通り軸に垂直な直線は \(x = 4\)。</p><p class="tex-intertext">\(\therefore\) A, B は</p><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    y^2 = 16x \\
+    x = 4
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">の解。</p><div class="tex-math">\begin{align*}
+(x, y) &amp;= (4, \pm 8) \nr
+  \mathrm{AB} &amp;= 16
+\end{align*}</div><h2 class="tex-number">414</h2><p class="tex-intertext">\(y = 3x + b\) とする（\(b\)：定数）。\(y^2 = 8x\) との交点の \(x\) 座標は</p><div class="tex-math">\begin{align*}
+(3x + b)^2 &amp;= 8x \nr
+  9x^2 + 6bx + b^2 - 8x &amp;= 0 \nr
+  9x^2 + 2(3b - 4)x + b^2 &amp;= 0
+\end{align*}</div><p class="tex-intertext">の解。判別式を \(D\) とすると，接線となるとき</p><div class="tex-math">\begin{align*}
+\frac{D}{4} &amp;= (3b - 4)^2 - 9b^2 \nr
+  &amp;= 9b^2 - 24b + 16 - 9b^2 \nr
+  &amp;= -24b + 16 = 0 \nr
+  b &amp;= \frac{2}{3}
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+y &amp;= 3x + \frac{2}{3}
+\end{align*}</div><h2 class="tex-number">415</h2><p class="tex-intertext">接線の方程式は</p><div class="tex-math">\begin{align*}
+2x + y &amp;= 5 \nr
+  y &amp;= -2x + 5
+\end{align*}</div><h2 class="tex-number">416 (1)</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    x &lt; 0 \\
+    y &gt; 0 \\
+    y &lt; x + 2
+  \end{cases}
+\end{align*}</div><h2 class="tex-number">416 (2)</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    x^2 + y^2 &lt; 9 \\
+    y &gt; -x - 3
+  \end{cases}
+\end{align*}</div><h2 class="tex-number">416 (3)</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    y &gt; \frac{1}{2} x^2 \\
+    \frac{x^2}{9} + \frac{y^2}{4} &lt; 1
+  \end{cases}
+\end{align*}</div><h2 class="tex-number">417</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    x + 3y - 6 \leqq 0 \\
+    2x + y - 8 \leqq 0 \\
+    x \geqq 0 \\
+    y \geqq 0
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">2直線 \(x + 3y - 6 = 0\)，\(2x + y - 8 = 0\) の交点は \(5y - 4 = 0\) より \(y = \frac{4}{5}\)，よって \(\left( \frac{18}{5}, \frac{4}{5} \right)\)。</p><p class="tex-intertext">領域は4点 \((0, 0)\)，\((4, 0)\)，\(\left( \frac{18}{5}, \frac{4}{5} \right)\)，\((0, 2)\) を頂点とする四角形の周および内部である。</p><p class="tex-intertext">\(x + y = k\) とすると，\(y = -x + k\) は傾き \(-1\)，\(y\) 切片 \(k\) の直線を表す。</p><p class="tex-intertext">傾き \(-2 &lt; -1 &lt; -\frac{1}{3}\) なので，\(\left( \frac{18}{5}, \frac{4}{5} \right)\) を通るとき \(y\) 切片は最大となり，\((0, 0)\) を通るとき最小となる。</p><p class="tex-intertext">\(\therefore\) \((x, y) = (0, 0)\) で最小値 \(0\)，\(\left( \frac{18}{5}, \frac{4}{5} \right)\) で最大値 \(\frac{22}{5}\) をとる。</p><hr class="tex-pagebreak"><div class="tex-heading"><strong>STEP UP</strong></div><h2 class="tex-number">418 (1)</h2><p class="tex-intertext">交点の \(x\) 座標は</p><div class="tex-math">\begin{align*}
+(x-3)^2 + (x+3-4)^2 &amp;= 4
+\end{align*}</div><p class="tex-intertext">の解。</p><div class="tex-math">\begin{align*}
+x^2 - 6x + 9 + x^2 - 2x + 1 &amp;= 4 \nr
+  2x^2 - 8x + 6 &amp;= 0 \nr
+  x^2 - 4x + 3 &amp;= 0 \nr
+  (x-3)(x-1) &amp;= 0 \nr
+  x &amp;= 1, \ 3 \nr
+  (x, y) &amp;= (1, 4), \ (3, 6)
+\end{align*}</div><p class="tex-intertext">2点間の距離は</p><div class="tex-math">\begin{align*}
+\sqrt{(3-1)^2 + (6-4)^2} &amp;= \sqrt{4 + 4} \nr
+  &amp;= 2\sqrt{2}
+\end{align*}</div><h2 class="tex-number">418 (2)</h2><p class="tex-intertext">2点の中点は \((2, 5)\)，(1) より半径は \(\sqrt{2}\)</p><div class="tex-math">\begin{align*}
+(x-2)^2 + (y-5)^2 &amp;= 2
+\end{align*}</div><h2 class="tex-number">419 (1)</h2><p class="tex-intertext">接線を \(y = mx + 3\) または \(x = 0\) とする（\(m\)：定数）。</p><p class="tex-intertext">\(x = 0\) は接線でない。\(\therefore\) \(y = mx + 3\)</p><p class="tex-intertext">円との交点の \(x\) 座標は</p><div class="tex-math">\begin{align*}
+x^2 + (mx + 3)^2 &amp;= 5 \nr
+  (m^2 + 1)x^2 + 6mx + 4 &amp;= 0 \quad \cdots \text{①}
+\end{align*}</div><p class="tex-intertext">の解。判別式を \(D\) とすると，接するとき</p><div class="tex-math">\begin{align*}
+\frac{D}{4} &amp;= 9m^2 - 4(m^2 + 1) \nr
+  &amp;= 5m^2 - 4 = 0 \nr
+  m &amp;= \pm \frac{2}{\sqrt{5}} \nr
+  y &amp;= \pm \frac{2}{\sqrt{5}} x + 3
+\end{align*}</div><p class="tex-intertext">このとき ①は</p><div class="tex-math">\begin{align*}
+\frac{9}{5} x^2 \pm \frac{12}{\sqrt{5}} x + 4 &amp;= 0 \nr
+  \left( \frac{3}{\sqrt{5}} x \pm 2 \right)^2 &amp;= 0 \nr
+  x &amp;= \mp \frac{2}{3}\sqrt{5} \nr
+  y &amp;= -\frac{4}{3} + 3 = \frac{5}{3} \nr
+  \text{接点 } &amp;\left( \mp \frac{2}{3}\sqrt{5}, \ \frac{5}{3} \right)
+\end{align*}</div><p class="tex-intertext">（複号同順）</p><h2 class="tex-number">419 (2)</h2><p class="tex-intertext">\(x = 0\) は接線でない。\(\therefore\) \(y = mx + 3\)</p><p class="tex-intertext">楕円との交点の \(x\) 座標は</p><div class="tex-math">\begin{align*}
+&amp;\frac{x^2}{2} + \frac{1}{3}(mx + 3)^2 = 1 \nr
+  &amp;3x^2 + 2(m^2x^2 + 6mx + 9) = 6 \nr
+  &amp;(2m^2 + 3)x^2 + 12mx + 12 = 0 \quad \cdots \text{①}
+\end{align*}</div><p class="tex-intertext">の解。判別式を \(D\) とすると，接するとき</p><div class="tex-math">\begin{align*}
+&amp;\frac{D}{4} = 36m^2 - 12(2m^2 + 3) \nr
+  &amp;\phantom{\frac{D}{4}} = 12m^2 - 36 = 0 \nr
+  &amp;m^2 = 3 \nr
+  &amp;m = \pm \sqrt{3} \nr
+  &amp;y = \pm \sqrt{3} x + 3
+\end{align*}</div><p class="tex-intertext">このとき ①は</p><div class="tex-math">\begin{align*}
+&amp;9x^2 \pm 12\sqrt{3} x + 12 = 0 \nr
+  &amp;3x^2 \pm 4\sqrt{3} x + 4 = 0 \nr
+  &amp;\left( \sqrt{3} x \pm 2 \right)^2 = 0 \nr
+  &amp;x = \mp \frac{2}{\sqrt{3}} \nr
+  &amp;y = -2 + 3 = 1 \nr
+  &amp;\text{接点 } \left( \mp \frac{2}{\sqrt{3}}, \ 1 \right)
+\end{align*}</div><p class="tex-intertext">（複号同順）</p><h2 class="tex-number">419 (3)</h2><p class="tex-intertext">i) \(x = 0\) は接線。このとき接点 \((0, 0)\)</p><p class="tex-intertext">ii) \(y = mx + 3\) のとき，放物線との交点の \(x\) 座標は</p><div class="tex-math">\begin{align*}
+(mx + 3)^2 &amp;= 2x \nr
+  m^2x^2 + 2(3m - 1)x + 9 &amp;= 0 \quad \cdots \text{①}
+\end{align*}</div><p class="tex-intertext">の解。判別式を \(D\) とすると，接するとき</p><div class="tex-math">\begin{align*}
+\frac{D}{4} &amp;= (3m - 1)^2 - 9m^2 \nr
+  &amp;= -6m + 1 = 0 \nr
+  m &amp;= \frac{1}{6} \nr
+  \therefore \ y &amp;= \frac{1}{6} x + 3
+\end{align*}</div><p class="tex-intertext">このとき ①は</p><div class="tex-math">\begin{align*}
+\frac{1}{36} x^2 - x + 9 &amp;= 0 \nr
+  \left( \frac{1}{6} x - 3 \right)^2 &amp;= 0 \nr
+  x &amp;= 18 \nr
+  \text{接点 } &amp;(18, \ 6)
+\end{align*}</div><h2 class="tex-number">420 (1)</h2><div class="tex-math">\begin{align*}
+&amp;(x + 2y)(3x - y - 2) &lt; 0 \nr
+  \Longleftrightarrow \ &amp;\begin{cases}
+    x + 2y &lt; 0 \\
+    3x - y - 2 &gt; 0
+  \end{cases} \nr
+  &amp;\text{または} \nr
+  &amp;\begin{cases}
+    x + 2y &gt; 0 \\
+    3x - y - 2 &lt; 0
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">2直線 \(y = -\frac{1}{2}x\)，\(y = 3x - 2\) で分けられた部分のうち，上の連立不等式を満たす部分。境界線を除く。</p><h2 class="tex-number">420 (2)</h2><div class="tex-math">\begin{align*}
+&amp;(x^2 - y)(x - y + 2) \geqq 0 \nr
+  \Longleftrightarrow \ &amp;\begin{cases}
+    x^2 - y \geqq 0 \\
+    x - y + 2 \geqq 0
+  \end{cases} \nr
+  &amp;\text{または} \nr
+  &amp;\begin{cases}
+    x^2 - y \leqq 0 \\
+    x - y + 2 \leqq 0
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">放物線 \(y = x^2\) と直線 \(y = x + 2\) で分けられた部分のうち，上の連立不等式を満たす部分。境界線を含む。</p><h2 class="tex-number">421 (1)</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    y \geqq x^2 \\
+    y \leqq x + 12
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">\(x^2 = x + 12\) より \((x-4)(x+3) = 0\) なので，放物線と直線の交点は \((-3, 9)\)，\((4, 16)\)。</p><p class="tex-intertext">\(y - 2x = k\) とすると，\(y = 2x + k\) は傾き \(2\)，\(y\) 切片 \(k\) の直線を表す。</p><p class="tex-intertext">\(\therefore\) \((-3, 9)\) を通るとき \(y\) 切片は最大。</p><p class="tex-intertext">また，\(-3 \leqq x \leqq 4\) で放物線に接するとき \(y\) 切片は最小。</p><p class="tex-intertext">\(y = x^2\) と \(y = 2x + k\) の交点の \(x\) 座標は</p><div class="tex-math">\begin{align*}
+x^2 &amp;= 2x + k \nr
+  x^2 - 2x - k &amp;= 0
+\end{align*}</div><p class="tex-intertext">判別式を \(D\) とすると</p><div class="tex-math">\begin{align*}
+\frac{D}{4} &amp;= 1 + k = 0 \nr
+  k &amp;= -1
+\end{align*}</div><p class="tex-intertext">このとき</p><div class="tex-math">\begin{align*}
+x^2 - 2x + 1 &amp;= 0 \nr
+  x = 1, &amp;\quad y = 1
+\end{align*}</div><p class="tex-intertext">\(\therefore\) \((x, y) = (-3, 9)\) で最大値 \(15\)，\((1, 1)\) で最小値 \(-1\) をとる。</p><div class="tex-math">\begin{align*}
+-1 \leqq &amp;k \leqq 15
+\end{align*}</div><h2 class="tex-number">421 (2)</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    9x^2 + 4y^2 \leqq 36 \\
+    3x \leqq 2y + 6 \\
+    x \geqq 0
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">楕円 \(\frac{x^2}{4} + \frac{y^2}{9} = 1\) の内部のうち，直線 \(y = \frac{3}{2}x - 3\) の上側で \(x \geqq 0\) の部分（境界線を含む）。</p><p class="tex-intertext">\(y = 2x + k\) は傾き \(2\) の直線なので</p><p class="tex-intertext">\((0, 3)\) を通るとき \(y\) 切片は最大で \(3\)，</p><p class="tex-intertext">\((2, 0)\) を通るとき \(y\) 切片は最小で \(-4\)。</p><div class="tex-math">\begin{align*}
+\therefore \ -4 \leqq &amp;k \leqq 3
+\end{align*}</div><h2 class="tex-number">422</h2><p class="tex-intertext">\(\mathrm{P}(p, q)\) とする。\(\mathrm{P}\) は双曲線上にあるので</p><div class="tex-math">\begin{align*}
+&amp;\frac{p^2}{a^2} - \frac{q^2}{b^2} = 1 \nr
+  &amp;q^2 = \frac{b^2}{a^2} p^2 - b^2 \nr
+  &amp;\mathrm{PF} = \sqrt{(p - c)^2 + q^2} \nr
+  &amp;= \sqrt{p^2 - 2pc + c^2 + \frac{b^2}{a^2} p^2 - b^2} \nr
+  &amp;= \sqrt{\left( 1 + \frac{b^2}{a^2} \right) p^2 - 2\sqrt{a^2 + b^2} \, p + a^2} \nr
+  &amp;= \frac{1}{a} \sqrt{(a^2 + b^2) p^2 - 2a^2 \sqrt{a^2 + b^2} \, p + a^4} \nr
+  &amp;= \frac{1}{a} \sqrt{\left( \sqrt{a^2 + b^2} \, p - a^2 \right)^2} \nr
+  &amp;= \frac{1}{a} \left| cp - a^2 \right| \nr
+  &amp;\mathrm{PF'} = \sqrt{(p + c)^2 + q^2} \nr
+  &amp;= \frac{1}{a} \left| -cp - a^2 \right| \nr
+  &amp;\quad (\because \mathrm{PF} \text{ で } c \to -c \text{ とおきかえ}) \nr
+  &amp;= \frac{1}{a} \left| cp + a^2 \right| \nr
+  &amp;|\mathrm{PF} - \mathrm{PF'}|^2 \nr
+  &amp;= \mathrm{PF}^2 - 2\mathrm{PF} \cdot \mathrm{PF'} + \mathrm{PF'}^2 \nr
+  &amp;= \frac{1}{a^2}(cp - a^2)^2 \ret - \frac{2}{a^2} \left| cp - a^2 \right| \left| cp + a^2 \right| \ret + \frac{1}{a^2}(cp + a^2)^2 \nr
+  &amp;= \frac{1}{a^2}(2c^2p^2 + 2a^4) \ret - \frac{2}{a^2} \left| c^2p^2 - a^4 \right|
+\end{align*}</div><p class="tex-intertext">ここで \(p^2 = a^2 + \frac{a^2}{b^2} q^2 \geqq a^2\) かつ \(c^2 &gt; a^2\) なので</p><div class="tex-math">\begin{align*}
+&amp;c^2p^2 &gt; a^4 \nr
+  &amp;\therefore \ |\mathrm{PF} - \mathrm{PF'}|^2 \nr
+  &amp;= \frac{2}{a^2}(c^2p^2 + a^4) \ret - \frac{2}{a^2}(c^2p^2 - a^4) \nr
+  &amp;= 4a^2
+\end{align*}</div><p class="tex-intertext">\(|\mathrm{PF} - \mathrm{PF'}| &gt; 0\) なので</p><div class="tex-math">\begin{align*}
+&amp;|\mathrm{PF} - \mathrm{PF'}| = 2a
+\end{align*}</div><h2 class="tex-number">423 (1)</h2><div class="tex-math">\begin{align*}
+&amp;\left( \frac{-2 \times 5 + 3 \times (-5)}{3 - 2}, \ \frac{-2 \times 7 + 3 \times (-3)}{3 - 2} \right) \nr
+  &amp;= (-25, \ -23)
+\end{align*}</div><h2 class="tex-number">423 (2)</h2><div class="tex-math">\begin{align*}
+&amp;\left( \frac{-3 \times 5 + 2 \times (-5)}{2 - 3}, \ \frac{-3 \times 7 + 2 \times (-3)}{2 - 3} \right) \nr
+  &amp;= (25, \ 27)
+\end{align*}</div><h2 class="tex-number">423 (3)</h2><div class="tex-math">\begin{align*}
+&amp;\left( \frac{-2 \times 5 + 5 \times (-5)}{5 - 2}, \ \frac{-2 \times 7 + 5 \times (-3)}{5 - 2} \right) \nr
+  &amp;= \left( -\frac{35}{3}, \ -\frac{29}{3} \right)
+\end{align*}</div><h2 class="tex-number">423 (4)</h2><div class="tex-math">\begin{align*}
+&amp;\left( \frac{-5 \times 5 + 2 \times (-5)}{2 - 5}, \ \frac{-5 \times 7 + 2 \times (-3)}{2 - 5} \right) \nr
+  &amp;= \left( \frac{35}{3}, \ \frac{41}{3} \right)
+\end{align*}</div><h2 class="tex-number">424</h2><p class="tex-intertext">A，B，C はこの順に一直線上に並び，\(\mathrm{AB} : \mathrm{BC} : \mathrm{AC} = 3 : 4 : 7\) である。</p><div class="tex-math">\begin{align*}
+\mathrm{B}&amp;(22, \ -14)
+\end{align*}</div>
+                    </div>
+                    <p class="tex-page__note">
+                        ブラウザ上での描画のため、PDF版とは体裁が異なる場合があります。<br>
+                        ここに記す解法が最適なものとは限りません。途中式の丸写しはあなたのためになりません。学習の参考程度にご活用ください。<br>
+                        誤字・誤値等にお気づきの際は<a href="../../contact.html">連絡先</a>までご連絡ください。
+                    </p>
+                </article>
+            </div>
+        </main>
+    </div><!-- /#wrapper -->
+    <script>window.__TEX_MACROS = {"Re":"\\operatorname{Re}","Im":"\\operatorname{Im}","proof":"\\textbf{証明}　","qed":"{\\rule{0.5zw}{1zh}}","E":"\\mathrm{e}","D":"\\mathrm {d}","I":"\\mathrm {i}","LHS":"(\\mathrm{LHS})","RHS":"(\\mathrm{RHS})","hc":"\\mathrm{h.c.}","cc":"\\mathrm{c.c.}","ret":"\\notag\\\\&\\qquad","nr":"\\notag\\\\","Arg":"\\operatorname{Arg}","for":["\\quad\\mathrm{for\\ \\ }#1",1],"sgn":"\\operatorname{sgn}","Tr":"\\operatorname{Tr}","AAA":"\\mathaccent 23\\mathrm{A}","abs":["{\\left\\rvert #1 \\right\\lvert}",1]};</script>
+    <script src="../../js/script.js"></script>
+    <script src="../../js/tex-page.js"></script>
+</body>
+</html>

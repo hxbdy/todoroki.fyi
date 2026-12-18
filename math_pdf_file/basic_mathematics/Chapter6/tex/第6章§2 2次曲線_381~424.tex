@@ -1,0 +1,784 @@
+\documentclass[fleqn,a4j,dvipdfmx,uplatex,twocolumn]{jsarticle}
+% \documentclass[fleqn,a4j,disablejfam,dvipdfmx,uplatex,twocolumn]{jsarticle}
+\setlength{\columnseprule}{0.4pt}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{braket}
+\usepackage[usenames]{color}
+\usepackage[hiresbb]{graphicx}
+\usepackage{enumerate}
+\usepackage{prettyref}
+ \let\Ref\prettyref
+ \newrefformat{eq}{\textbf{(\ref{#1})}}
+ \newrefformat{sec}{第\ref{#1}節}
+ \newrefformat{tab}{\textbf{表\ref{#1}}}
+ \newrefformat{fig}{\textbf{図\ref{#1}}}
+
+ \renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+
+\def\proof{\textbf{証明}　}
+\def\qed{{\rule{0.5zw}{1zh}}}
+\def\E{\mathrm{e}}
+\def\D{\mathrm {d}}
+\def\I{\mathrm {i}}
+\def\LHS{(\mathrm{LHS})}
+\def\RHS{(\mathrm{RHS})}
+\def\hc{\mathrm{h.c.}}
+\def\cc{\mathrm{c.c.}}
+\def\ret{\notag\\&\qquad}%align環境内で改行するとき用．改行直前の項の直後に記述する．
+\def\nr{\notag\\}%align環境内で次の式に行くために改行するとき用．改行直前の項の直後に記述する．
+\DeclareMathOperator{\Arg}{Arg}
+\def\for#1{\quad\mathrm{for\ \ }#1}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\Tr}{Tr}
+\def\AAA{\mathaccent 23\mathrm{A}}
+\def\abs#1{{\left\rvert #1 \right\lvert}}
+
+
+\begin{document}
+\begin{flushleft}
+  新 基礎数学　改訂版，大日本図書
+\end{flushleft}
+\begin{center}
+  \textbf{6章 図形と式}\\
+  \textbf{2　2次曲線}\\
+  \textbf{BASIC}\\
+\end{center}
+
+\paragraph{381 (1)}
+\begin{align*}
+  (x-2)^2 + (y-3)^2 = 5
+\end{align*}
+
+\paragraph{381 (2)}
+\begin{align*}
+  \intertext{$(x-1)^2 + (y+2)^2 = r^2$ とする。点 $(3, 1)$ を通るので}
+  (3-1)^2 + (1+2)^2 &= r^2 \nr
+  r^2 &= 4 + 9 \nr
+  &= 13 \nr
+  \intertext{よって}
+  (x-1)^2 + (y+2)^2 &= 13
+\end{align*}
+
+\paragraph{381 (3)}
+\begin{align*}
+  \text{中心は } &\left( \frac{2+4}{2}, \ \frac{1-3}{2} \right) = (3, -1) \nr
+  \text{半径は } &\sqrt{(3-2)^2 + (-1-1)^2} = \sqrt{5} \nr
+  \therefore \ &(x-3)^2 + (y+1)^2 = 5
+\end{align*}
+
+\paragraph{382 (1)}
+\begin{align*}
+  x^2 + y^2 + 4x - 6y + 4 &= 0 \nr
+  (x+2)^2 - 4 + (y-3)^2 - 9 + 4 &= 0 \nr
+  (x+2)^2 + (y-3)^2 &= 9 \nr
+  \intertext{中心 $(-2, 3)$，半径 $3$}
+\end{align*}
+
+\paragraph{382 (2)}
+\begin{align*}
+  3x^2 + 3y^2 - 6x - 8y &= 0 \nr
+  x^2 + y^2 - 2x - \frac{8}{3}y &= 0 \nr
+  (x-1)^2 - 1 + \left( y - \frac{4}{3} \right)^2 - \frac{16}{9} &= 0 \nr
+  (x-1)^2 + \left( y - \frac{4}{3} \right)^2 &= \frac{25}{9} \nr
+  \intertext{中心 $\left( 1, \frac{4}{3} \right)$，半径 $\frac{5}{3}$}
+\end{align*}
+
+\paragraph{383}
+\begin{align*}
+  \intertext{$x^2 + y^2 + mx + ny + l = 0$ とすると，$(1, 2), (-2, -1), (3, 0)$ を通るので}
+  &\begin{cases}
+    1 + 4 + m + 2n + l = 0 \quad \text{①} \\
+    4 + 1 - 2m - n + l = 0 \quad \text{②} \\
+    9 + 3m + l = 0 \quad \text{③}
+  \end{cases} \nr
+  \intertext{①$+$②$\times 2$ より}
+  &15 - 3m + 3l = 0 \quad \cdots \text{④} \nr
+  \intertext{③$+$④ より}
+  &24 + 4l = 0 \nr
+  &l = -6 \nr
+  \intertext{④より $5 - m + l = 0$ なので}
+  &m = -1 \nr
+  \intertext{②より $n = 5 - 2m + l$ なので}
+  &n = 1 \nr
+  \intertext{よって}
+  &x^2 + y^2 - x + y - 6 = 0 \nr
+  &\left( x - \frac{1}{2} \right)^2 - \frac{1}{4} \ret + \left( y + \frac{1}{2} \right)^2 - \frac{1}{4} - 6 = 0 \nr
+  &\left( x - \frac{1}{2} \right)^2 + \left( y + \frac{1}{2} \right)^2 = \frac{13}{2} \nr
+  \intertext{中心 $\left( \frac{1}{2}, -\frac{1}{2} \right)$，半径 $\sqrt{\frac{13}{2}}$}
+\end{align*}
+
+\paragraph{384}
+\begin{align*}
+  \intertext{$\mathrm{P}(x, y)$ とする。$\mathrm{AP}^2 + \mathrm{BP}^2 = 13$ より}
+  &(x-3)^2 + (y-4)^2 \ret + (x+1)^2 + (y-1)^2 = 13 \nr
+  &x^2 - 6x + 9 + y^2 - 8y + 16 \nr
+  &\quad + x^2 + 2x + 1 + y^2 - 2y + 1 = 13 \nr
+  &2x^2 - 4x + 2y^2 - 10y + 14 = 0 \nr
+  &x^2 - 2x + y^2 - 5y + 7 = 0 \nr
+  &(x-1)^2 - 1 + \left( y - \frac{5}{2} \right)^2 \ret - \frac{25}{4} + 7 = 0 \nr
+  &(x-1)^2 + \left( y - \frac{5}{2} \right)^2 = \frac{1}{4} \nr
+  \intertext{求める軌跡は 円 $(x-1)^2 + \left( y - \frac{5}{2} \right)^2 = \frac{1}{4}$}
+\end{align*}
+
+\paragraph{385}
+\begin{align*}
+  &\frac{x^2}{9} + \frac{y^2}{25} = 1 \nr
+  \text{焦点 } &\left( 0, \ \pm \sqrt{25 - 9} \right) \nr
+  &(0, \ \pm 4)
+\end{align*}
+
+\paragraph{386 (1)}
+\begin{align*}
+  &\frac{x^2}{4} + y^2 = 1 \nr
+  \text{長軸 } &2\sqrt{4} = 4, \quad \text{短軸 } 2 \times 1 = 2 \nr
+  \text{焦点 } &\left( \pm \sqrt{4 - 1}, \ 0 \right) \nr
+  &\left( \pm \sqrt{3}, \ 0 \right)
+\end{align*}
+
+\paragraph{386 (2)}
+\begin{align*}
+  &4x^2 + 3y^2 = 12 \nr
+  &\frac{x^2}{3} + \frac{y^2}{4} = 1 \nr
+  \text{長軸 } &2\sqrt{4} = 4, \quad \text{短軸 } 2\sqrt{3} \nr
+  \text{焦点 } &\left( 0, \ \pm \sqrt{4 - 3} \right) \nr
+  &(0, \ \pm 1)
+\end{align*}
+
+\paragraph{387}
+\begin{align*}
+  \intertext{$\frac{x^2}{5^2} + \frac{y^2}{b^2} = 1 \ (b^2 < 25)$ とおける。焦点の座標から}
+  3 &= \sqrt{5^2 - b^2} \nr
+  b^2 &= 4^2 \nr
+  \intertext{よって}
+  \frac{x^2}{25} + \frac{y^2}{16} &= 1
+\end{align*}
+
+\paragraph{388}
+\begin{align*}
+  \intertext{$\frac{x^2}{2^2} + \frac{y^2}{b^2} = 1 \ (b^2 > 4)$ とおける。焦点の座標から}
+  \sqrt{b^2 - 2^2} &= 1 \nr
+  b^2 &= 5 \nr
+  \intertext{よって}
+  \frac{x^2}{4} + \frac{y^2}{5} &= 1
+\end{align*}
+
+\paragraph{389 (1)}
+\begin{align*}
+  &\frac{x^2}{4} - \frac{y^2}{12} = 1 \nr
+  \text{焦点 } &\left( \pm \sqrt{4 + 12}, \ 0 \right) \nr
+  &(\pm 4, \ 0) \nr
+  \text{漸近線 } &y = \pm \frac{\sqrt{12}}{2} x \nr
+  &y = \pm \sqrt{3} x
+\end{align*}
+
+\paragraph{389 (2)}
+\begin{align*}
+  &x^2 - 4y^2 = 4 \nr
+  &\frac{x^2}{4} - y^2 = 1 \nr
+  \text{焦点 } &\left( \pm \sqrt{4 + 1}, \ 0 \right) \nr
+  &\left( \pm \sqrt{5}, \ 0 \right) \nr
+  \text{漸近線 } &y = \pm \frac{1}{2} x
+\end{align*}
+
+\paragraph{390}
+\begin{align*}
+  \intertext{$x^2 - \frac{y^2}{b^2} = 1$ とおける。焦点の座標から}
+  3 &= \sqrt{1 + b^2} \nr
+  b^2 &= 8 \nr
+  \intertext{よって}
+  x^2 - \frac{y^2}{8} &= 1 \nr
+  \text{漸近線 } y &= \pm 2\sqrt{2} x
+\end{align*}
+
+\paragraph{391}
+\begin{align*}
+  &\frac{x^2}{4} - \frac{y^2}{9} = -1 \nr
+  \text{焦点 } &\left( 0, \ \pm \sqrt{4 + 9} \right) \nr
+  &\left( 0, \ \pm \sqrt{13} \right) \nr
+  \text{漸近線 } &y = \pm \frac{3}{2} x
+\end{align*}
+
+\paragraph{392}
+\begin{align*}
+  y^2 = -4x
+\end{align*}
+
+\paragraph{393 (1)}
+\begin{align*}
+  y^2 &= 3x \nr
+  &= 4 \cdot \frac{3}{4} x \nr
+  \intertext{焦点 $\left( \frac{3}{4}, 0 \right)$，準線 $x = -\frac{3}{4}$}
+\end{align*}
+
+\paragraph{393 (2)}
+\begin{align*}
+  y^2 &= -x \nr
+  &= 4 \cdot \left( -\frac{1}{4} \right) x \nr
+  \intertext{焦点 $\left( -\frac{1}{4}, 0 \right)$，準線 $x = \frac{1}{4}$}
+\end{align*}
+
+\paragraph{393 (3)}
+\begin{align*}
+  x^2 &= -2y \nr
+  &= 4 \cdot \left( -\frac{1}{2} \right) y \nr
+  \intertext{焦点 $\left( 0, -\frac{1}{2} \right)$，準線 $y = \frac{1}{2}$}
+\end{align*}
+
+\paragraph{393 (4)}
+\begin{align*}
+  3x^2 - 2y &= 0 \nr
+  x^2 &= 4 \cdot \frac{1}{6} y \nr
+  \intertext{焦点 $\left( 0, \frac{1}{6} \right)$，準線 $y = -\frac{1}{6}$}
+\end{align*}
+
+\paragraph{394}
+\begin{align*}
+  \intertext{交点の $x$ 座標は $x^2 = 2(x + k)$ の解}
+  x^2 - 2x - 2k &= 0 \nr
+  \intertext{判別式を $D$ とすると，接するとき}
+  \frac{D}{4} &= 1 + 2k = 0 \nr
+  k &= -\frac{1}{2}
+\end{align*}
+
+\paragraph{395}
+\begin{align*}
+  \intertext{接線を $y = -x + b$ とする（$b$：定数）。楕円との交点の $x$ 座標は}
+  \frac{x^2}{2} + \frac{(-x+b)^2}{4} &= 1 \nr
+  \intertext{の解。}
+  2x^2 + x^2 - 2bx + b^2 &= 4 \nr
+  3x^2 - 2bx + b^2 - 4 &= 0 \nr
+  \intertext{判別式を $D$ とすると，接するとき}
+  \frac{D}{4} &= b^2 - 3(b^2 - 4) \nr
+  &= -2b^2 + 12 = 0 \nr
+  b^2 &= 6 \nr
+  b &= \pm \sqrt{6} \nr
+  \intertext{よって}
+  y &= -x \pm \sqrt{6}
+\end{align*}
+
+\paragraph{396 (1)}
+\begin{align*}
+  2x + 3y = 13
+\end{align*}
+
+\paragraph{396 (2)}
+\begin{align*}
+  3x - 2y = 13
+\end{align*}
+
+\paragraph{396 (3)}
+\begin{align*}
+  \sqrt{13} x + 0 \cdot y &= 13 \nr
+  x &= \sqrt{13}
+\end{align*}
+
+\paragraph{397}
+\begin{align*}
+  \intertext{内接円の中心を $\mathrm{I}$ とすると（内接円の半径 $r = \sqrt{3}$）}
+  &\triangle \mathrm{ABC} \ret = \triangle \mathrm{ABI} + \triangle \mathrm{BCI} + \triangle \mathrm{CAI} \nr
+  &15\sqrt{3} = \frac{1}{2} \cdot \mathrm{AB} \cdot \sqrt{3} \ret + \frac{1}{2} \cdot 10 \cdot \sqrt{3} + \frac{1}{2} \cdot 14 \cdot \sqrt{3} \nr
+  &30 = \mathrm{AB} + 10 + 14 \nr
+  &\mathrm{AB} = 6
+\end{align*}
+
+\paragraph{398}
+\begin{align*}
+  \frac{1}{2}(5 + 6 + 7) &= 9 \nr
+  S &= \sqrt{9 \cdot (9-5)(9-6)(9-7)} \nr
+  &= 3\sqrt{4 \cdot 3 \cdot 2} \nr
+  &= 6\sqrt{6} \nr
+  S &= \frac{r}{2} \cdot (5 + 6 + 7) \nr
+  6\sqrt{6} &= 9r \nr
+  r &= \frac{2}{3}\sqrt{6}
+\end{align*}
+
+\paragraph{399 (1)}
+\begin{align*}
+  &y > 2x + 1 \nr
+  \intertext{直線 $y = 2x + 1$ の上側の部分。境界線を除く。}
+\end{align*}
+
+\paragraph{399 (2)}
+\begin{align*}
+  5x + 4y &\leqq 6 \nr
+  y &\leqq -\frac{5}{4} x + \frac{3}{2} \nr
+  \intertext{直線 $y = -\frac{5}{4} x + \frac{3}{2}$ の下側の部分。境界線を含む。}
+\end{align*}
+
+\paragraph{399 (3)}
+\begin{align*}
+  &y < (x-1)^2 \nr
+  \intertext{放物線 $y = (x-1)^2$ の下側の部分。境界線を除く。}
+\end{align*}
+
+\paragraph{399 (4)}
+\begin{align*}
+  x^2 + 2x + y - 1 &\leqq 0 \nr
+  (x+1)^2 - 1 + y - 1 &\leqq 0 \nr
+  y &\leqq -(x+1)^2 + 2 \nr
+  \intertext{放物線 $y = -(x+1)^2 + 2$ の下側の部分。境界線を含む。}
+\end{align*}
+
+\paragraph{400 (1)}
+\begin{align*}
+  &x^2 + y^2 \leqq 25 \nr
+  \intertext{円 $x^2 + y^2 = 25$ の内部。境界線を含む。}
+\end{align*}
+
+\paragraph{400 (2)}
+\begin{align*}
+  &(x-1)^2 + (y-1)^2 > 4 \nr
+  \intertext{円 $(x-1)^2 + (y-1)^2 = 4$ の外部。境界線を除く。}
+\end{align*}
+
+\paragraph{400 (3)}
+\begin{align*}
+  x^2 + 4y^2 &> 4 \nr
+  \frac{x^2}{4} + y^2 &> 1 \nr
+  \intertext{楕円 $\frac{x^2}{4} + y^2 = 1$ の外部。境界線を除く。}
+\end{align*}
+
+\paragraph{401 (1)}
+\begin{align*}
+  &\begin{cases}
+    x - y + 3 > 0 \\
+    x^2 + y^2 < 9
+  \end{cases} \nr
+  \intertext{直線 $y = x + 3$ の下側（$y < x + 3$）かつ円 $x^2 + y^2 = 9$ の内部。境界線を除く。}
+\end{align*}
+
+\paragraph{401 (2)}
+\begin{align*}
+  &\begin{cases}
+    x^2 + y^2 \geqq 4 \\
+    x^2 + 9y^2 \leqq 9
+  \end{cases} \nr
+  &\begin{cases}
+    x^2 + y^2 \geqq 4 \\
+    \frac{x^2}{9} + y^2 \leqq 1
+  \end{cases} \nr
+  \intertext{円 $x^2 + y^2 = 4$ の外部かつ楕円 $\frac{x^2}{9} + y^2 = 1$ の内部。境界線を含む。}
+\end{align*}
+
+\paragraph{402 (1)}
+\begin{align*}
+  &\begin{cases}
+    x^2 + y^2 > 4 \\
+    y < 0
+  \end{cases}
+\end{align*}
+
+\paragraph{402 (2)}
+\begin{align*}
+  &\begin{cases}
+    y > -x + 1 \\
+    y < x - 1
+  \end{cases}
+\end{align*}
+
+\paragraph{403 (1)}
+\begin{align*}
+  \intertext{$(x, y)$ の存在領域は，$y \leqq -\frac{3}{2}x + 3$，$y \leqq -\frac{2}{5}x + 2$，$x \geqq 0$，$y \geqq 0$ を満たす部分で，4点 $(0, 0)$，$(2, 0)$，$\left( \frac{10}{11}, \frac{18}{11} \right)$，$(0, 2)$ を頂点とする四角形の周および内部である。}
+  \intertext{$x + y = k$ とすると $y = -x + k$ は傾き $-1$，$y$ 切片 $k$ の直線を表す。}
+  \intertext{傾き $-\frac{3}{2} < -1 < -\frac{2}{5}$ なので，$\left( \frac{10}{11}, \frac{18}{11} \right)$ を通るとき $y$ 切片は最大となる。}
+  \therefore \ \text{最大値は } &\frac{28}{11}
+\end{align*}
+
+\paragraph{403 (2)}
+\begin{align*}
+  \intertext{$x - y = k$ とすると $y = x - k$ は傾き $1$，$y$ 切片 $-k$ の直線を表す。}
+  \intertext{図より，$(2, 0)$ を通るとき $y$ 切片は最小となる。}
+  \therefore \ \text{最大値は } &2
+\end{align*}
+
+\clearpage
+\begin{center}
+  \textbf{CHECK}\\
+\end{center}
+
+\paragraph{404 (1)}
+\begin{align*}
+  (x-2)^2 + (y+1)^2 = 9
+\end{align*}
+
+\paragraph{404 (2)}
+\begin{align*}
+  \intertext{$x^2 + y^2 + mx + ny + l = 0$ とすると，$(1, 2), (2, 2), (1, 3)$ を通るので}
+  &\begin{cases}
+    1 + 4 + m + 2n + l = 0 \quad \text{①} \\
+    4 + 4 + 2m + 2n + l = 0 \quad \text{②} \\
+    1 + 9 + m + 3n + l = 0 \quad \text{③}
+  \end{cases} \nr
+  \intertext{②$-$①より}
+  &m = -3 \nr
+  \intertext{③$-$①より}
+  &n = -5 \nr
+  \intertext{①に代入して}
+  &5 - 3 - 10 + l = 0 \nr
+  &l = 8 \nr
+  \intertext{よって}
+  &x^2 + y^2 - 3x - 5y + 8 = 0
+\end{align*}
+
+\paragraph{405}
+\begin{align*}
+  x^2 + y^2 - 4x + 6y - 12 &= 0 \nr
+  (x-2)^2 - 4 + (y+3)^2 - 9 - 12 &= 0 \nr
+  (x-2)^2 + (y+3)^2 &= 25 \nr
+  \intertext{中心 $(2, -3)$，半径 $5$}
+\end{align*}
+
+\paragraph{406}
+\begin{align*}
+  \intertext{$\mathrm{A}(-2, 3)$，$\mathrm{B}(6, -5)$，$\mathrm{AP} : \mathrm{BP} = 1 : 3$ とする。$\mathrm{P}(x, y)$ とすると}
+  &\mathrm{AP}^2 : \mathrm{BP}^2 = 1 : 9 \nr
+  &9\mathrm{AP}^2 = \mathrm{BP}^2 \nr
+  &9\{ (x+2)^2 + (y-3)^2 \} = (x-6)^2 + (y+5)^2 \nr
+  &9(x^2 + 4x + 4 + y^2 - 6y + 9) \nr
+  &\quad = x^2 - 12x + 36 + y^2 + 10y + 25 \nr
+  &8x^2 + 48x + 8y^2 - 64y = 61 - 9 \times 13 \nr
+  &x^2 + 6x + y^2 - 8y = -7 \nr
+  &(x+3)^2 - 9 + (y-4)^2 - 16 = -7 \nr
+  &(x+3)^2 + (y-4)^2 = 18 \nr
+  \intertext{求める軌跡は 中心 $(-3, 4)$，半径 $3\sqrt{2}$ の円}
+\end{align*}
+
+\paragraph{407}
+\begin{align*}
+  \intertext{$\frac{x^2}{16} + \frac{y^2}{b^2} = 1 \ (b^2 < 16)$ とする。}
+  \sqrt{3} &= \sqrt{16 - b^2} \nr
+  b^2 &= 13 \nr
+  \intertext{よって}
+  \frac{x^2}{16} + \frac{y^2}{13} &= 1
+\end{align*}
+
+\paragraph{408}
+\begin{align*}
+  \text{焦点 } &\left( \pm \sqrt{15 - 7}, \ 0 \right) \nr
+  &\left( \pm 2\sqrt{2}, \ 0 \right) \nr
+  \text{長軸 } &2\sqrt{15}, \quad \text{短軸 } 2\sqrt{7}
+\end{align*}
+
+\paragraph{409}
+\begin{align*}
+  \text{焦点 } &\left( \pm \sqrt{4 + 8}, \ 0 \right) \nr
+  &\left( \pm 2\sqrt{3}, \ 0 \right) \nr
+  \text{漸近線 } &y = \pm \frac{2\sqrt{2}}{2} x \nr
+  &y = \pm \sqrt{2} x
+\end{align*}
+
+\paragraph{410}
+\begin{align*}
+  \intertext{$a : b = 1 : 3$ より $b = 3a$。$(0, 1)$ を通るので，$\frac{x^2}{a^2} - \frac{y^2}{9a^2} = -1$ とおける。}
+  0 - \frac{1}{9a^2} &= -1 \nr
+  a^2 &= \frac{1}{9} \nr
+  \therefore \ 9x^2 - y^2 &= -1 \nr
+  \text{焦点 } &\left( 0, \ \pm \sqrt{\frac{1}{9} + 1} \right) \nr
+  &\left( 0, \ \pm \frac{\sqrt{10}}{3} \right)
+\end{align*}
+
+\paragraph{411}
+\begin{align*}
+  y^2 &= 4 \cdot \frac{1}{4} x \nr
+  \intertext{準線 $x = -\frac{1}{4}$，焦点 $\left( \frac{1}{4}, 0 \right)$}
+\end{align*}
+
+\paragraph{412}
+\begin{align*}
+  x^2 &= 4 \cdot 3y \nr
+  x^2 &= 12y
+\end{align*}
+
+\paragraph{413}
+\begin{align*}
+  \intertext{焦点 $(4, 0)$，軸 $y = 0$。焦点を通り軸に垂直な直線は $x = 4$。}
+  \intertext{$\therefore$ A, B は}
+  &\begin{cases}
+    y^2 = 16x \\
+    x = 4
+  \end{cases} \nr
+  \intertext{の解。}
+  (x, y) &= (4, \pm 8) \nr
+  \mathrm{AB} &= 16
+\end{align*}
+
+\paragraph{414}
+\begin{align*}
+  \intertext{$y = 3x + b$ とする（$b$：定数）。$y^2 = 8x$ との交点の $x$ 座標は}
+  (3x + b)^2 &= 8x \nr
+  9x^2 + 6bx + b^2 - 8x &= 0 \nr
+  9x^2 + 2(3b - 4)x + b^2 &= 0 \nr
+  \intertext{の解。判別式を $D$ とすると，接線となるとき}
+  \frac{D}{4} &= (3b - 4)^2 - 9b^2 \nr
+  &= 9b^2 - 24b + 16 - 9b^2 \nr
+  &= -24b + 16 = 0 \nr
+  b &= \frac{2}{3} \nr
+  \intertext{よって}
+  y &= 3x + \frac{2}{3}
+\end{align*}
+
+\paragraph{415}
+\begin{align*}
+  \intertext{接線の方程式は}
+  2x + y &= 5 \nr
+  y &= -2x + 5
+\end{align*}
+
+\paragraph{416 (1)}
+\begin{align*}
+  &\begin{cases}
+    x < 0 \\
+    y > 0 \\
+    y < x + 2
+  \end{cases}
+\end{align*}
+
+\paragraph{416 (2)}
+\begin{align*}
+  &\begin{cases}
+    x^2 + y^2 < 9 \\
+    y > -x - 3
+  \end{cases}
+\end{align*}
+
+\paragraph{416 (3)}
+\begin{align*}
+  &\begin{cases}
+    y > \frac{1}{2} x^2 \\
+    \frac{x^2}{9} + \frac{y^2}{4} < 1
+  \end{cases}
+\end{align*}
+
+\paragraph{417}
+\begin{align*}
+  &\begin{cases}
+    x + 3y - 6 \leqq 0 \\
+    2x + y - 8 \leqq 0 \\
+    x \geqq 0 \\
+    y \geqq 0
+  \end{cases} \nr
+  \intertext{2直線 $x + 3y - 6 = 0$，$2x + y - 8 = 0$ の交点は $5y - 4 = 0$ より $y = \frac{4}{5}$，よって $\left( \frac{18}{5}, \frac{4}{5} \right)$。}
+  \intertext{領域は4点 $(0, 0)$，$(4, 0)$，$\left( \frac{18}{5}, \frac{4}{5} \right)$，$(0, 2)$ を頂点とする四角形の周および内部である。}
+  \intertext{$x + y = k$ とすると，$y = -x + k$ は傾き $-1$，$y$ 切片 $k$ の直線を表す。}
+  \intertext{傾き $-2 < -1 < -\frac{1}{3}$ なので，$\left( \frac{18}{5}, \frac{4}{5} \right)$ を通るとき $y$ 切片は最大となり，$(0, 0)$ を通るとき最小となる。}
+  \intertext{$\therefore$ $(x, y) = (0, 0)$ で最小値 $0$，$\left( \frac{18}{5}, \frac{4}{5} \right)$ で最大値 $\frac{22}{5}$ をとる。}
+\end{align*}
+
+\clearpage
+\begin{center}
+  \textbf{STEP UP}\\
+\end{center}
+
+\paragraph{418 (1)}
+\begin{align*}
+  \intertext{交点の $x$ 座標は}
+  (x-3)^2 + (x+3-4)^2 &= 4 \nr
+  \intertext{の解。}
+  x^2 - 6x + 9 + x^2 - 2x + 1 &= 4 \nr
+  2x^2 - 8x + 6 &= 0 \nr
+  x^2 - 4x + 3 &= 0 \nr
+  (x-3)(x-1) &= 0 \nr
+  x &= 1, \ 3 \nr
+  (x, y) &= (1, 4), \ (3, 6) \nr
+  \intertext{2点間の距離は}
+  \sqrt{(3-1)^2 + (6-4)^2} &= \sqrt{4 + 4} \nr
+  &= 2\sqrt{2}
+\end{align*}
+
+\paragraph{418 (2)}
+\begin{align*}
+  \intertext{2点の中点は $(2, 5)$，(1) より半径は $\sqrt{2}$}
+  (x-2)^2 + (y-5)^2 &= 2
+\end{align*}
+
+\paragraph{419 (1)}
+\begin{align*}
+  \intertext{接線を $y = mx + 3$ または $x = 0$ とする（$m$：定数）。}
+  \intertext{$x = 0$ は接線でない。$\therefore$ $y = mx + 3$}
+  \intertext{円との交点の $x$ 座標は}
+  x^2 + (mx + 3)^2 &= 5 \nr
+  (m^2 + 1)x^2 + 6mx + 4 &= 0 \quad \cdots \text{①} \nr
+  \intertext{の解。判別式を $D$ とすると，接するとき}
+  \frac{D}{4} &= 9m^2 - 4(m^2 + 1) \nr
+  &= 5m^2 - 4 = 0 \nr
+  m &= \pm \frac{2}{\sqrt{5}} \nr
+  y &= \pm \frac{2}{\sqrt{5}} x + 3 \nr
+  \intertext{このとき ①は}
+  \frac{9}{5} x^2 \pm \frac{12}{\sqrt{5}} x + 4 &= 0 \nr
+  \left( \frac{3}{\sqrt{5}} x \pm 2 \right)^2 &= 0 \nr
+  x &= \mp \frac{2}{3}\sqrt{5} \nr
+  y &= -\frac{4}{3} + 3 = \frac{5}{3} \nr
+  \text{接点 } &\left( \mp \frac{2}{3}\sqrt{5}, \ \frac{5}{3} \right) \nr
+  \intertext{（複号同順）}
+\end{align*}
+
+\paragraph{419 (2)}
+\begin{align*}
+  \intertext{$x = 0$ は接線でない。$\therefore$ $y = mx + 3$}
+  \intertext{楕円との交点の $x$ 座標は}
+  &\frac{x^2}{2} + \frac{1}{3}(mx + 3)^2 = 1 \nr
+  &3x^2 + 2(m^2x^2 + 6mx + 9) = 6 \nr
+  &(2m^2 + 3)x^2 + 12mx + 12 = 0 \quad \cdots \text{①} \nr
+  \intertext{の解。判別式を $D$ とすると，接するとき}
+  &\frac{D}{4} = 36m^2 - 12(2m^2 + 3) \nr
+  &\phantom{\frac{D}{4}} = 12m^2 - 36 = 0 \nr
+  &m^2 = 3 \nr
+  &m = \pm \sqrt{3} \nr
+  &y = \pm \sqrt{3} x + 3 \nr
+  \intertext{このとき ①は}
+  &9x^2 \pm 12\sqrt{3} x + 12 = 0 \nr
+  &3x^2 \pm 4\sqrt{3} x + 4 = 0 \nr
+  &\left( \sqrt{3} x \pm 2 \right)^2 = 0 \nr
+  &x = \mp \frac{2}{\sqrt{3}} \nr
+  &y = -2 + 3 = 1 \nr
+  &\text{接点 } \left( \mp \frac{2}{\sqrt{3}}, \ 1 \right) \nr
+  \intertext{（複号同順）}
+\end{align*}
+
+\paragraph{419 (3)}
+\begin{align*}
+  \intertext{i) $x = 0$ は接線。このとき接点 $(0, 0)$}
+  \intertext{ii) $y = mx + 3$ のとき，放物線との交点の $x$ 座標は}
+  (mx + 3)^2 &= 2x \nr
+  m^2x^2 + 2(3m - 1)x + 9 &= 0 \quad \cdots \text{①} \nr
+  \intertext{の解。判別式を $D$ とすると，接するとき}
+  \frac{D}{4} &= (3m - 1)^2 - 9m^2 \nr
+  &= -6m + 1 = 0 \nr
+  m &= \frac{1}{6} \nr
+  \therefore \ y &= \frac{1}{6} x + 3 \nr
+  \intertext{このとき ①は}
+  \frac{1}{36} x^2 - x + 9 &= 0 \nr
+  \left( \frac{1}{6} x - 3 \right)^2 &= 0 \nr
+  x &= 18 \nr
+  \text{接点 } &(18, \ 6)
+\end{align*}
+
+\paragraph{420 (1)}
+\begin{align*}
+  &(x + 2y)(3x - y - 2) < 0 \nr
+  \Longleftrightarrow \ &\begin{cases}
+    x + 2y < 0 \\
+    3x - y - 2 > 0
+  \end{cases} \nr
+  &\text{または} \nr
+  &\begin{cases}
+    x + 2y > 0 \\
+    3x - y - 2 < 0
+  \end{cases} \nr
+  \intertext{2直線 $y = -\frac{1}{2}x$，$y = 3x - 2$ で分けられた部分のうち，上の連立不等式を満たす部分。境界線を除く。}
+\end{align*}
+
+\paragraph{420 (2)}
+\begin{align*}
+  &(x^2 - y)(x - y + 2) \geqq 0 \nr
+  \Longleftrightarrow \ &\begin{cases}
+    x^2 - y \geqq 0 \\
+    x - y + 2 \geqq 0
+  \end{cases} \nr
+  &\text{または} \nr
+  &\begin{cases}
+    x^2 - y \leqq 0 \\
+    x - y + 2 \leqq 0
+  \end{cases} \nr
+  \intertext{放物線 $y = x^2$ と直線 $y = x + 2$ で分けられた部分のうち，上の連立不等式を満たす部分。境界線を含む。}
+\end{align*}
+
+\paragraph{421 (1)}
+\begin{align*}
+  &\begin{cases}
+    y \geqq x^2 \\
+    y \leqq x + 12
+  \end{cases} \nr
+  \intertext{$x^2 = x + 12$ より $(x-4)(x+3) = 0$ なので，放物線と直線の交点は $(-3, 9)$，$(4, 16)$。}
+  \intertext{$y - 2x = k$ とすると，$y = 2x + k$ は傾き $2$，$y$ 切片 $k$ の直線を表す。}
+  \intertext{$\therefore$ $(-3, 9)$ を通るとき $y$ 切片は最大。}
+  \intertext{また，$-3 \leqq x \leqq 4$ で放物線に接するとき $y$ 切片は最小。}
+  \intertext{$y = x^2$ と $y = 2x + k$ の交点の $x$ 座標は}
+  x^2 &= 2x + k \nr
+  x^2 - 2x - k &= 0 \nr
+  \intertext{判別式を $D$ とすると}
+  \frac{D}{4} &= 1 + k = 0 \nr
+  k &= -1 \nr
+  \intertext{このとき}
+  x^2 - 2x + 1 &= 0 \nr
+  x = 1, &\quad y = 1 \nr
+  \intertext{$\therefore$ $(x, y) = (-3, 9)$ で最大値 $15$，$(1, 1)$ で最小値 $-1$ をとる。}
+  -1 \leqq &k \leqq 15
+\end{align*}
+
+\paragraph{421 (2)}
+\begin{align*}
+  &\begin{cases}
+    9x^2 + 4y^2 \leqq 36 \\
+    3x \leqq 2y + 6 \\
+    x \geqq 0
+  \end{cases} \nr
+  \intertext{楕円 $\frac{x^2}{4} + \frac{y^2}{9} = 1$ の内部のうち，直線 $y = \frac{3}{2}x - 3$ の上側で $x \geqq 0$ の部分（境界線を含む）。}
+  \intertext{$y = 2x + k$ は傾き $2$ の直線なので}
+  \intertext{$(0, 3)$ を通るとき $y$ 切片は最大で $3$，}
+  \intertext{$(2, 0)$ を通るとき $y$ 切片は最小で $-4$。}
+  \therefore \ -4 \leqq &k \leqq 3
+\end{align*}
+
+\paragraph{422}
+\begin{align*}
+  \intertext{$\mathrm{P}(p, q)$ とする。$\mathrm{P}$ は双曲線上にあるので}
+  &\frac{p^2}{a^2} - \frac{q^2}{b^2} = 1 \nr
+  &q^2 = \frac{b^2}{a^2} p^2 - b^2 \nr
+  &\mathrm{PF} = \sqrt{(p - c)^2 + q^2} \nr
+  &= \sqrt{p^2 - 2pc + c^2 + \frac{b^2}{a^2} p^2 - b^2} \nr
+  &= \sqrt{\left( 1 + \frac{b^2}{a^2} \right) p^2 - 2\sqrt{a^2 + b^2} \, p + a^2} \nr
+  &= \frac{1}{a} \sqrt{(a^2 + b^2) p^2 - 2a^2 \sqrt{a^2 + b^2} \, p + a^4} \nr
+  &= \frac{1}{a} \sqrt{\left( \sqrt{a^2 + b^2} \, p - a^2 \right)^2} \nr
+  &= \frac{1}{a} \left| cp - a^2 \right| \nr
+  &\mathrm{PF'} = \sqrt{(p + c)^2 + q^2} \nr
+  &= \frac{1}{a} \left| -cp - a^2 \right| \nr
+  &\quad (\because \mathrm{PF} \text{ で } c \to -c \text{ とおきかえ}) \nr
+  &= \frac{1}{a} \left| cp + a^2 \right| \nr
+  &|\mathrm{PF} - \mathrm{PF'}|^2 \nr
+  &= \mathrm{PF}^2 - 2\mathrm{PF} \cdot \mathrm{PF'} + \mathrm{PF'}^2 \nr
+  &= \frac{1}{a^2}(cp - a^2)^2 \ret - \frac{2}{a^2} \left| cp - a^2 \right| \left| cp + a^2 \right| \ret + \frac{1}{a^2}(cp + a^2)^2 \nr
+  &= \frac{1}{a^2}(2c^2p^2 + 2a^4) \ret - \frac{2}{a^2} \left| c^2p^2 - a^4 \right| \nr
+  \intertext{ここで $p^2 = a^2 + \frac{a^2}{b^2} q^2 \geqq a^2$ かつ $c^2 > a^2$ なので}
+  &c^2p^2 > a^4 \nr
+  &\therefore \ |\mathrm{PF} - \mathrm{PF'}|^2 \nr
+  &= \frac{2}{a^2}(c^2p^2 + a^4) \ret - \frac{2}{a^2}(c^2p^2 - a^4) \nr
+  &= 4a^2 \nr
+  \intertext{$|\mathrm{PF} - \mathrm{PF'}| > 0$ なので}
+  &|\mathrm{PF} - \mathrm{PF'}| = 2a
+\end{align*}
+
+\paragraph{423 (1)}
+\begin{align*}
+  &\left( \frac{-2 \times 5 + 3 \times (-5)}{3 - 2}, \ \frac{-2 \times 7 + 3 \times (-3)}{3 - 2} \right) \nr
+  &= (-25, \ -23)
+\end{align*}
+
+\paragraph{423 (2)}
+\begin{align*}
+  &\left( \frac{-3 \times 5 + 2 \times (-5)}{2 - 3}, \ \frac{-3 \times 7 + 2 \times (-3)}{2 - 3} \right) \nr
+  &= (25, \ 27)
+\end{align*}
+
+\paragraph{423 (3)}
+\begin{align*}
+  &\left( \frac{-2 \times 5 + 5 \times (-5)}{5 - 2}, \ \frac{-2 \times 7 + 5 \times (-3)}{5 - 2} \right) \nr
+  &= \left( -\frac{35}{3}, \ -\frac{29}{3} \right)
+\end{align*}
+
+\paragraph{423 (4)}
+\begin{align*}
+  &\left( \frac{-5 \times 5 + 2 \times (-5)}{2 - 5}, \ \frac{-5 \times 7 + 2 \times (-3)}{2 - 5} \right) \nr
+  &= \left( \frac{35}{3}, \ \frac{41}{3} \right)
+\end{align*}
+
+\paragraph{424}
+\begin{align*}
+  \intertext{A，B，C はこの順に一直線上に並び，$\mathrm{AB} : \mathrm{BC} : \mathrm{AC} = 3 : 4 : 7$ である。}
+  \mathrm{B}&(22, \ -14)
+\end{align*}
+
+
+\end{document}
