@@ -1,0 +1,671 @@
+\documentclass[fleqn,a4j,dvipdfmx,uplatex,twocolumn]{jsarticle}
+% \documentclass[fleqn,a4j,disablejfam,dvipdfmx,uplatex,twocolumn]{jsarticle}
+\setlength{\columnseprule}{0.4pt}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{braket}
+\usepackage[usenames]{color}
+\usepackage[hiresbb]{graphicx}
+\usepackage{enumerate}
+\usepackage{prettyref}
+ \let\Ref\prettyref
+ \newrefformat{eq}{\textbf{(\ref{#1})}}
+ \newrefformat{sec}{第\ref{#1}節}
+ \newrefformat{tab}{\textbf{表\ref{#1}}}
+ \newrefformat{fig}{\textbf{図\ref{#1}}}
+
+ \renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+
+\def\proof{\textbf{証明}　}
+\def\qed{{\rule{0.5zw}{1zh}}}
+\def\E{\mathrm{e}}
+\def\D{\mathrm {d}}
+\def\I{\mathrm {i}}
+\def\LHS{(\mathrm{LHS})}
+\def\RHS{(\mathrm{RHS})}
+\def\hc{\mathrm{h.c.}}
+\def\cc{\mathrm{c.c.}}
+\def\ret{\notag\\&\qquad}%align環境内で改行するとき用．改行直前の項の直後に記述する．
+\def\nr{\notag\\}%align環境内で次の式に行くために改行するとき用．改行直前の項の直後に記述する．
+\DeclareMathOperator{\Arg}{Arg}
+\def\for#1{\quad\mathrm{for\ \ }#1}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\Tr}{Tr}
+\def\AAA{\mathaccent 23\mathrm{A}}
+\def\abs#1{{\left\rvert #1 \right\lvert}}
+
+
+\begin{document}
+\begin{flushleft}
+  新 基礎数学　改訂版，大日本図書
+\end{flushleft}
+\begin{center}
+  \textbf{6章 図形と式}\\
+  \textbf{1　点と直線}\\
+  \textbf{BASIC}\\
+\end{center}
+
+\paragraph{349}
+\begin{align*}
+  AB &= \sqrt{4^2 + (-3)^2} = 5 \nr
+  OA &= 4, \quad OB = 3
+\end{align*}
+
+\paragraph{350 (1)}
+\begin{align*}
+  \intertext{求める点を $P(p, 0)$ とする．$AP^2 = BP^2$ なので}
+  (2 - p)^2 + 3^2 &= (6 - p)^2 + 1^2 \nr
+  p^2 - 4p + 13 &= p^2 - 12p + 37 \nr
+  8p &= 24 \nr
+  p &= 3 \nr
+  \intertext{よって $(3, 0)$}
+\end{align*}
+
+\paragraph{350 (2)}
+\begin{align*}
+  \intertext{求める点を $P(0, p)$ とする．$AP^2 = BP^2$ なので}
+  2^2 + (p - 3)^2 &= 6^2 + (p - 1)^2 \nr
+  p^2 - 6p + 13 &= p^2 - 2p + 37 \nr
+  -4p &= 24 \nr
+  p &= -6 \nr
+  \intertext{よって $(0, -6)$}
+\end{align*}
+
+\paragraph{350 (3)}
+\begin{align*}
+  \intertext{求める点を $P(p, p)$ とする．$AP^2 = BP^2$ なので}
+  (p - 2)^2 + (p - 3)^2 &= (p - 6)^2 + (p - 1)^2 \nr
+  2p^2 - 10p + 13 &= 2p^2 - 14p + 37 \nr
+  4p &= 24 \nr
+  p &= 6 \nr
+  \intertext{よって $(6, 6)$}
+\end{align*}
+
+\paragraph{351}
+\begin{align*}
+  P &\left( \frac{2 \times 6 + 3 \times (-4)}{5}, \frac{2 \times 7 + 3 \times (-2)}{5} \right) \nr
+  P &\left( 0, \frac{8}{5} \right) \nr
+  Q &\left( \frac{3 \times 6 + 2 \times (-4)}{5}, \frac{3 \times 7 + 2 \times (-2)}{5} \right) \nr
+  Q &\left( 2, \frac{17}{5} \right) \nr
+  M &\left( \frac{6 - 4}{2}, \frac{7 - 2}{2} \right) \nr
+  M &\left( 1, \frac{5}{2} \right)
+\end{align*}
+
+\paragraph{352 (1)}
+\begin{align*}
+  &\left( \frac{0 + 4 + 0}{3}, \frac{0 + 0 + 7}{3} \right) \nr
+  &\left( \frac{4}{3}, \frac{7}{3} \right)
+\end{align*}
+
+\paragraph{352 (2)}
+\begin{align*}
+  &\left( \frac{4 + 0 + 8}{3}, \frac{0 + 7 + 7}{3} \right) \nr
+  &\left( 4, \frac{14}{3} \right)
+\end{align*}
+
+\paragraph{353}
+\begin{align*}
+  \intertext{$C(x, y)$ とすると}
+  &\left( \frac{3 + 7 + x}{3}, \frac{-2 + 6 + y}{3} \right) = (4, 3) \nr
+  &\begin{cases}
+    10 + x = 12 \\
+    4 + y = 9
+  \end{cases}
+  \text{ を解いて }
+  \begin{cases}
+    x = 2 \\
+    y = 5
+  \end{cases} \nr
+  &C(2, 5)
+\end{align*}
+
+\paragraph{354 (1)}
+\begin{align*}
+  y &= 4(x - 2) - 3 \nr
+  y &= 4x - 11
+\end{align*}
+
+\paragraph{354 (2)}
+\begin{align*}
+  y &= \tan 30^\circ \cdot (x + 2) \nr
+  y &= \frac{1}{\sqrt{3}} x + \frac{2}{\sqrt{3}}
+\end{align*}
+
+\paragraph{355 (1)}
+\begin{align*}
+  \intertext{$(2, 5), (4, 1)$ を通るので傾きは $-2$}
+  y &= -2(x - 2) + 5 \nr
+  y &= -2x + 9
+\end{align*}
+
+\paragraph{355 (2)}
+\begin{align*}
+  \intertext{$(-3, 7), (8, 7)$ を通るので}
+  y &= 7
+\end{align*}
+
+\paragraph{355 (3)}
+\begin{align*}
+  \intertext{$(3, 2), (-4, 6)$ を通るので傾きは $-\frac{4}{7}$}
+  y &= -\frac{4}{7}(x - 3) + 2 \nr
+  y &= -\frac{4}{7} x + \frac{26}{7}
+\end{align*}
+
+\paragraph{355 (4)}
+\begin{align*}
+  \intertext{$(-\sqrt{5}, 2), (-\sqrt{5}, -6)$ を通るので}
+  x &= -\sqrt{5}
+\end{align*}
+
+\paragraph{356 (1)}
+\begin{align*}
+  3x + 2y - 5 &= 0 \nr
+  y &= -\frac{3}{2} x + \frac{5}{2} \nr
+  \intertext{傾き $-\frac{3}{2}$，$y$ 切片 $\frac{5}{2}$ の直線}
+\end{align*}
+
+\paragraph{356 (2)}
+\begin{align*}
+  3y - 6 &= 0 \nr
+  y &= 2 \nr
+  \intertext{点 $(0, 2)$ を通り $x$ 軸に平行な直線}
+\end{align*}
+
+\paragraph{356 (3)}
+\begin{align*}
+  -3x + 7 &= 0 \nr
+  x &= \frac{7}{3} \nr
+  \intertext{点 $\left(\frac{7}{3}, 0\right)$ を通り $y$ 軸に平行な直線}
+\end{align*}
+
+\paragraph{357 (1)}
+\begin{align*}
+  x + 3y + 7 &= 0 \nr
+  y &= -\frac{x}{3} - \frac{7}{3} \nr
+  \intertext{求める直線は}
+  y &= -\frac{1}{3}(x - 5) - 3 \nr
+  y &= -\frac{1}{3} x - \frac{4}{3}
+\end{align*}
+
+\paragraph{357 (2)}
+\begin{align*}
+  5x - 2y + 3 &= 0 \nr
+  y &= \frac{5}{2} x + \frac{3}{2} \nr
+  \intertext{求める直線は}
+  y &= -\frac{2}{5}(x + 2) + 1 \nr
+  y &= -\frac{2}{5} x + \frac{1}{5}
+\end{align*}
+
+\paragraph{357 (3)}
+\begin{align*}
+  x &= 3
+\end{align*}
+
+\paragraph{357 (4)}
+\begin{align*}
+  y &= 7
+\end{align*}
+
+\paragraph{358}
+\begin{align*}
+  \intertext{線分に垂直で，線分の中点を通る直線を求める．}
+  \intertext{$(1, 4), (7, 2)$ の中点は $(4, 3)$，傾きは $-\frac{1}{3}$}
+  \intertext{垂直二等分線は}
+  y &= 3(x - 4) + 3 \nr
+  y &= 3x - 9
+\end{align*}
+
+\clearpage
+\begin{center}
+  \textbf{CHECK}\\
+\end{center}
+
+\paragraph{359 (1)}
+\begin{align*}
+  AB &= 10 \nr
+  AC &= \sqrt{(9 - 3)^2 + (2 + 6)^2} \nr
+  &= \sqrt{6^2 + 8^2} = 10 \nr
+  BC &= \sqrt{(3 + 1)^2 + (2 + 6)^2} \nr
+  &= \sqrt{4^2 + 8^2} = 4\sqrt{5} \nr
+  \intertext{$AB = AC$ の二等辺三角形}
+\end{align*}
+
+\paragraph{359 (2)}
+\begin{align*}
+  AB &= \sqrt{(-1 + 2)^2 + (1 + 2)^2} \nr
+  &= \sqrt{1 + 3^2} = \sqrt{10} \nr
+  AC &= \sqrt{(2 + 1)^2 + 1^2} \nr
+  &= \sqrt{3^2 + 1^2} = \sqrt{10} \nr
+  BC &= \sqrt{(2 + 2)^2 + 2^2} \nr
+  &= \sqrt{4^2 + 2^2} = 2\sqrt{5} \nr
+  \intertext{$AB = AC$，$BC = \sqrt{2} AB$ より，$\angle A = 90^\circ$ の直角二等辺三角形}
+\end{align*}
+
+\paragraph{360}
+\begin{align*}
+  \intertext{$P(p, 0)$ とする．$AP^2 = 2BP^2$ なので}
+  (p - 5)^2 + 4^2 &= 2\left\{ (p - 3)^2 + 2^2 \right\} \nr
+  p^2 - 10p + 41 &= 2(p^2 - 6p + 13) \nr
+  p^2 - 2p - 15 &= 0 \nr
+  (p - 5)(p + 3) &= 0 \nr
+  p &= -3, 5 \nr
+  \intertext{よって $P(-3, 0), (5, 0)$}
+\end{align*}
+
+\paragraph{361}
+\begin{align*}
+  \intertext{$P(p, -p)$ とする．$AP^2 = BP^2$ なので}
+  (5 - p)^2 + (2 + p)^2 &= (3 - p)^2 + (4 + p)^2 \nr
+  2p^2 - 6p + 29 &= 2p^2 + 2p + 25 \nr
+  -8p &= -4 \nr
+  p &= \frac{1}{2} \nr
+  \intertext{よって $P\left( \frac{1}{2}, -\frac{1}{2} \right)$}
+\end{align*}
+
+\paragraph{362}
+\begin{align*}
+  \intertext{求める点を $P(x, y)$ とすると $OP^2 = AP^2 = BP^2$}
+  &\begin{cases}
+    x^2 + y^2 = (x - 4)^2 + (y + 6)^2 \\
+    x^2 + y^2 = (x + 1)^2 + (y + 1)^2
+  \end{cases} \nr
+  &\begin{cases}
+    0 = -8x + 12y + 52 \\
+    0 = 2x + 2y + 2
+  \end{cases} \nr
+  &\begin{cases}
+    2x - 3y = 13 \\
+    2x + 2y = -2
+  \end{cases} \nr
+  &\begin{cases}
+    x = 2 \\
+    y = -3
+  \end{cases} \nr
+  \intertext{よって $P(2, -3)$}
+\end{align*}
+
+\paragraph{363}
+\begin{align*}
+  \intertext{$AB$ を $1:2$ に内分する点}
+  &\left( \frac{2 \times 3 + 1 \times 5}{3}, \frac{2 \times 2 + 1 \times 5}{3} \right) = \left( \frac{11}{3}, 3 \right) \nr
+  \intertext{$BA$ を $1:2$ に内分する点}
+  &\left( \frac{1 \times 3 + 2 \times 5}{3}, \frac{1 \times 2 + 2 \times 5}{3} \right) = \left( \frac{13}{3}, 4 \right)
+\end{align*}
+
+\paragraph{364}
+\begin{align*}
+  \intertext{$B(x_1, y_1)$，$C(x_2, y_2)$ とすると}
+  &M\left( \frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2} \right) \nr
+  \therefore\ &\begin{cases}
+    \dfrac{x_1 + x_2}{2} = -1 \\[2mm]
+    \dfrac{y_1 + y_2}{2} = 6
+  \end{cases} \nr
+  \iff &\begin{cases}
+    x_1 + x_2 = -2 \\
+    y_1 + y_2 = 12
+  \end{cases} \nr
+  \intertext{重心は}
+  &\left( \frac{2 + x_1 + x_2}{3}, \frac{3 + y_1 + y_2}{3} \right) \nr
+  &\left( \frac{2 - 2}{3}, \frac{3 + 12}{3} \right) \nr
+  &(0, 5)
+\end{align*}
+
+\paragraph{365}
+\begin{align*}
+  \intertext{対角線の交点は $AC$ の中点 $\left( \frac{3}{2}, 1 \right)$．これは $BD$ の中点に一致する．}
+  \therefore\ &\begin{cases}
+    \dfrac{-1 + x}{2} = \dfrac{3}{2} \\[2mm]
+    \dfrac{-1 + y}{2} = 1
+  \end{cases}
+  \text{ を解いて }
+  \begin{cases}
+    x = 4 \\
+    y = 3
+  \end{cases} \nr
+  &D(4, 3)
+\end{align*}
+
+\paragraph{366}
+\begin{align*}
+  &\begin{cases}
+    \dfrac{a + 2 + b}{3} = 3 \\[2mm]
+    \dfrac{3 + b - a}{3} = 2
+  \end{cases} \nr
+  &\begin{cases}
+    a + b = 7 \\
+    -a + b = 3
+  \end{cases} \nr
+  &\begin{cases}
+    a = 2 \\
+    b = 5
+  \end{cases}
+\end{align*}
+
+\paragraph{367}
+\begin{align*}
+  \intertext{$y = \tan 60^\circ \cdot x + b$ とおける（$b$：定数）}
+  y &= \sqrt{3} x + b \nr
+  \intertext{$(-3, 0)$ を通るので}
+  0 &= -3\sqrt{3} + b \nr
+  b &= 3\sqrt{3} \nr
+  y &= \sqrt{3} x + 3\sqrt{3}
+\end{align*}
+
+\paragraph{368}
+\begin{align*}
+  \intertext{$(3, 2), (5, 7)$ を通るので傾きは $\frac{5}{2}$}
+  y &= \frac{5}{2}(x - 3) + 2 \nr
+  y &= \frac{5}{2} x - \frac{11}{2}
+\end{align*}
+
+\paragraph{369}
+\begin{align*}
+  &\begin{cases}
+    x - 2y - 3 = 0 \\
+    x + y = 0
+  \end{cases}
+  \text{ を解いて }
+  \begin{cases}
+    x = 1 \\
+    y = -1
+  \end{cases} \nr
+  \intertext{交点は $(1, -1)$．$y = 3x + 1$ に平行なものは}
+  y &= 3(x - 1) - 1 \nr
+  y &= 3x - 4 \nr
+  \intertext{垂直なものは}
+  y &= -\frac{1}{3}(x - 1) - 1 \nr
+  y &= -\frac{1}{3} x - \frac{2}{3}
+\end{align*}
+
+\paragraph{370}
+\begin{align*}
+  4x + 3y - 5 = 0 &\iff \frac{8}{3} x + 2y - \frac{10}{3} = 0 \nr
+  \intertext{これが $ax + 2y + b = 0$ と同一の直線のとき}
+  &\begin{cases}
+    a = \dfrac{8}{3} \\[2mm]
+    b = -\dfrac{10}{3}
+  \end{cases}
+\end{align*}
+
+\paragraph{371}
+\begin{align*}
+  \intertext{$(1, 2), (5, 8)$ の中点は $(3, 5)$，傾きは $\frac{3}{2}$}
+  \intertext{垂直二等分線は}
+  y &= -\frac{2}{3}(x - 3) + 5 \nr
+  y &= -\frac{2}{3} x + 7
+\end{align*}
+
+\clearpage
+\begin{center}
+  \textbf{STEP UP}\\
+\end{center}
+
+\paragraph{372}
+\begin{align*}
+  \intertext{$A(a, b)$，$B(-c, -b)$，$C(c, -b)$ となるように座標軸を定める．}
+  \intertext{$BC$ の中点は $(0, -b)$，傾きは $0$ なので，$BC$ の垂直二等分線は}
+  x &= 0 \quad \text{①} \nr
+  \intertext{$AB$ の中点は $\left( \frac{a - c}{2}, 0 \right)$，傾きは $\frac{2b}{a + c}$}
+  \intertext{$AB$ の垂直二等分線は}
+  y &= -\frac{a + c}{2b}\left( x - \frac{a - c}{2} \right) \quad \text{②} \nr
+  \intertext{①，② の交点は}
+  y &= -\frac{a + c}{2b} \cdot \left( 0 - \frac{a - c}{2} \right) \nr
+  y &= \frac{a^2 - c^2}{4b} \nr
+  &\left( 0, \frac{a^2 - c^2}{4b} \right) \quad \text{③} \nr
+  \intertext{$AC$ の中点は $\left( \frac{a + c}{2}, 0 \right)$，傾きは $\frac{2b}{a - c}$}
+  \intertext{$AC$ の垂直二等分線は}
+  y &= -\frac{a - c}{2b}\left( x - \frac{a + c}{2} \right) \nr
+  \intertext{③ を代入すると}
+  \frac{a^2 - c^2}{4b} &= \frac{a^2 - c^2}{4b} \nr
+  \intertext{たしかに等号が成り立つ．}
+  \intertext{$\therefore$ 3辺の垂直二等分線は1点で交わる．}
+\end{align*}
+
+\paragraph{373}
+\begin{align*}
+  \intertext{$A(0, 4)$，$B(-3, 0)$，$C(3, 0)$ とする．}
+  \intertext{重心は}
+  &\left( \frac{0 - 3 + 3}{3}, \frac{4 + 0 + 0}{3} \right) \nr
+  &\left( 0, \frac{4}{3} \right) \nr
+  \intertext{$A$ から $BC$ に下ろした垂線は}
+  x &= 0 \quad \text{①} \nr
+  \intertext{$AC$ の傾きは $-\frac{4}{3}$ なので，$B$ から $AC$ に下ろした垂線は}
+  y &= \frac{3}{4}(x + 3) \nr
+  y &= \frac{3}{4} x + \frac{9}{4} \quad \text{②} \nr
+  \intertext{垂心は ①，② の交点なので $\left( 0, \frac{9}{4} \right)$}
+  \intertext{$BC$ の垂直二等分線は}
+  x &= 0 \quad \text{③} \nr
+  \intertext{$AC$ の中点は $\left( \frac{3}{2}, 2 \right)$ なので，$AC$ の垂直二等分線は}
+  y &= \frac{3}{4}\left( x - \frac{3}{2} \right) + 2 \nr
+  y &= \frac{3}{4} x + \frac{7}{8} \quad \text{④} \nr
+  \intertext{外心は ③，④ の交点なので $\left( 0, \frac{7}{8} \right)$}
+\end{align*}
+
+\paragraph{374}
+\begin{align*}
+  \intertext{$A(-a, 0)$，$B(a, 0)$，$C(b, c)$ となるように座標軸を定める．$M(0, 0)$ である．}
+  &\LHS - \RHS \nr
+  &= (b + a)^2 + c^2 + (b - a)^2 + c^2 \ret
+  - 2\left\{ a^2 + b^2 + c^2 \right\} \nr
+  &= a^2 + 2ab + b^2 + c^2 \ret
+  + a^2 - 2ab + b^2 + c^2 \ret
+  - 2a^2 - 2b^2 - 2c^2 \nr
+  &= 0 \nr
+  \intertext{成り立つ．}
+\end{align*}
+
+\paragraph{375}
+\begin{align*}
+  \intertext{3頂点を $(x_1, y_1), (x_2, y_2), (x_3, y_3)$ とする．}
+  &\begin{cases}
+    \dfrac{x_1 + x_2}{2} = 3 \\[2mm]
+    \dfrac{x_2 + x_3}{2} = 6 \\[2mm]
+    \dfrac{x_3 + x_1}{2} = 5
+  \end{cases}
+  \quad
+  \begin{cases}
+    \dfrac{y_1 + y_2}{2} = 2 \\[2mm]
+    \dfrac{y_2 + y_3}{2} = 1 \\[2mm]
+    \dfrac{y_3 + y_1}{2} = 0
+  \end{cases} \nr
+  &\begin{cases}
+    x_1 + x_2 = 6 \\
+    x_2 + x_3 = 12 \\
+    x_3 + x_1 = 10
+  \end{cases}
+  \quad
+  \begin{cases}
+    y_1 + y_2 = 4 \\
+    y_2 + y_3 = 2 \\
+    y_3 + y_1 = 0
+  \end{cases} \nr
+  \intertext{3式を加えて}
+  &x_1 + x_2 + x_3 = 14, \quad y_1 + y_2 + y_3 = 3 \nr
+  \therefore\ &\begin{cases}
+    x_1 = 2 \\
+    x_2 = 4 \\
+    x_3 = 8
+  \end{cases}
+  \quad
+  \begin{cases}
+    y_1 = 1 \\
+    y_2 = 3 \\
+    y_3 = -1
+  \end{cases} \nr
+  &(2, 1), (4, 3), (8, -1)
+\end{align*}
+
+\paragraph{376 (1)}
+\begin{align*}
+  \intertext{対称な点を $B(a, b)$，$A(3, 5)$ とすると，$AB$ の中点は $y = 2x$ 上にあるので}
+  \frac{5 + b}{2} &= 2 \cdot \frac{3 + a}{2} \nr
+  2a - b &= -1 \quad \text{①} \nr
+  \intertext{$AB$ は $y = 2x$ と垂直なので}
+  \frac{5 - b}{3 - a} \cdot 2 &= -1 \nr
+  10 - 2b &= -3 + a \nr
+  a + 2b &= 13 \quad \text{②} \nr
+  \intertext{① $\times 2 +$ ② より}
+  5a &= 11 \nr
+  a &= \frac{11}{5}, \quad b = \frac{27}{5} \nr
+  &\left( \frac{11}{5}, \frac{27}{5} \right)
+\end{align*}
+
+\paragraph{376 (2)}
+\begin{align*}
+  \intertext{対称な点を $B(a, b)$，$A(3, 5)$ とすると，$AB$ の中点が $(-2, 1)$}
+  \therefore\ &\begin{cases}
+    \dfrac{3 + a}{2} = -2 \\[2mm]
+    \dfrac{5 + b}{2} = 1
+  \end{cases}
+  \text{ を解いて }
+  \begin{cases}
+    a = -7 \\
+    b = -3
+  \end{cases} \nr
+  &(-7, -3)
+\end{align*}
+
+\paragraph{377 (1)}
+\begin{align*}
+  \intertext{$A(4, 2)$，$B(8, 4)$}
+  AB:\ y &= \frac{1}{2} x \nr
+  \intertext{$D$ は $A$ を通り，$AB$ に垂直な直線上にある．すなわち}
+  y &= -2(x - 4) + 2 \nr
+  y &= -2x + 10 \nr
+  \intertext{上にある．$D(d, -2d + 10)$ とすると，$AD^2 = AB^2$ なので}
+  &(d - 4)^2 + (-2d + 10 - 2)^2 \ret
+  = (8 - 4)^2 + (4 - 2)^2 \nr
+  &d^2 - 8d + 16 + 4d^2 - 32d + 64 \ret
+  = 16 + 4 \nr
+  5d^2 - 40d + 60 &= 0 \nr
+  d^2 - 8d + 12 &= 0 \nr
+  (d - 2)(d - 6) &= 0 \nr
+  d &= 2, 6 \nr
+  \therefore D(2, 6) &\text{ または } (6, -2) \nr
+  \intertext{$D$ は第1象限にあるので $D(2, 6)$}
+\end{align*}
+
+\paragraph{377 (2)}
+\begin{align*}
+  \intertext{対角線の交点は $BD$ の中点}
+  &(5, 5)
+\end{align*}
+
+\paragraph{377 (3)}
+\begin{align*}
+  \intertext{$C(p, q)$ とすると，$CA$ の中点が $(5, 5)$}
+  &\begin{cases}
+    \dfrac{p + 4}{2} = 5 \\[2mm]
+    \dfrac{q + 2}{2} = 5
+  \end{cases} \nr
+  &\begin{cases}
+    p = 6 \\
+    q = 8
+  \end{cases} \nr
+  &C(6, 8)
+\end{align*}
+
+\paragraph{378}
+\begin{align*}
+  (3 - 2a)x + (a - 2)y + (5a + 1) &= 0 \nr
+  (-2x + y + 5)a + (3x - 2y + 1) &= 0 \quad \text{①} \nr
+  \intertext{$\begin{cases}
+    -2x + y + 5 = 0 \quad \text{②} \\
+    3x - 2y + 1 = 0 \quad \text{③}
+  \end{cases}$
+  をみたす $(x, y)$ は $a$ に依らず ① の解である．}
+  \intertext{② $\times 2 +$ ③}
+  -x + 11 &= 0 \nr
+  x = 11, \quad y &= 17 \nr
+  \intertext{$\therefore$ $(11, 17)$ は $a$ に依らず直線上にある}
+  \intertext{$\iff$ 定点 $(11, 17)$ を通る．}
+\end{align*}
+
+\paragraph{379 (1)}
+\begin{align*}
+  \intertext{$A(a, b)$ とすると，$A$ は2直線の交点なので}
+  &\begin{cases}
+    b = 3a + 1 \\
+    a - 2b - 4 = 0
+  \end{cases}
+  \quad (*) \nr
+  \intertext{をみたす．}
+  \intertext{$y - 3x - 1 + k(x - 2y - 4) = 0$ に $(a, b)$ を代入すると}
+  &b - 3a - 1 + k(a - 2b - 4) = 0 \nr
+  \intertext{$(*)$ より，たしかに等号が成り立つ．}
+  \intertext{$\therefore$ $y - 3x - 1 + k(x - 2y - 4) = 0$ は $A$ を通る直線である．}
+\end{align*}
+
+\paragraph{379 (2)}
+\begin{align*}
+  \intertext{$(5, 1)$ を通るので}
+  1 - 15 - 1 + k(5 - 2 - 4) &= 0 \nr
+  -15 - k &= 0 \nr
+  k &= -15 \nr
+  y - 3x - 1 - 15(x - 2y - 4) &= 0 \nr
+  -18x + 31y + 59 &= 0
+\end{align*}
+
+\paragraph{379 (3)}
+\begin{align*}
+  \intertext{$3x + 4y = 5$ の傾きは $-\frac{3}{4}$}
+  \intertext{$\therefore$ $y - 3x - 1 + k(x - 2y - 4) = 0$ の傾きが $\frac{4}{3}$}
+  (1 - 2k)y + (k - 3)x - 1 - 4k &= 0 \nr
+  y &= \frac{k - 3}{2k - 1} x \ret
+  + \frac{1 + 4k}{1 - 2k} \nr
+  \frac{4}{3} &= \frac{k - 3}{2k - 1} \nr
+  4(2k - 1) &= 3(k - 3) \nr
+  5k &= -5 \nr
+  k &= -1 \nr
+  y - 3x - 1 - (x - 2y - 4) &= 0 \nr
+  -4x + 3y + 3 &= 0
+\end{align*}
+
+\paragraph{380 (1)}
+\begin{align*}
+  l_1:\ yk + (x - 1) &= 0 \nr
+  \intertext{$\begin{cases} y = 0 \\ x - 1 = 0 \end{cases}$ より $(1, 0)$ を通る}
+  l_2:\ xk + (x + 2y - 2) &= 0 \nr
+  \intertext{$\begin{cases} x = 0 \\ x + 2y - 2 = 0 \end{cases}$ より $(0, 1)$ を通る}
+\end{align*}
+
+\paragraph{380 (2)}
+\begin{align*}
+  \intertext{$k = 0$ で平行でないので}
+  l_1:\ y &= -\frac{1}{k} x + \frac{1}{k} \nr
+  l_2:\ y &= -\frac{k + 1}{2} x + 1 \nr
+  \intertext{平行のとき}
+  -\frac{1}{k} &= -\frac{k + 1}{2} \nr
+  2 &= k(k + 1) \nr
+  k^2 + k - 2 &= 0 \nr
+  (k + 2)(k - 1) &= 0 \nr
+  k &= -2, 1 \nr
+  \intertext{$k = 1$ のとき2直線は一致するので，$k = -2$ で平行}
+\end{align*}
+
+\paragraph{380 (3)}
+\begin{align*}
+  \intertext{$k = 0$ で垂直でないので，垂直のとき}
+  -\frac{1}{k} \cdot \left( -\frac{k + 1}{2} \right) &= -1 \nr
+  k + 1 &= -2k \nr
+  k &= -\frac{1}{3}
+\end{align*}
+
+\paragraph{380 (4)}
+\begin{align*}
+  \intertext{交点を $(X, Y)$ とすると
+  $\begin{cases}
+    X + kY = 1 \quad \text{①} \\
+    (k + 1)X + 2Y = 2 \quad \text{②}
+  \end{cases}$}
+  \intertext{① $\times X -$ ② $\times Y$}
+  X^2 - XY - 2Y^2 &= X - 2Y \nr
+  (X - 2Y)(X + Y) &= X - 2Y \nr
+  (X - 2Y)(X + Y - 1) &= 0 \nr
+  \intertext{$\therefore$ $X = 2Y$ または $X + Y - 1 = 0$}
+  \intertext{$X + Y = 1$ のとき，① より $(k - 1)Y = 0$．ただし $k \neq 1, -2$ なので $Y = 0, X = 1$ となり，② に代入すると $k = 1$ となるから不適．}
+  \intertext{$\therefore$ 交点は直線 $x = 2y$ 上にある．}
+\end{align*}
+
+\end{document}

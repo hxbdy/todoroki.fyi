@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+    <link rel="icon" href="../../img/Thumbnail.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>§1 点と直線　解答例｜6章 図形と式｜とどろき英数塾</title>
+    <meta name="description" content="新 基礎数学 改訂版（大日本図書）問題集「6章 §1 点と直線」の途中式つき解答例。2点間の距離・内分点と外分点・直線の方程式・2直線の平行と垂直を扱います。">
+    <link rel="canonical" href="https://todoroki.fyi/kaitou/basic/ch6-s1.html">
+    <link rel="stylesheet" href="../../css/sanitize.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/tex.css">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:title" content="§1 点と直線　解答例｜新 基礎数学 改訂版（大日本図書）">
+    <meta property="og:description" content="新 基礎数学 改訂版（大日本図書）問題集「6章 §1 点と直線」の途中式つき解答例。2点間の距離・内分点と外分点・直線の方程式・2直線の平行と垂直を扱います。">
+    <meta property="og:image" content="../../img/Thumbnail.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="とどろき英数塾">
+    <meta property="og:url" content="https://todoroki.fyi/kaitou/basic/ch6-s1.html">
+</head>
+<body id="top" class="u-fixed-bg">
+    <div id="wrapper">
+        <header class="p-header">
+            <div class="l-inner p-header__inner">
+                <div class="p-header__logo">
+                    <a href="../../">
+                        <h1 class="p-header__ttl">とどろき英数塾</h1>
+                    </a>
+                </div>
+                <div class="p-header__menu-wrapper">
+                    <button type="button" id="js-hamburger" class="p-header__hamburger c-hamburger" aria-label="メニューを開閉する" aria-controls="global-nav" aria-expanded="false">
+                        <span class="c-hamburger__line"></span>
+                    </button>
+                    <nav id="global-nav" class="p-header__menu">
+                        <ul class="p-header__menu-list">
+                            <li class="p-header__menu-item u-bold"><a href="../../index_old.html" lang="ja">旧版へ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#basic" lang="ja">基礎数学</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#linear" lang="ja">線形代数</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#integ1" lang="ja">微分積分Ⅰ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#integ2" lang="ja">微分積分Ⅱ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#probab" lang="ja">確率統計</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#applied" lang="ja">応用数学</a></li>
+                            <li class="p-header__menu-item u-bold"><a href="../../contact.html" lang="ja">連絡先</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="p-header__sns">
+                    <a href="https://discord.com/invite/dCeU9BKnT7" target="_blank" rel="noopener noreferrer">
+                        <img src="../../img/discord-mark-black.svg" alt="" width="22" height="18">
+                        <span class="p-header__discord">高専生のDiscord</span>
+                    </a>
+                    <br>
+                    <a href="../../about.html" target="_self">
+                        <span class="p-header__discord">運営者情報</span>
+                    </a>
+                    <br>
+                    <a href="../../privacy.html" target="_self">
+                        <span class="p-header__discord">プライバシーポリシー</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main class="l-top-main">
+            <div class="header-white"></div>
+            <div class="tex-container">
+                <article class="tex-page">
+                    <div class="tex-page__head">
+                        <div class="title">§1 点と直線　解答例</div>
+                        <p class="tex-page__meta">
+                            新 基礎数学 改訂版（大日本図書）　6章 図形と式
+                        </p>
+                        <p class="tex-page__links">
+                            問題集 349~380　／　<a href="../../math_pdf_file/basic_mathematics/Chapter6/pdf/%E7%AC%AC6%E7%AB%A0%C2%A71%E7%82%B9%E3%81%A8%E7%9B%B4%E7%B7%9A_349~380.pdf" target="_blank" rel="noopener">PDF版を開く</a>　／　<a href="../../index.html#basic">一覧へもどる</a>
+                        </p>
+                    </div>
+                    <div class="tex-page__body">
+<div class="tex-heading"><strong>6章 図形と式</strong><br>
+  <strong>1　点と直線</strong><br>
+  <strong>BASIC</strong></div><h2 class="tex-number">349</h2><div class="tex-math">\begin{align*}
+AB &amp;= \sqrt{4^2 + (-3)^2} = 5 \nr
+  OA &amp;= 4, \quad OB = 3
+\end{align*}</div><h2 class="tex-number">350 (1)</h2><p class="tex-intertext">求める点を \(P(p, 0)\) とする．\(AP^2 = BP^2\) なので</p><div class="tex-math">\begin{align*}
+(2 - p)^2 + 3^2 &amp;= (6 - p)^2 + 1^2 \nr
+  p^2 - 4p + 13 &amp;= p^2 - 12p + 37 \nr
+  8p &amp;= 24 \nr
+  p &amp;= 3
+\end{align*}</div><p class="tex-intertext">よって \((3, 0)\)</p><h2 class="tex-number">350 (2)</h2><p class="tex-intertext">求める点を \(P(0, p)\) とする．\(AP^2 = BP^2\) なので</p><div class="tex-math">\begin{align*}
+2^2 + (p - 3)^2 &amp;= 6^2 + (p - 1)^2 \nr
+  p^2 - 6p + 13 &amp;= p^2 - 2p + 37 \nr
+  -4p &amp;= 24 \nr
+  p &amp;= -6
+\end{align*}</div><p class="tex-intertext">よって \((0, -6)\)</p><h2 class="tex-number">350 (3)</h2><p class="tex-intertext">求める点を \(P(p, p)\) とする．\(AP^2 = BP^2\) なので</p><div class="tex-math">\begin{align*}
+(p - 2)^2 + (p - 3)^2 &amp;= (p - 6)^2 + (p - 1)^2 \nr
+  2p^2 - 10p + 13 &amp;= 2p^2 - 14p + 37 \nr
+  4p &amp;= 24 \nr
+  p &amp;= 6
+\end{align*}</div><p class="tex-intertext">よって \((6, 6)\)</p><h2 class="tex-number">351</h2><div class="tex-math">\begin{align*}
+P &amp;\left( \frac{2 \times 6 + 3 \times (-4)}{5}, \frac{2 \times 7 + 3 \times (-2)}{5} \right) \nr
+  P &amp;\left( 0, \frac{8}{5} \right) \nr
+  Q &amp;\left( \frac{3 \times 6 + 2 \times (-4)}{5}, \frac{3 \times 7 + 2 \times (-2)}{5} \right) \nr
+  Q &amp;\left( 2, \frac{17}{5} \right) \nr
+  M &amp;\left( \frac{6 - 4}{2}, \frac{7 - 2}{2} \right) \nr
+  M &amp;\left( 1, \frac{5}{2} \right)
+\end{align*}</div><h2 class="tex-number">352 (1)</h2><div class="tex-math">\begin{align*}
+&amp;\left( \frac{0 + 4 + 0}{3}, \frac{0 + 0 + 7}{3} \right) \nr
+  &amp;\left( \frac{4}{3}, \frac{7}{3} \right)
+\end{align*}</div><h2 class="tex-number">352 (2)</h2><div class="tex-math">\begin{align*}
+&amp;\left( \frac{4 + 0 + 8}{3}, \frac{0 + 7 + 7}{3} \right) \nr
+  &amp;\left( 4, \frac{14}{3} \right)
+\end{align*}</div><h2 class="tex-number">353</h2><p class="tex-intertext">\(C(x, y)\) とすると</p><div class="tex-math">\begin{align*}
+&amp;\left( \frac{3 + 7 + x}{3}, \frac{-2 + 6 + y}{3} \right) = (4, 3) \nr
+  &amp;\begin{cases}
+    10 + x = 12 \\
+    4 + y = 9
+  \end{cases}
+  \text{ を解いて }
+  \begin{cases}
+    x = 2 \\
+    y = 5
+  \end{cases} \nr
+  &amp;C(2, 5)
+\end{align*}</div><h2 class="tex-number">354 (1)</h2><div class="tex-math">\begin{align*}
+y &amp;= 4(x - 2) - 3 \nr
+  y &amp;= 4x - 11
+\end{align*}</div><h2 class="tex-number">354 (2)</h2><div class="tex-math">\begin{align*}
+y &amp;= \tan 30^\circ \cdot (x + 2) \nr
+  y &amp;= \frac{1}{\sqrt{3}} x + \frac{2}{\sqrt{3}}
+\end{align*}</div><h2 class="tex-number">355 (1)</h2><p class="tex-intertext">\((2, 5), (4, 1)\) を通るので傾きは \(-2\)</p><div class="tex-math">\begin{align*}
+y &amp;= -2(x - 2) + 5 \nr
+  y &amp;= -2x + 9
+\end{align*}</div><h2 class="tex-number">355 (2)</h2><p class="tex-intertext">\((-3, 7), (8, 7)\) を通るので</p><div class="tex-math">\begin{align*}
+y &amp;= 7
+\end{align*}</div><h2 class="tex-number">355 (3)</h2><p class="tex-intertext">\((3, 2), (-4, 6)\) を通るので傾きは \(-\frac{4}{7}\)</p><div class="tex-math">\begin{align*}
+y &amp;= -\frac{4}{7}(x - 3) + 2 \nr
+  y &amp;= -\frac{4}{7} x + \frac{26}{7}
+\end{align*}</div><h2 class="tex-number">355 (4)</h2><p class="tex-intertext">\((-\sqrt{5}, 2), (-\sqrt{5}, -6)\) を通るので</p><div class="tex-math">\begin{align*}
+x &amp;= -\sqrt{5}
+\end{align*}</div><h2 class="tex-number">356 (1)</h2><div class="tex-math">\begin{align*}
+3x + 2y - 5 &amp;= 0 \nr
+  y &amp;= -\frac{3}{2} x + \frac{5}{2}
+\end{align*}</div><p class="tex-intertext">傾き \(-\frac{3}{2}\)，\(y\) 切片 \(\frac{5}{2}\) の直線</p><h2 class="tex-number">356 (2)</h2><div class="tex-math">\begin{align*}
+3y - 6 &amp;= 0 \nr
+  y &amp;= 2
+\end{align*}</div><p class="tex-intertext">点 \((0, 2)\) を通り \(x\) 軸に平行な直線</p><h2 class="tex-number">356 (3)</h2><div class="tex-math">\begin{align*}
+-3x + 7 &amp;= 0 \nr
+  x &amp;= \frac{7}{3}
+\end{align*}</div><p class="tex-intertext">点 \(\left(\frac{7}{3}, 0\right)\) を通り \(y\) 軸に平行な直線</p><h2 class="tex-number">357 (1)</h2><div class="tex-math">\begin{align*}
+x + 3y + 7 &amp;= 0 \nr
+  y &amp;= -\frac{x}{3} - \frac{7}{3}
+\end{align*}</div><p class="tex-intertext">求める直線は</p><div class="tex-math">\begin{align*}
+y &amp;= -\frac{1}{3}(x - 5) - 3 \nr
+  y &amp;= -\frac{1}{3} x - \frac{4}{3}
+\end{align*}</div><h2 class="tex-number">357 (2)</h2><div class="tex-math">\begin{align*}
+5x - 2y + 3 &amp;= 0 \nr
+  y &amp;= \frac{5}{2} x + \frac{3}{2}
+\end{align*}</div><p class="tex-intertext">求める直線は</p><div class="tex-math">\begin{align*}
+y &amp;= -\frac{2}{5}(x + 2) + 1 \nr
+  y &amp;= -\frac{2}{5} x + \frac{1}{5}
+\end{align*}</div><h2 class="tex-number">357 (3)</h2><div class="tex-math">\begin{align*}
+x &amp;= 3
+\end{align*}</div><h2 class="tex-number">357 (4)</h2><div class="tex-math">\begin{align*}
+y &amp;= 7
+\end{align*}</div><h2 class="tex-number">358</h2><p class="tex-intertext">線分に垂直で，線分の中点を通る直線を求める．</p><p class="tex-intertext">\((1, 4), (7, 2)\) の中点は \((4, 3)\)，傾きは \(-\frac{1}{3}\)</p><p class="tex-intertext">垂直二等分線は</p><div class="tex-math">\begin{align*}
+y &amp;= 3(x - 4) + 3 \nr
+  y &amp;= 3x - 9
+\end{align*}</div><hr class="tex-pagebreak"><div class="tex-heading"><strong>CHECK</strong></div><h2 class="tex-number">359 (1)</h2><div class="tex-math">\begin{align*}
+AB &amp;= 10 \nr
+  AC &amp;= \sqrt{(9 - 3)^2 + (2 + 6)^2} \nr
+  &amp;= \sqrt{6^2 + 8^2} = 10 \nr
+  BC &amp;= \sqrt{(3 + 1)^2 + (2 + 6)^2} \nr
+  &amp;= \sqrt{4^2 + 8^2} = 4\sqrt{5}
+\end{align*}</div><p class="tex-intertext">\(AB = AC\) の二等辺三角形</p><h2 class="tex-number">359 (2)</h2><div class="tex-math">\begin{align*}
+AB &amp;= \sqrt{(-1 + 2)^2 + (1 + 2)^2} \nr
+  &amp;= \sqrt{1 + 3^2} = \sqrt{10} \nr
+  AC &amp;= \sqrt{(2 + 1)^2 + 1^2} \nr
+  &amp;= \sqrt{3^2 + 1^2} = \sqrt{10} \nr
+  BC &amp;= \sqrt{(2 + 2)^2 + 2^2} \nr
+  &amp;= \sqrt{4^2 + 2^2} = 2\sqrt{5}
+\end{align*}</div><p class="tex-intertext">\(AB = AC\)，\(BC = \sqrt{2} AB\) より，\(\angle A = 90^\circ\) の直角二等辺三角形</p><h2 class="tex-number">360</h2><p class="tex-intertext">\(P(p, 0)\) とする．\(AP^2 = 2BP^2\) なので</p><div class="tex-math">\begin{align*}
+(p - 5)^2 + 4^2 &amp;= 2\left\{ (p - 3)^2 + 2^2 \right\} \nr
+  p^2 - 10p + 41 &amp;= 2(p^2 - 6p + 13) \nr
+  p^2 - 2p - 15 &amp;= 0 \nr
+  (p - 5)(p + 3) &amp;= 0 \nr
+  p &amp;= -3, 5
+\end{align*}</div><p class="tex-intertext">よって \(P(-3, 0), (5, 0)\)</p><h2 class="tex-number">361</h2><p class="tex-intertext">\(P(p, -p)\) とする．\(AP^2 = BP^2\) なので</p><div class="tex-math">\begin{align*}
+(5 - p)^2 + (2 + p)^2 &amp;= (3 - p)^2 + (4 + p)^2 \nr
+  2p^2 - 6p + 29 &amp;= 2p^2 + 2p + 25 \nr
+  -8p &amp;= -4 \nr
+  p &amp;= \frac{1}{2}
+\end{align*}</div><p class="tex-intertext">よって \(P\left( \frac{1}{2}, -\frac{1}{2} \right)\)</p><h2 class="tex-number">362</h2><p class="tex-intertext">求める点を \(P(x, y)\) とすると \(OP^2 = AP^2 = BP^2\)</p><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    x^2 + y^2 = (x - 4)^2 + (y + 6)^2 \\
+    x^2 + y^2 = (x + 1)^2 + (y + 1)^2
+  \end{cases} \nr
+  &amp;\begin{cases}
+    0 = -8x + 12y + 52 \\
+    0 = 2x + 2y + 2
+  \end{cases} \nr
+  &amp;\begin{cases}
+    2x - 3y = 13 \\
+    2x + 2y = -2
+  \end{cases} \nr
+  &amp;\begin{cases}
+    x = 2 \\
+    y = -3
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">よって \(P(2, -3)\)</p><h2 class="tex-number">363</h2><p class="tex-intertext">\(AB\) を \(1:2\) に内分する点</p><div class="tex-math">\begin{align*}
+&amp;\left( \frac{2 \times 3 + 1 \times 5}{3}, \frac{2 \times 2 + 1 \times 5}{3} \right) = \left( \frac{11}{3}, 3 \right)
+\end{align*}</div><p class="tex-intertext">\(BA\) を \(1:2\) に内分する点</p><div class="tex-math">\begin{align*}
+&amp;\left( \frac{1 \times 3 + 2 \times 5}{3}, \frac{1 \times 2 + 2 \times 5}{3} \right) = \left( \frac{13}{3}, 4 \right)
+\end{align*}</div><h2 class="tex-number">364</h2><p class="tex-intertext">\(B(x_1, y_1)\)，\(C(x_2, y_2)\) とすると</p><div class="tex-math">\begin{align*}
+&amp;M\left( \frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2} \right) \nr
+  \therefore\ &amp;\begin{cases}
+    \dfrac{x_1 + x_2}{2} = -1 \\[2mm]
+    \dfrac{y_1 + y_2}{2} = 6
+  \end{cases} \nr
+  \iff &amp;\begin{cases}
+    x_1 + x_2 = -2 \\
+    y_1 + y_2 = 12
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">重心は</p><div class="tex-math">\begin{align*}
+&amp;\left( \frac{2 + x_1 + x_2}{3}, \frac{3 + y_1 + y_2}{3} \right) \nr
+  &amp;\left( \frac{2 - 2}{3}, \frac{3 + 12}{3} \right) \nr
+  &amp;(0, 5)
+\end{align*}</div><h2 class="tex-number">365</h2><p class="tex-intertext">対角線の交点は \(AC\) の中点 \(\left( \frac{3}{2}, 1 \right)\)．これは \(BD\) の中点に一致する．</p><div class="tex-math">\begin{align*}
+\therefore\ &amp;\begin{cases}
+    \dfrac{-1 + x}{2} = \dfrac{3}{2} \\[2mm]
+    \dfrac{-1 + y}{2} = 1
+  \end{cases}
+  \text{ を解いて }
+  \begin{cases}
+    x = 4 \\
+    y = 3
+  \end{cases} \nr
+  &amp;D(4, 3)
+\end{align*}</div><h2 class="tex-number">366</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    \dfrac{a + 2 + b}{3} = 3 \\[2mm]
+    \dfrac{3 + b - a}{3} = 2
+  \end{cases} \nr
+  &amp;\begin{cases}
+    a + b = 7 \\
+    -a + b = 3
+  \end{cases} \nr
+  &amp;\begin{cases}
+    a = 2 \\
+    b = 5
+  \end{cases}
+\end{align*}</div><h2 class="tex-number">367</h2><p class="tex-intertext">\(y = \tan 60^\circ \cdot x + b\) とおける（\(b\)：定数）</p><div class="tex-math">\begin{align*}
+y &amp;= \sqrt{3} x + b
+\end{align*}</div><p class="tex-intertext">\((-3, 0)\) を通るので</p><div class="tex-math">\begin{align*}
+0 &amp;= -3\sqrt{3} + b \nr
+  b &amp;= 3\sqrt{3} \nr
+  y &amp;= \sqrt{3} x + 3\sqrt{3}
+\end{align*}</div><h2 class="tex-number">368</h2><p class="tex-intertext">\((3, 2), (5, 7)\) を通るので傾きは \(\frac{5}{2}\)</p><div class="tex-math">\begin{align*}
+y &amp;= \frac{5}{2}(x - 3) + 2 \nr
+  y &amp;= \frac{5}{2} x - \frac{11}{2}
+\end{align*}</div><h2 class="tex-number">369</h2><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    x - 2y - 3 = 0 \\
+    x + y = 0
+  \end{cases}
+  \text{ を解いて }
+  \begin{cases}
+    x = 1 \\
+    y = -1
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">交点は \((1, -1)\)．\(y = 3x + 1\) に平行なものは</p><div class="tex-math">\begin{align*}
+y &amp;= 3(x - 1) - 1 \nr
+  y &amp;= 3x - 4
+\end{align*}</div><p class="tex-intertext">垂直なものは</p><div class="tex-math">\begin{align*}
+y &amp;= -\frac{1}{3}(x - 1) - 1 \nr
+  y &amp;= -\frac{1}{3} x - \frac{2}{3}
+\end{align*}</div><h2 class="tex-number">370</h2><div class="tex-math">\begin{align*}
+4x + 3y - 5 = 0 &amp;\iff \frac{8}{3} x + 2y - \frac{10}{3} = 0
+\end{align*}</div><p class="tex-intertext">これが \(ax + 2y + b = 0\) と同一の直線のとき</p><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    a = \dfrac{8}{3} \\[2mm]
+    b = -\dfrac{10}{3}
+  \end{cases}
+\end{align*}</div><h2 class="tex-number">371</h2><p class="tex-intertext">\((1, 2), (5, 8)\) の中点は \((3, 5)\)，傾きは \(\frac{3}{2}\)</p><p class="tex-intertext">垂直二等分線は</p><div class="tex-math">\begin{align*}
+y &amp;= -\frac{2}{3}(x - 3) + 5 \nr
+  y &amp;= -\frac{2}{3} x + 7
+\end{align*}</div><hr class="tex-pagebreak"><div class="tex-heading"><strong>STEP UP</strong></div><h2 class="tex-number">372</h2><p class="tex-intertext">\(A(a, b)\)，\(B(-c, -b)\)，\(C(c, -b)\) となるように座標軸を定める．</p><p class="tex-intertext">\(BC\) の中点は \((0, -b)\)，傾きは \(0\) なので，\(BC\) の垂直二等分線は</p><div class="tex-math">\begin{align*}
+x &amp;= 0 \quad \text{①}
+\end{align*}</div><p class="tex-intertext">\(AB\) の中点は \(\left( \frac{a - c}{2}, 0 \right)\)，傾きは \(\frac{2b}{a + c}\)</p><p class="tex-intertext">\(AB\) の垂直二等分線は</p><div class="tex-math">\begin{align*}
+y &amp;= -\frac{a + c}{2b}\left( x - \frac{a - c}{2} \right) \quad \text{②}
+\end{align*}</div><p class="tex-intertext">①，② の交点は</p><div class="tex-math">\begin{align*}
+y &amp;= -\frac{a + c}{2b} \cdot \left( 0 - \frac{a - c}{2} \right) \nr
+  y &amp;= \frac{a^2 - c^2}{4b} \nr
+  &amp;\left( 0, \frac{a^2 - c^2}{4b} \right) \quad \text{③}
+\end{align*}</div><p class="tex-intertext">\(AC\) の中点は \(\left( \frac{a + c}{2}, 0 \right)\)，傾きは \(\frac{2b}{a - c}\)</p><p class="tex-intertext">\(AC\) の垂直二等分線は</p><div class="tex-math">\begin{align*}
+y &amp;= -\frac{a - c}{2b}\left( x - \frac{a + c}{2} \right)
+\end{align*}</div><p class="tex-intertext">③ を代入すると</p><div class="tex-math">\begin{align*}
+\frac{a^2 - c^2}{4b} &amp;= \frac{a^2 - c^2}{4b}
+\end{align*}</div><p class="tex-intertext">たしかに等号が成り立つ．</p><p class="tex-intertext">\(\therefore\) 3辺の垂直二等分線は1点で交わる．</p><h2 class="tex-number">373</h2><p class="tex-intertext">\(A(0, 4)\)，\(B(-3, 0)\)，\(C(3, 0)\) とする．</p><p class="tex-intertext">重心は</p><div class="tex-math">\begin{align*}
+&amp;\left( \frac{0 - 3 + 3}{3}, \frac{4 + 0 + 0}{3} \right) \nr
+  &amp;\left( 0, \frac{4}{3} \right)
+\end{align*}</div><p class="tex-intertext">\(A\) から \(BC\) に下ろした垂線は</p><div class="tex-math">\begin{align*}
+x &amp;= 0 \quad \text{①}
+\end{align*}</div><p class="tex-intertext">\(AC\) の傾きは \(-\frac{4}{3}\) なので，\(B\) から \(AC\) に下ろした垂線は</p><div class="tex-math">\begin{align*}
+y &amp;= \frac{3}{4}(x + 3) \nr
+  y &amp;= \frac{3}{4} x + \frac{9}{4} \quad \text{②}
+\end{align*}</div><p class="tex-intertext">垂心は ①，② の交点なので \(\left( 0, \frac{9}{4} \right)\)</p><p class="tex-intertext">\(BC\) の垂直二等分線は</p><div class="tex-math">\begin{align*}
+x &amp;= 0 \quad \text{③}
+\end{align*}</div><p class="tex-intertext">\(AC\) の中点は \(\left( \frac{3}{2}, 2 \right)\) なので，\(AC\) の垂直二等分線は</p><div class="tex-math">\begin{align*}
+y &amp;= \frac{3}{4}\left( x - \frac{3}{2} \right) + 2 \nr
+  y &amp;= \frac{3}{4} x + \frac{7}{8} \quad \text{④}
+\end{align*}</div><p class="tex-intertext">外心は ③，④ の交点なので \(\left( 0, \frac{7}{8} \right)\)</p><h2 class="tex-number">374</h2><p class="tex-intertext">\(A(-a, 0)\)，\(B(a, 0)\)，\(C(b, c)\) となるように座標軸を定める．\(M(0, 0)\) である．</p><div class="tex-math">\begin{align*}
+&amp;\LHS - \RHS \nr
+  &amp;= (b + a)^2 + c^2 + (b - a)^2 + c^2 \ret
+  - 2\left\{ a^2 + b^2 + c^2 \right\} \nr
+  &amp;= a^2 + 2ab + b^2 + c^2 \ret
+  + a^2 - 2ab + b^2 + c^2 \ret
+  - 2a^2 - 2b^2 - 2c^2 \nr
+  &amp;= 0
+\end{align*}</div><p class="tex-intertext">成り立つ．</p><h2 class="tex-number">375</h2><p class="tex-intertext">3頂点を \((x_1, y_1), (x_2, y_2), (x_3, y_3)\) とする．</p><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    \dfrac{x_1 + x_2}{2} = 3 \\[2mm]
+    \dfrac{x_2 + x_3}{2} = 6 \\[2mm]
+    \dfrac{x_3 + x_1}{2} = 5
+  \end{cases}
+  \quad
+  \begin{cases}
+    \dfrac{y_1 + y_2}{2} = 2 \\[2mm]
+    \dfrac{y_2 + y_3}{2} = 1 \\[2mm]
+    \dfrac{y_3 + y_1}{2} = 0
+  \end{cases} \nr
+  &amp;\begin{cases}
+    x_1 + x_2 = 6 \\
+    x_2 + x_3 = 12 \\
+    x_3 + x_1 = 10
+  \end{cases}
+  \quad
+  \begin{cases}
+    y_1 + y_2 = 4 \\
+    y_2 + y_3 = 2 \\
+    y_3 + y_1 = 0
+  \end{cases}
+\end{align*}</div><p class="tex-intertext">3式を加えて</p><div class="tex-math">\begin{align*}
+&amp;x_1 + x_2 + x_3 = 14, \quad y_1 + y_2 + y_3 = 3 \nr
+  \therefore\ &amp;\begin{cases}
+    x_1 = 2 \\
+    x_2 = 4 \\
+    x_3 = 8
+  \end{cases}
+  \quad
+  \begin{cases}
+    y_1 = 1 \\
+    y_2 = 3 \\
+    y_3 = -1
+  \end{cases} \nr
+  &amp;(2, 1), (4, 3), (8, -1)
+\end{align*}</div><h2 class="tex-number">376 (1)</h2><p class="tex-intertext">対称な点を \(B(a, b)\)，\(A(3, 5)\) とすると，\(AB\) の中点は \(y = 2x\) 上にあるので</p><div class="tex-math">\begin{align*}
+\frac{5 + b}{2} &amp;= 2 \cdot \frac{3 + a}{2} \nr
+  2a - b &amp;= -1 \quad \text{①}
+\end{align*}</div><p class="tex-intertext">\(AB\) は \(y = 2x\) と垂直なので</p><div class="tex-math">\begin{align*}
+\frac{5 - b}{3 - a} \cdot 2 &amp;= -1 \nr
+  10 - 2b &amp;= -3 + a \nr
+  a + 2b &amp;= 13 \quad \text{②}
+\end{align*}</div><p class="tex-intertext">① \(\times 2 +\) ② より</p><div class="tex-math">\begin{align*}
+5a &amp;= 11 \nr
+  a &amp;= \frac{11}{5}, \quad b = \frac{27}{5} \nr
+  &amp;\left( \frac{11}{5}, \frac{27}{5} \right)
+\end{align*}</div><h2 class="tex-number">376 (2)</h2><p class="tex-intertext">対称な点を \(B(a, b)\)，\(A(3, 5)\) とすると，\(AB\) の中点が \((-2, 1)\)</p><div class="tex-math">\begin{align*}
+\therefore\ &amp;\begin{cases}
+    \dfrac{3 + a}{2} = -2 \\[2mm]
+    \dfrac{5 + b}{2} = 1
+  \end{cases}
+  \text{ を解いて }
+  \begin{cases}
+    a = -7 \\
+    b = -3
+  \end{cases} \nr
+  &amp;(-7, -3)
+\end{align*}</div><h2 class="tex-number">377 (1)</h2><p class="tex-intertext">\(A(4, 2)\)，\(B(8, 4)\)</p><div class="tex-math">\begin{align*}
+AB:\ y &amp;= \frac{1}{2} x
+\end{align*}</div><p class="tex-intertext">\(D\) は \(A\) を通り，\(AB\) に垂直な直線上にある．すなわち</p><div class="tex-math">\begin{align*}
+y &amp;= -2(x - 4) + 2 \nr
+  y &amp;= -2x + 10
+\end{align*}</div><p class="tex-intertext">上にある．\(D(d, -2d + 10)\) とすると，\(AD^2 = AB^2\) なので</p><div class="tex-math">\begin{align*}
+&amp;(d - 4)^2 + (-2d + 10 - 2)^2 \ret
+  = (8 - 4)^2 + (4 - 2)^2 \nr
+  &amp;d^2 - 8d + 16 + 4d^2 - 32d + 64 \ret
+  = 16 + 4 \nr
+  5d^2 - 40d + 60 &amp;= 0 \nr
+  d^2 - 8d + 12 &amp;= 0 \nr
+  (d - 2)(d - 6) &amp;= 0 \nr
+  d &amp;= 2, 6 \nr
+  \therefore D(2, 6) &amp;\text{ または } (6, -2)
+\end{align*}</div><p class="tex-intertext">\(D\) は第1象限にあるので \(D(2, 6)\)</p><h2 class="tex-number">377 (2)</h2><p class="tex-intertext">対角線の交点は \(BD\) の中点</p><div class="tex-math">\begin{align*}
+&amp;(5, 5)
+\end{align*}</div><h2 class="tex-number">377 (3)</h2><p class="tex-intertext">\(C(p, q)\) とすると，\(CA\) の中点が \((5, 5)\)</p><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    \dfrac{p + 4}{2} = 5 \\[2mm]
+    \dfrac{q + 2}{2} = 5
+  \end{cases} \nr
+  &amp;\begin{cases}
+    p = 6 \\
+    q = 8
+  \end{cases} \nr
+  &amp;C(6, 8)
+\end{align*}</div><h2 class="tex-number">378</h2><div class="tex-math">\begin{align*}
+(3 - 2a)x + (a - 2)y + (5a + 1) &amp;= 0 \nr
+  (-2x + y + 5)a + (3x - 2y + 1) &amp;= 0 \quad \text{①}
+\end{align*}</div><p class="tex-intertext">$\begin{cases}
+    -2x + y + 5 = 0 \quad \text{②} \\
+    3x - 2y + 1 = 0 \quad \text{③}
+  \end{cases}$
+  をみたす \((x, y)\) は \(a\) に依らず ① の解である．</p><p class="tex-intertext">② \(\times 2 +\) ③</p><div class="tex-math">\begin{align*}
+-x + 11 &amp;= 0 \nr
+  x = 11, \quad y &amp;= 17
+\end{align*}</div><p class="tex-intertext">\(\therefore\) \((11, 17)\) は \(a\) に依らず直線上にある</p><p class="tex-intertext">\(\iff\) 定点 \((11, 17)\) を通る．</p><h2 class="tex-number">379 (1)</h2><p class="tex-intertext">\(A(a, b)\) とすると，\(A\) は2直線の交点なので</p><div class="tex-math">\begin{align*}
+&amp;\begin{cases}
+    b = 3a + 1 \\
+    a - 2b - 4 = 0
+  \end{cases}
+  \quad (*)
+\end{align*}</div><p class="tex-intertext">をみたす．</p><p class="tex-intertext">\(y - 3x - 1 + k(x - 2y - 4) = 0\) に \((a, b)\) を代入すると</p><div class="tex-math">\begin{align*}
+&amp;b - 3a - 1 + k(a - 2b - 4) = 0
+\end{align*}</div><p class="tex-intertext">\((*)\) より，たしかに等号が成り立つ．</p><p class="tex-intertext">\(\therefore\) \(y - 3x - 1 + k(x - 2y - 4) = 0\) は \(A\) を通る直線である．</p><h2 class="tex-number">379 (2)</h2><p class="tex-intertext">\((5, 1)\) を通るので</p><div class="tex-math">\begin{align*}
+1 - 15 - 1 + k(5 - 2 - 4) &amp;= 0 \nr
+  -15 - k &amp;= 0 \nr
+  k &amp;= -15 \nr
+  y - 3x - 1 - 15(x - 2y - 4) &amp;= 0 \nr
+  -18x + 31y + 59 &amp;= 0
+\end{align*}</div><h2 class="tex-number">379 (3)</h2><p class="tex-intertext">\(3x + 4y = 5\) の傾きは \(-\frac{3}{4}\)</p><p class="tex-intertext">\(\therefore\) \(y - 3x - 1 + k(x - 2y - 4) = 0\) の傾きが \(\frac{4}{3}\)</p><div class="tex-math">\begin{align*}
+(1 - 2k)y + (k - 3)x - 1 - 4k &amp;= 0 \nr
+  y &amp;= \frac{k - 3}{2k - 1} x \ret
+  + \frac{1 + 4k}{1 - 2k} \nr
+  \frac{4}{3} &amp;= \frac{k - 3}{2k - 1} \nr
+  4(2k - 1) &amp;= 3(k - 3) \nr
+  5k &amp;= -5 \nr
+  k &amp;= -1 \nr
+  y - 3x - 1 - (x - 2y - 4) &amp;= 0 \nr
+  -4x + 3y + 3 &amp;= 0
+\end{align*}</div><h2 class="tex-number">380 (1)</h2><div class="tex-math">\begin{align*}
+l_1:\ yk + (x - 1) &amp;= 0
+\end{align*}</div><p class="tex-intertext">\(\begin{cases} y = 0 \\ x - 1 = 0 \end{cases}\) より \((1, 0)\) を通る</p><div class="tex-math">\begin{align*}
+l_2:\ xk + (x + 2y - 2) &amp;= 0
+\end{align*}</div><p class="tex-intertext">\(\begin{cases} x = 0 \\ x + 2y - 2 = 0 \end{cases}\) より \((0, 1)\) を通る</p><h2 class="tex-number">380 (2)</h2><p class="tex-intertext">\(k = 0\) で平行でないので</p><div class="tex-math">\begin{align*}
+l_1:\ y &amp;= -\frac{1}{k} x + \frac{1}{k} \nr
+  l_2:\ y &amp;= -\frac{k + 1}{2} x + 1
+\end{align*}</div><p class="tex-intertext">平行のとき</p><div class="tex-math">\begin{align*}
+-\frac{1}{k} &amp;= -\frac{k + 1}{2} \nr
+  2 &amp;= k(k + 1) \nr
+  k^2 + k - 2 &amp;= 0 \nr
+  (k + 2)(k - 1) &amp;= 0 \nr
+  k &amp;= -2, 1
+\end{align*}</div><p class="tex-intertext">\(k = 1\) のとき2直線は一致するので，\(k = -2\) で平行</p><h2 class="tex-number">380 (3)</h2><p class="tex-intertext">\(k = 0\) で垂直でないので，垂直のとき</p><div class="tex-math">\begin{align*}
+-\frac{1}{k} \cdot \left( -\frac{k + 1}{2} \right) &amp;= -1 \nr
+  k + 1 &amp;= -2k \nr
+  k &amp;= -\frac{1}{3}
+\end{align*}</div><h2 class="tex-number">380 (4)</h2><p class="tex-intertext">交点を \((X, Y)\) とすると
+  $\begin{cases}
+    X + kY = 1 \quad \text{①} \\
+    (k + 1)X + 2Y = 2 \quad \text{②}
+  \end{cases}$</p><p class="tex-intertext">① \(\times X -\) ② \(\times Y\)</p><div class="tex-math">\begin{align*}
+X^2 - XY - 2Y^2 &amp;= X - 2Y \nr
+  (X - 2Y)(X + Y) &amp;= X - 2Y \nr
+  (X - 2Y)(X + Y - 1) &amp;= 0
+\end{align*}</div><p class="tex-intertext">\(\therefore\) \(X = 2Y\) または \(X + Y - 1 = 0\)</p><p class="tex-intertext">\(X + Y = 1\) のとき，① より \((k - 1)Y = 0\)．ただし \(k \neq 1, -2\) なので \(Y = 0, X = 1\) となり，② に代入すると \(k = 1\) となるから不適．</p><p class="tex-intertext">\(\therefore\) 交点は直線 \(x = 2y\) 上にある．</p>
+                    </div>
+                    <p class="tex-page__note">
+                        ブラウザ上での描画のため、PDF版とは体裁が異なる場合があります。<br>
+                        ここに記す解法が最適なものとは限りません。途中式の丸写しはあなたのためになりません。学習の参考程度にご活用ください。<br>
+                        誤字・誤値等にお気づきの際は<a href="../../contact.html">連絡先</a>までご連絡ください。
+                    </p>
+                </article>
+            </div>
+        </main>
+    </div><!-- /#wrapper -->
+    <script>window.__TEX_MACROS = {"Re":"\\operatorname{Re}","Im":"\\operatorname{Im}","proof":"\\textbf{証明}　","qed":"{\\rule{0.5zw}{1zh}}","E":"\\mathrm{e}","D":"\\mathrm {d}","I":"\\mathrm {i}","LHS":"(\\mathrm{LHS})","RHS":"(\\mathrm{RHS})","hc":"\\mathrm{h.c.}","cc":"\\mathrm{c.c.}","ret":"\\notag\\\\&\\qquad","nr":"\\notag\\\\","Arg":"\\operatorname{Arg}","for":["\\quad\\mathrm{for\\ \\ }#1",1],"sgn":"\\operatorname{sgn}","Tr":"\\operatorname{Tr}","AAA":"\\mathaccent 23\\mathrm{A}","abs":["{\\left\\rvert #1 \\right\\lvert}",1]};</script>
+    <script src="../../js/script.js"></script>
+    <script src="../../js/tex-page.js"></script>
+</body>
+</html>
