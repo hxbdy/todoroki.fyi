@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+    <link rel="icon" href="../../img/Thumbnail.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>§1 場合の数　解答例｜7章 場合の数と数列｜とどろき英数塾</title>
+    <meta name="description" content="新 基礎数学 改訂版（大日本図書）問題集「7章 §1 場合の数」の途中式つき解答例。和の法則・積の法則・順列・組合せ・二項定理を扱います。">
+    <link rel="canonical" href="https://todoroki.fyi/kaitou/basic/ch7-s1.html">
+    <link rel="stylesheet" href="../../css/sanitize.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/tex.css">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:title" content="§1 場合の数　解答例｜新 基礎数学 改訂版（大日本図書）">
+    <meta property="og:description" content="新 基礎数学 改訂版（大日本図書）問題集「7章 §1 場合の数」の途中式つき解答例。和の法則・積の法則・順列・組合せ・二項定理を扱います。">
+    <meta property="og:image" content="../../img/Thumbnail.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="とどろき英数塾">
+    <meta property="og:url" content="https://todoroki.fyi/kaitou/basic/ch7-s1.html">
+</head>
+<body id="top" class="u-fixed-bg">
+    <div id="wrapper">
+        <header class="p-header">
+            <div class="l-inner p-header__inner">
+                <div class="p-header__logo">
+                    <a href="../../">
+                        <h1 class="p-header__ttl">とどろき英数塾</h1>
+                    </a>
+                </div>
+                <div class="p-header__menu-wrapper">
+                    <button type="button" id="js-hamburger" class="p-header__hamburger c-hamburger" aria-label="メニューを開閉する" aria-controls="global-nav" aria-expanded="false">
+                        <span class="c-hamburger__line"></span>
+                    </button>
+                    <nav id="global-nav" class="p-header__menu">
+                        <ul class="p-header__menu-list">
+                            <li class="p-header__menu-item u-bold"><a href="../../index_old.html" lang="ja">旧版へ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#basic" lang="ja">基礎数学</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#linear" lang="ja">線形代数</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#integ1" lang="ja">微分積分Ⅰ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#integ2" lang="ja">微分積分Ⅱ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#probab" lang="ja">確率統計</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#applied" lang="ja">応用数学</a></li>
+                            <li class="p-header__menu-item u-bold"><a href="../../contact.html" lang="ja">連絡先</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="p-header__sns">
+                    <a href="https://discord.com/invite/dCeU9BKnT7" target="_blank" rel="noopener noreferrer">
+                        <img src="../../img/discord-mark-black.svg" alt="" width="22" height="18">
+                        <span class="p-header__discord">高専生のDiscord</span>
+                    </a>
+                    <br>
+                    <a href="../../about.html" target="_self">
+                        <span class="p-header__discord">運営者情報</span>
+                    </a>
+                    <br>
+                    <a href="../../privacy.html" target="_self">
+                        <span class="p-header__discord">プライバシーポリシー</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main class="l-top-main">
+            <div class="header-white"></div>
+            <div class="tex-container">
+                <article class="tex-page">
+                    <div class="tex-page__head">
+                        <div class="title">§1 場合の数　解答例</div>
+                        <p class="tex-page__meta">
+                            新 基礎数学 改訂版（大日本図書）　7章 場合の数と数列
+                        </p>
+                        <p class="tex-page__links">
+                            問題集 425~467　／　<a href="../../math_pdf_file/basic_mathematics/Chapter7/pdf/%E7%AC%AC7%E7%AB%A0%C2%A71%E5%A0%B4%E5%90%88%E3%81%AE%E6%95%B0_425~467.pdf" target="_blank" rel="noopener">PDF版を開く</a>　／　<a href="../../index.html#basic">一覧へもどる</a>
+                        </p>
+                    </div>
+                    <div class="tex-page__body">
+<div class="tex-heading"><strong>7章 場合の数と数列</strong><br>
+  <strong>1　場合の数</strong><br>
+  <strong>BASIC</strong></div><h2 class="tex-number">425 (1)</h2><div class="tex-math">\begin{align*}
+243 &amp;= 9 \times 27 \nr
+  &amp;= 3^5
+\end{align*}</div><p class="tex-intertext">よって約数の個数は</p><div class="tex-math">\begin{align*}
+5 + 1 &amp;= 6 \text{ 個}
+\end{align*}</div><h2 class="tex-number">425 (2)</h2><div class="tex-math">\begin{align*}
+144 &amp;= 12^2 \nr
+  &amp;= 2^4 \times 3^2 \nr
+  5 \times 3 &amp;= 15 \text{ 個}
+\end{align*}</div><h2 class="tex-number">425 (3)</h2><div class="tex-math">\begin{align*}
+3240 &amp;= 10 \times 9 \times 36 \nr
+  &amp;= 2^3 \times 3^4 \times 5 \nr
+  4 \times 5 \times 2 &amp;= 40 \text{ 個}
+\end{align*}</div><h2 class="tex-number">426 (1)</h2><div class="tex-math">\begin{align*}
+(x+1)^3 \quad &amp;4 \text{ 個}
+\end{align*}</div><h2 class="tex-number">426 (2)</h2><div class="tex-math">\begin{align*}
+&amp;(x+1)^2 (x-1)^3 \nr
+  &amp;3 \times 4 = 12 \text{ 個}
+\end{align*}</div><h2 class="tex-number">426 (3)</h2><div class="tex-math">\begin{align*}
+x^6 - x^2 &amp;= x^2 (x^4 - 1) \nr
+  &amp;= x^2 (x^2 + 1)(x^2 - 1) \nr
+  &amp;= x^2 (x^2 + 1)(x + 1)(x - 1) \nr
+  3 \times 2 \times 2 \times 2 &amp;= 24 \text{ 個}
+\end{align*}</div><h2 class="tex-number">427</h2><div class="tex-math">\begin{align*}
+y = 1 \text{ のとき } x \leqq 14 &amp; \quad 14 \text{ 個} \nr
+  y = 2 \text{ のとき } x \leqq 8 &amp; \quad 8 \text{ 個} \nr
+  y = 3 \text{ のとき } x \leqq 2 &amp; \quad 2 \text{ 個}
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+14 + 8 + 2 &amp;= 24 \text{ 個}
+\end{align*}</div><h2 class="tex-number">428</h2><div class="tex-math">\begin{align*}
+x = 1 \text{ のとき } &amp; (y, z) = (1, 5) \sim (5, 1) \quad 5 \text{ 個} \nr
+  x = 2 \text{ のとき } &amp; (y, z) = (1, 3) \sim (3, 1) \quad 3 \text{ 個} \nr
+  x = 3 \text{ のとき } &amp; (y, z) = (1, 1) \quad 1 \text{ 個}
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+5 + 3 + 1 &amp;= 9 \text{ 個}
+\end{align*}</div><h2 class="tex-number">429</h2><div class="tex-math">\begin{align*}
+(R, B, W) = \ &amp;(1, 1, 2), (1, 2, 3), (1, 3, 4), \nr
+  &amp;(1, 4, 5), (1, 5, 6), \nr
+  &amp;(2, 1, 3), (2, 2, 4), (2, 3, 5), \nr
+  &amp;(2, 4, 6), \nr
+  &amp;(3, 1, 4), (3, 2, 5), (3, 3, 6), \nr
+  &amp;(4, 1, 5), (4, 2, 6), \nr
+  &amp;(5, 1, 6)
+\end{align*}</div><p class="tex-intertext">よって \(15\) 通り</p><h2 class="tex-number">430 (1)</h2><div class="tex-math">\begin{align*}
+{}_5 \mathrm{P}_1 &amp;= 5
+\end{align*}</div><h2 class="tex-number">430 (2)</h2><div class="tex-math">\begin{align*}
+{}_5 \mathrm{P}_4 &amp;= 5 \cdot 4 \cdot 3 \cdot 2 \nr
+  &amp;= 120
+\end{align*}</div><h2 class="tex-number">430 (3)</h2><div class="tex-math">\begin{align*}
+{}_6 \mathrm{P}_2 &amp;= 6 \cdot 5 \nr
+  &amp;= 30
+\end{align*}</div><h2 class="tex-number">430 (4)</h2><div class="tex-math">\begin{align*}
+{}_6 \mathrm{P}_4 &amp;= 6 \cdot 5 \cdot 4 \cdot 3 \nr
+  &amp;= 360
+\end{align*}</div><h2 class="tex-number">431 (1)</h2><div class="tex-math">\begin{align*}
+5! &amp;= 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 \nr
+  &amp;= 120
+\end{align*}</div><h2 class="tex-number">431 (2)</h2><div class="tex-math">\begin{align*}
+6! &amp;= 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 \nr
+  &amp;= 720
+\end{align*}</div><h2 class="tex-number">431 (3)</h2><div class="tex-math">\begin{align*}
+\frac{10!}{8!} &amp;= 10 \cdot 9 \nr
+  &amp;= 90
+\end{align*}</div><h2 class="tex-number">431 (4)</h2><div class="tex-math">\begin{align*}
+\frac{(n+1)!}{n!} &amp;= n + 1
+\end{align*}</div><h2 class="tex-number">432</h2><p class="tex-intertext">両端の並べ方が \(2!\) 通り，ほかの並べ方が \(3!\) 通りなので</p><div class="tex-math">\begin{align*}
+2! \times 3! &amp;= 12 \text{ 通り}
+\end{align*}</div><h2 class="tex-number">433 (1)</h2><div class="tex-math">\begin{align*}
+{}_5 \mathrm{P}_3 &amp;= 5 \cdot 4 \cdot 3 \nr
+  &amp;= 60
+\end{align*}</div><h2 class="tex-number">433 (2)</h2><div class="tex-math">\begin{align*}
+3 \times 3! &amp;= 18
+\end{align*}</div><h2 class="tex-number">434</h2><div class="tex-math">\begin{align*}
+3^5 &amp;= 243
+\end{align*}</div><h2 class="tex-number">435</h2><div class="tex-math">\begin{align*}
+6^3 &amp;= 216
+\end{align*}</div><h2 class="tex-number">436 (1)</h2><div class="tex-math">\begin{align*}
+{}_7 \mathrm{C}_3 &amp;= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2} \nr
+  &amp;= 35
+\end{align*}</div><h2 class="tex-number">436 (2)</h2><div class="tex-math">\begin{align*}
+{}_8 \mathrm{C}_3 &amp;= \frac{8 \cdot 7 \cdot 6}{3 \cdot 2} \nr
+  &amp;= 56
+\end{align*}</div><h2 class="tex-number">436 (3)</h2><div class="tex-math">\begin{align*}
+{}_8 \mathrm{C}_5 &amp;= {}_8 \mathrm{C}_3 \nr
+  &amp;= 56
+\end{align*}</div><h2 class="tex-number">436 (4)</h2><div class="tex-math">\begin{align*}
+{}_n \mathrm{C}_2 &amp;= \frac{n(n-1)}{2}
+\end{align*}</div><h2 class="tex-number">436 (5)</h2><div class="tex-math">\begin{align*}
+{}_n \mathrm{C}_{n-1} &amp;= {}_n \mathrm{C}_1 \nr
+  &amp;= n
+\end{align*}</div><h2 class="tex-number">437 (1)</h2><div class="tex-math">\begin{align*}
+{}_9 \mathrm{C}_2 &amp;= \frac{9 \cdot 8}{2} \nr
+  &amp;= 36
+\end{align*}</div><h2 class="tex-number">437 (2)</h2><div class="tex-math">\begin{align*}
+{}_5 \mathrm{C}_2 &amp;= \frac{5 \cdot 4}{2} \nr
+  &amp;= 10
+\end{align*}</div><h2 class="tex-number">438 (1)</h2><div class="tex-math">\begin{align*}
+{}_{12} \mathrm{C}_5 &amp;= \frac{12 \cdot 11 \cdot 10 \cdot 9 \cdot 8}{5 \cdot 4 \cdot 3 \cdot 2} \nr
+  &amp;= 11 \cdot 9 \cdot 8 \nr
+  &amp;= 792
+\end{align*}</div><h2 class="tex-number">438 (2)</h2><div class="tex-math">\begin{align*}
+{}_7 \mathrm{C}_3 \times {}_5 \mathrm{C}_2 &amp;= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2} \times \frac{5 \cdot 4}{2} \nr
+  &amp;= 35 \times 10 \nr
+  &amp;= 350
+\end{align*}</div><h2 class="tex-number">439</h2><div class="tex-math">\begin{align*}
+(\text{左辺}) &amp;= {}_9 \mathrm{C}_5 \nr
+  &amp;= \frac{9 \cdot 8 \cdot 7 \cdot 6}{4 \cdot 3 \cdot 2} \nr
+  &amp;= 3 \times 7 \times 6 \nr
+  &amp;= 126 \nr
+  (\text{右辺}) &amp;= {}_7 \mathrm{C}_3 + 2 \, {}_7 \mathrm{C}_4 + {}_7 \mathrm{C}_5 \nr
+  &amp;= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2} + 2 \cdot \frac{7 \cdot 6 \cdot 5}{3 \cdot 2} + \frac{7 \cdot 6}{2} \nr
+  &amp;= 35 + 70 + 21 \nr
+  &amp;= 126
+\end{align*}</div><p class="tex-intertext">よって，（左辺）\(=\)（右辺）が成り立つ。</p><h2 class="tex-number">440</h2><div class="tex-math">\begin{align*}
+\frac{8!}{3! \, 2! \, 3!} &amp;= \frac{8 \cdot 7 \cdot 6 \cdot 5 \cdot 4}{3 \cdot 2 \cdot 2} \nr
+  &amp;= 8 \cdot 7 \cdot 10 \nr
+  &amp;= 560
+\end{align*}</div><h2 class="tex-number">441 (1)</h2><div class="tex-math">\begin{align*}
+\frac{7!}{3! \, 2! \, 2!} &amp;= \frac{7 \cdot 6 \cdot 5 \cdot 4}{2 \cdot 2} \nr
+  &amp;= 210
+\end{align*}</div><h2 class="tex-number">441 (2)</h2><p class="tex-intertext">W 2 個をまとめて 1 つと考え，[WW], R, R, R, B, B の並べ方を数えると</p><div class="tex-math">\begin{align*}
+\frac{6!}{3! \, 2!} &amp;= \frac{6 \cdot 5 \cdot 4}{2} \nr
+  &amp;= 60
+\end{align*}</div><h2 class="tex-number">442 (1)</h2><div class="tex-math">\begin{align*}
+7! &amp;= 5040
+\end{align*}</div><h2 class="tex-number">442 (2)</h2><div class="tex-math">\begin{align*}
+3! \times 4! &amp;= 6 \times 24 \nr
+  &amp;= 144
+\end{align*}</div><h2 class="tex-number">443 (1)</h2><div class="tex-math">\begin{align*}
+&amp;(a+1)^5 \nr
+  &amp;= a^5 + 5a^4 + {}_5 \mathrm{C}_2 \, a^3 + {}_5 \mathrm{C}_3 \, a^2 + 5a + 1 \nr
+  &amp;= a^5 + 5a^4 + 10a^3 + 10a^2 + 5a + 1
+\end{align*}</div><h2 class="tex-number">443 (2)</h2><div class="tex-math">\begin{align*}
+&amp;(a+2b)^4 \nr
+  &amp;= a^4 + 4a^3 \cdot 2b + {}_4 \mathrm{C}_2 \, a^2 (2b)^2 \nr
+  &amp;\quad + 4a (2b)^3 + (2b)^4 \nr
+  &amp;= a^4 + 8a^3 b + 24a^2 b^2 + 32ab^3 + 16b^4
+\end{align*}</div><h2 class="tex-number">443 (3)</h2><div class="tex-math">\begin{align*}
+&amp;(x-1)^6 \nr
+  &amp;= x^6 - 6x^5 + {}_6 \mathrm{C}_2 \, x^4 - {}_6 \mathrm{C}_3 \, x^3 \nr
+  &amp;\quad + {}_6 \mathrm{C}_4 \, x^2 - 6x + 1 \nr
+  &amp;= x^6 - 6x^5 + 15x^4 - 20x^3 + 15x^2 - 6x + 1
+\end{align*}</div><h2 class="tex-number">444</h2><p class="tex-intertext">\(\left( 3x - \frac{y}{3} \right)^7\) の展開式の \(x^4 y^3\) の項は</p><div class="tex-math">\begin{align*}
+&amp;{}_7 \mathrm{C}_4 \, (3x)^4 \left( -\frac{y}{3} \right)^3 \nr
+  &amp;= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2} \cdot (-1) \cdot 3^4 \cdot 3^{-3} \cdot x^4 y^3 \nr
+  &amp;= -35 \times 3 x^4 y^3 \nr
+  &amp;= -105 x^4 y^3
+\end{align*}</div><hr class="tex-pagebreak"><div class="tex-heading"><strong>CHECK</strong></div><h2 class="tex-number">445</h2><div class="tex-math">\begin{align*}
+10800 &amp;= 9 \times 1200 \nr
+  &amp;= 10^2 \times 2^2 \times 3^3 \nr
+  &amp;= 2^4 \times 3^3 \times 5^2 \nr
+  5 \times 4 \times 3 &amp;= 60 \text{ 個}
+\end{align*}</div><h2 class="tex-number">446</h2><div class="tex-math">\begin{align*}
+x^5 - x^2 &amp;= x^2 (x^3 - 1) \nr
+  &amp;= x^2 (x - 1)(x^2 + x + 1) \nr
+  3 \times 2 \times 2 &amp;= 12 \text{ 個}
+\end{align*}</div><h2 class="tex-number">447</h2><div class="tex-math">\begin{align*}
+y = 1 \text{ のとき } x \leqq \frac{16}{3} &amp; \quad 5 \text{ 個} \nr
+  y = 2 \text{ のとき } x \leqq 4 &amp; \quad 4 \text{ 個} \nr
+  y = 3 \text{ のとき } x \leqq \frac{8}{3} &amp; \quad 2 \text{ 個} \nr
+  y = 4 \text{ のとき } x \leqq \frac{4}{3} &amp; \quad 1 \text{ 個}
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+5 + 4 + 2 + 1 &amp;= 12 \text{ 個}
+\end{align*}</div><h2 class="tex-number">448 (1)</h2><div class="tex-math">\begin{align*}
+{}_{12} \mathrm{P}_2 &amp;= 12 \times 11 \nr
+  &amp;= 132
+\end{align*}</div><h2 class="tex-number">448 (2)</h2><div class="tex-math">\begin{align*}
+\frac{12!}{10!} &amp;= 12 \cdot 11 \nr
+  &amp;= 132
+\end{align*}</div><h2 class="tex-number">448 (3)</h2><div class="tex-math">\begin{align*}
+{}_{12} \mathrm{C}_9 &amp;= {}_{12} \mathrm{C}_3 \nr
+  &amp;= \frac{12 \cdot 11 \cdot 10}{3 \cdot 2} \nr
+  &amp;= 220
+\end{align*}</div><h2 class="tex-number">449</h2><p class="tex-intertext">(i) 一の位が \(0\) のとき，ほかの位の並べ方は \(5!\) 通りなので</p><div class="tex-math">\begin{align*}
+1 \times 5! &amp;= 120
+\end{align*}</div><p class="tex-intertext">(ii) 一の位が \(2\) または \(4\) のとき，最高位は \(0\) 以外の \(4\) 通り，残りの並べ方は \(4!\) 通りなので</p><div class="tex-math">\begin{align*}
+2 \times 4 \times 4! &amp;= 192
+\end{align*}</div><p class="tex-intertext">(i), (ii) より</p><div class="tex-math">\begin{align*}
+120 + 192 &amp;= 312 \text{ 個}
+\end{align*}</div><h2 class="tex-number">450</h2><p class="tex-intertext">(i) 赤 2 個のとき</p><div class="tex-math">\begin{align*}
+{}_5 \mathrm{C}_2 \times {}_5 \mathrm{C}_1 \times 3! &amp;= 300
+\end{align*}</div><p class="tex-intertext">(ii) 赤 3 個のとき</p><div class="tex-math">\begin{align*}
+{}_5 \mathrm{C}_3 \times 3! &amp;= 60
+\end{align*}</div><p class="tex-intertext">(i), (ii) より</p><div class="tex-math">\begin{align*}
+300 + 60 &amp;= 360 \text{ 通り}
+\end{align*}</div><h2 class="tex-number">451</h2><div class="tex-math">\begin{align*}
+2 \times 4^3 &amp;= 128
+\end{align*}</div><h2 class="tex-number">452</h2><div class="tex-math">\begin{align*}
+{}_5 \mathrm{C}_3 &amp;= 10
+\end{align*}</div><h2 class="tex-number">453</h2><div class="tex-math">\begin{align*}
+&amp;{}_6 \mathrm{C}_4 + {}_6 \mathrm{C}_3 \times {}_5 \mathrm{C}_1 \nr
+  &amp;= 15 + 20 \times 5 \nr
+  &amp;= 115
+\end{align*}</div><h2 class="tex-number">454</h2><div class="tex-math">\begin{align*}
+\frac{5!}{2! \, 3!} &amp;= \frac{5 \cdot 4}{2} \nr
+  &amp;= 10
+\end{align*}</div><h2 class="tex-number">455</h2><div class="tex-math">\begin{align*}
+\frac{8!}{3! \, 3!} &amp;= \frac{8 \cdot 7 \cdot 6 \cdot 5 \cdot 4}{3 \cdot 2} \nr
+  &amp;= 56 \times 20 \nr
+  &amp;= 1120
+\end{align*}</div><h2 class="tex-number">456</h2><div class="tex-math">\begin{align*}
+3 \times 4! &amp;= 72
+\end{align*}</div><h2 class="tex-number">457</h2><div class="tex-math">\begin{align*}
+&amp;(2x-1)^4 \nr
+  &amp;= 16x^4 - 4(2x)^3 + {}_4 \mathrm{C}_2 (2x)^2 - 4 \cdot 2x + 1 \nr
+  &amp;= 16x^4 - 32x^3 + 24x^2 - 8x + 1
+\end{align*}</div><h2 class="tex-number">458</h2><div class="tex-math">\begin{align*}
+&amp;{}_7 \mathrm{C}_4 \cdot (2x)^4 \cdot (-3)^3 \nr
+  &amp;= 35 \times 16x^4 \times (-27) \nr
+  &amp;= -15120 x^4
+\end{align*}</div><p class="tex-intertext">よって係数は \(-15120\)</p><hr class="tex-pagebreak"><div class="tex-heading"><strong>STEP UP</strong></div><h2 class="tex-number">459 (1)</h2><p class="tex-intertext">ABABABAA, BABABABB の 2 通り</p><h2 class="tex-number">459 (2)</h2><p class="tex-intertext">A が優勝する場合，第 5〜8 試合は B, A, A, A であり，第 1〜4 試合は</p><div class="tex-math">\begin{align*}
+&amp;\text{ABAA, BBAA, AABA, BABA,} \nr
+  &amp;\text{ABBA, BAAB, ABAB, BBAB}
+\end{align*}</div><p class="tex-intertext">の 8 通り。B が優勝する場合も同様なので</p><div class="tex-math">\begin{align*}
+8 \times 2 &amp;= 16 \text{ 通り}
+\end{align*}</div><h2 class="tex-number">459 (2) 別解</h2><p class="tex-intertext">A が優勝する場合，\(\bigcirc\bigcirc\bigcirc\bigcirc\)BAAA の \(\bigcirc\) に A, B を入れる \(2^4\) 通りから，途中で終わるものを除く。</p><p class="tex-intertext">5 試合目で終わるのは \(\bigcirc\)ABBB の 2 通り</p><p class="tex-intertext">4 試合目で終わるのは BAAA, ABBB の 2 通り</p><p class="tex-intertext">3 試合目で終わるのは AAA\(\bigcirc\), BBB\(\bigcirc\) の 4 通り</p><div class="tex-math">\begin{align*}
+\therefore \ 2^4 - (2 + 2 + 4) &amp;= 8 \nr
+  8 \times 2 &amp;= 16 \text{ 通り}
+\end{align*}</div><h2 class="tex-number">460 (1)</h2><div class="tex-math">\begin{align*}
+{}_{12} \mathrm{C}_3 &amp;= \frac{12 \cdot 11 \cdot 10}{3 \cdot 2} \nr
+  &amp;= 220 \text{ 個}
+\end{align*}</div><h2 class="tex-number">460 (2)</h2><p class="tex-intertext">正三角形は \(4\) 個</p><p class="tex-intertext">正三角形でない二等辺三角形は</p><div class="tex-math">\begin{align*}
+4 \times 12 &amp;= 48 \text{ 個}
+\end{align*}</div><p class="tex-intertext">二等辺三角形でない直角三角形は</p><div class="tex-math">\begin{align*}
+8 \times 6 &amp;= 48 \text{ 個}
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+220 - 4 - 48 - 48 &amp;= 120 \text{ 個}
+\end{align*}</div><h2 class="tex-number">461 (1)</h2><div class="tex-math">\begin{align*}
+{}_{10} \mathrm{C}_3 &amp;= \frac{10 \cdot 9 \cdot 8}{3 \cdot 2} \nr
+  &amp;= 120 \text{ 個}
+\end{align*}</div><h2 class="tex-number">461 (2)</h2><div class="tex-math">\begin{align*}
+6 \times 10 &amp;= 60 \text{ 個}
+\end{align*}</div><h2 class="tex-number">461 (3)</h2><p class="tex-intertext">二辺を共有する三角形は \(10\) 個なので</p><div class="tex-math">\begin{align*}
+120 - 60 - 10 &amp;= 50 \text{ 個}
+\end{align*}</div><h2 class="tex-number">462</h2><p class="tex-intertext">(i) 除く 2 つの数が同じであるとき</p><div class="tex-math">\begin{align*}
+3 \times \frac{7!}{3! \, 3!} &amp;= 3 \times \frac{7 \cdot 6 \cdot 5 \cdot 4}{6} \nr
+  &amp;= 420
+\end{align*}</div><p class="tex-intertext">(ii) 除く 2 つの数が異なるとき</p><div class="tex-math">\begin{align*}
+{}_3 \mathrm{C}_2 \times \frac{7!}{3! \, 2! \, 2!} &amp;= 3 \times \frac{7 \cdot 6 \cdot 5 \cdot 4}{2 \cdot 2} \nr
+  &amp;= 630
+\end{align*}</div><p class="tex-intertext">(i), (ii) より</p><div class="tex-math">\begin{align*}
+420 + 630 &amp;= 1050 \text{ 通り}
+\end{align*}</div><h2 class="tex-number">463 (1)</h2><p class="tex-intertext">(i) \(0\) を含む場合</p><p class="tex-intertext">数の選択が \({}_5 \mathrm{C}_3\) 通り，千の位が \(3\) 通り，ほかが \(3!\) 通りなので</p><div class="tex-math">\begin{align*}
+{}_5 \mathrm{C}_3 \times 3 \times 3! &amp;= 180
+\end{align*}</div><p class="tex-intertext">(ii) \(0\) を含まない場合</p><div class="tex-math">\begin{align*}
+{}_5 \mathrm{C}_4 \times 4! &amp;= 120
+\end{align*}</div><p class="tex-intertext">(i), (ii) より</p><div class="tex-math">\begin{align*}
+180 + 120 &amp;= 300 \text{ 個}
+\end{align*}</div><h2 class="tex-number">463 (2)</h2><div class="tex-math">\begin{align*}
+1\square\square\square \quad &amp; 5 \times 4 \times 3 = 60 \text{ 個} \quad 60 \text{ 番まで} \nr
+  2\square\square\square \quad &amp; 60 \text{ 個} \quad 120 \text{ 番まで} \nr
+  30\square\square \quad &amp; 4 \times 3 = 12 \text{ 個} \quad 132 \text{ 番まで} \nr
+  310\square \quad &amp; 3 \text{ 個} \quad 135 \text{ 番まで}
+\end{align*}</div><p class="tex-intertext">よって \(3120\) が \(136\) 番目</p><h2 class="tex-number">463 (3)</h2><div class="tex-math">\begin{align*}
+1\square\square\square \quad &amp; 5 \times 4 \times 3 = 60 \text{ 個} \nr
+  20\square\square \quad &amp; 4 \times 3 = 12 \text{ 個} \quad 72 \text{ 番まで} \nr
+  21\square\square \quad &amp; 12 \text{ 個} \quad 84 \text{ 番まで} \nr
+  23\square\square \quad &amp; 12 \text{ 個} \quad 96 \text{ 番まで} \nr
+  240\square \quad &amp; 3 \text{ 個} \quad 99 \text{ 番まで}
+\end{align*}</div><p class="tex-intertext">よって \(100\) 番目は \(2410\)</p><h2 class="tex-number">464 (1)</h2><div class="tex-math">\begin{align*}
+&amp;{}_n \mathrm{C}_0 - {}_n \mathrm{C}_1 + {}_n \mathrm{C}_2 - {}_n \mathrm{C}_3 + \cdots + (-1)^n \, {}_n \mathrm{C}_n \nr
+  &amp;= (1 - 1)^n \nr
+  &amp;= 0
+\end{align*}</div><h2 class="tex-number">464 (2)</h2><div class="tex-math">\begin{align*}
+&amp;{}_{2n} \mathrm{C}_0 + {}_{2n} \mathrm{C}_1 + {}_{2n} \mathrm{C}_2 + \cdots \nr
+  &amp;\quad + {}_{2n} \mathrm{C}_{2n-1} + {}_{2n} \mathrm{C}_{2n} \nr
+  &amp;= (1 + 1)^{2n} \nr
+  &amp;= 2^{2n} \quad \cdots \text{①} \nr
+  &amp;{}_{2n} \mathrm{C}_0 - {}_{2n} \mathrm{C}_1 + {}_{2n} \mathrm{C}_2 - \cdots \nr
+  &amp;\quad - {}_{2n} \mathrm{C}_{2n-1} + {}_{2n} \mathrm{C}_{2n} \nr
+  &amp;= (1 - 1)^{2n} \nr
+  &amp;= 0 \quad \cdots \text{②}
+\end{align*}</div><p class="tex-intertext">①, ② を辺々足して</p><div class="tex-math">\begin{align*}
+&amp;2 \left( {}_{2n} \mathrm{C}_0 + {}_{2n} \mathrm{C}_2 + \cdots + {}_{2n} \mathrm{C}_{2n} \right) = 2^{2n} \nr
+  &amp;{}_{2n} \mathrm{C}_0 + {}_{2n} \mathrm{C}_2 + \cdots + {}_{2n} \mathrm{C}_{2n} = 2^{2n-1}
+\end{align*}</div><h2 class="tex-number">465 (1)</h2><p class="tex-intertext">\(\bigcirc\) 12 個と \(|\) 3 本の並べ方を数えて</p><div class="tex-math">\begin{align*}
+\frac{15!}{12! \, 3!} &amp;= \frac{15 \cdot 14 \cdot 13}{3 \cdot 2} \nr
+  &amp;= 5 \times 7 \times 13 \nr
+  &amp;= 455
+\end{align*}</div><h2 class="tex-number">465 (2)</h2><p class="tex-intertext">\(\bigcirc\) 8 個と \(|\) 3 本の並べ方を数えて</p><div class="tex-math">\begin{align*}
+\frac{11!}{8! \, 3!} &amp;= \frac{11 \cdot 10 \cdot 9}{3 \cdot 2} \nr
+  &amp;= 165
+\end{align*}</div><h2 class="tex-number">466 (1)</h2><div class="tex-math">\begin{align*}
+{}_9 \mathrm{C}_2 &amp;= 36
+\end{align*}</div><h2 class="tex-number">466 (2)</h2><div class="tex-math">\begin{align*}
+&amp;{}_9 \mathrm{C}_7 + {}_9 \mathrm{C}_8 + {}_9 \mathrm{C}_9 \nr
+  &amp;= \frac{9 \cdot 8}{2} + 9 + 1 \nr
+  &amp;= 46
+\end{align*}</div><h2 class="tex-number">466 (3)</h2><div class="tex-math">\begin{align*}
+&amp;{}_9 \mathrm{C}_1 + {}_9 \mathrm{C}_2 + {}_9 \mathrm{C}_3 + \cdots + {}_9 \mathrm{C}_9 \nr
+  &amp;= \left( {}_9 \mathrm{C}_0 + {}_9 \mathrm{C}_1 + \cdots + {}_9 \mathrm{C}_9 \right) - {}_9 \mathrm{C}_0 \nr
+  &amp;= (1 + 1)^9 - 1 \nr
+  &amp;= 2^9 - 1 \nr
+  &amp;= 512 - 1 \nr
+  &amp;= 511
+\end{align*}</div><h2 class="tex-number">467 (1)</h2><div class="tex-math">\begin{align*}
+&amp;2^8 - 2 \nr
+  &amp;= 254
+\end{align*}</div><h2 class="tex-number">467 (2)</h2><p class="tex-intertext">1 つが空になる場合が \(3(2^8 - 2)\) 通り，2 つが空になる場合が \(3\) 通りなので</p><div class="tex-math">\begin{align*}
+&amp;3^8 - 3(2^8 - 2) - 3 \nr
+  &amp;= 9^4 - 762 - 3 \nr
+  &amp;= 9 (9^3 - 85) \nr
+  &amp;= 9 \times (729 - 85) \nr
+  &amp;= 9 \times 644 \nr
+  &amp;= 5796
+\end{align*}</div>
+                    </div>
+                    <p class="tex-page__note">
+                        ブラウザ上での描画のため、PDF版とは体裁が異なる場合があります。<br>
+                        ここに記す解法が最適なものとは限りません。途中式の丸写しはあなたのためになりません。学習の参考程度にご活用ください。<br>
+                        誤字・誤値等にお気づきの際は<a href="../../contact.html">連絡先</a>までご連絡ください。
+                    </p>
+                </article>
+            </div>
+        </main>
+    </div><!-- /#wrapper -->
+    <script>window.__TEX_MACROS = {"Re":"\\operatorname{Re}","Im":"\\operatorname{Im}","proof":"\\textbf{証明}　","qed":"{\\rule{0.5zw}{1zh}}","E":"\\mathrm{e}","D":"\\mathrm {d}","I":"\\mathrm {i}","LHS":"(\\mathrm{LHS})","RHS":"(\\mathrm{RHS})","hc":"\\mathrm{h.c.}","cc":"\\mathrm{c.c.}","ret":"\\notag\\\\&\\qquad","nr":"\\notag\\\\","Arg":"\\operatorname{Arg}","for":["\\quad\\mathrm{for\\ \\ }#1",1],"sgn":"\\operatorname{sgn}","Tr":"\\operatorname{Tr}","AAA":"\\mathaccent 23\\mathrm{A}","abs":["{\\left\\rvert #1 \\right\\lvert}",1]};</script>
+    <script src="../../js/script.js"></script>
+    <script src="../../js/tex-page.js"></script>
+</body>
+</html>

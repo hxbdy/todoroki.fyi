@@ -1,0 +1,624 @@
+\documentclass[fleqn,a4j,dvipdfmx,uplatex,twocolumn]{jsarticle}
+% \documentclass[fleqn,a4j,disablejfam,dvipdfmx,uplatex,twocolumn]{jsarticle}
+\setlength{\columnseprule}{0.4pt}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{braket}
+\usepackage[usenames]{color}
+\usepackage[hiresbb]{graphicx}
+\usepackage{enumerate}
+\usepackage{prettyref}
+ \let\Ref\prettyref
+ \newrefformat{eq}{\textbf{(\ref{#1})}}
+ \newrefformat{sec}{第\ref{#1}節}
+ \newrefformat{tab}{\textbf{表\ref{#1}}}
+ \newrefformat{fig}{\textbf{図\ref{#1}}}
+
+ \renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+
+\def\proof{\textbf{証明}　}
+\def\qed{{\rule{0.5zw}{1zh}}}
+\def\E{\mathrm{e}}
+\def\D{\mathrm {d}}
+\def\I{\mathrm {i}}
+\def\LHS{(\mathrm{LHS})}
+\def\RHS{(\mathrm{RHS})}
+\def\hc{\mathrm{h.c.}}
+\def\cc{\mathrm{c.c.}}
+\def\ret{\notag\\&\qquad}%align環境内で改行するとき用．改行直前の項の直後に記述する．
+\def\nr{\notag\\}%align環境内で次の式に行くために改行するとき用．改行直前の項の直後に記述する．
+\DeclareMathOperator{\Arg}{Arg}
+\def\for#1{\quad\mathrm{for\ \ }#1}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\Tr}{Tr}
+\def\AAA{\mathaccent 23\mathrm{A}}
+\def\abs#1{{\left\rvert #1 \right\lvert}}
+
+
+\begin{document}
+\begin{flushleft}
+  新 基礎数学　改訂版，大日本図書
+\end{flushleft}
+\begin{center}
+  \textbf{7章 場合の数と数列}\\
+  \textbf{1　場合の数}\\
+  \textbf{BASIC}\\
+\end{center}
+
+\paragraph{425 (1)}
+\begin{align*}
+  243 &= 9 \times 27 \nr
+  &= 3^5 \nr
+  \intertext{よって約数の個数は}
+  5 + 1 &= 6 \text{ 個}
+\end{align*}
+
+\paragraph{425 (2)}
+\begin{align*}
+  144 &= 12^2 \nr
+  &= 2^4 \times 3^2 \nr
+  5 \times 3 &= 15 \text{ 個}
+\end{align*}
+
+\paragraph{425 (3)}
+\begin{align*}
+  3240 &= 10 \times 9 \times 36 \nr
+  &= 2^3 \times 3^4 \times 5 \nr
+  4 \times 5 \times 2 &= 40 \text{ 個}
+\end{align*}
+
+\paragraph{426 (1)}
+\begin{align*}
+  (x+1)^3 \quad &4 \text{ 個}
+\end{align*}
+
+\paragraph{426 (2)}
+\begin{align*}
+  &(x+1)^2 (x-1)^3 \nr
+  &3 \times 4 = 12 \text{ 個}
+\end{align*}
+
+\paragraph{426 (3)}
+\begin{align*}
+  x^6 - x^2 &= x^2 (x^4 - 1) \nr
+  &= x^2 (x^2 + 1)(x^2 - 1) \nr
+  &= x^2 (x^2 + 1)(x + 1)(x - 1) \nr
+  3 \times 2 \times 2 \times 2 &= 24 \text{ 個}
+\end{align*}
+
+\paragraph{427}
+\begin{align*}
+  y = 1 \text{ のとき } x \leqq 14 & \quad 14 \text{ 個} \nr
+  y = 2 \text{ のとき } x \leqq 8 & \quad 8 \text{ 個} \nr
+  y = 3 \text{ のとき } x \leqq 2 & \quad 2 \text{ 個} \nr
+  \intertext{よって}
+  14 + 8 + 2 &= 24 \text{ 個}
+\end{align*}
+
+\paragraph{428}
+\begin{align*}
+  x = 1 \text{ のとき } & (y, z) = (1, 5) \sim (5, 1) \quad 5 \text{ 個} \nr
+  x = 2 \text{ のとき } & (y, z) = (1, 3) \sim (3, 1) \quad 3 \text{ 個} \nr
+  x = 3 \text{ のとき } & (y, z) = (1, 1) \quad 1 \text{ 個} \nr
+  \intertext{よって}
+  5 + 3 + 1 &= 9 \text{ 個}
+\end{align*}
+
+\paragraph{429}
+\begin{align*}
+  (R, B, W) = \ &(1, 1, 2), (1, 2, 3), (1, 3, 4), \nr
+  &(1, 4, 5), (1, 5, 6), \nr
+  &(2, 1, 3), (2, 2, 4), (2, 3, 5), \nr
+  &(2, 4, 6), \nr
+  &(3, 1, 4), (3, 2, 5), (3, 3, 6), \nr
+  &(4, 1, 5), (4, 2, 6), \nr
+  &(5, 1, 6) \nr
+  \intertext{よって $15$ 通り}
+\end{align*}
+
+\paragraph{430 (1)}
+\begin{align*}
+  {}_5 \mathrm{P}_1 &= 5
+\end{align*}
+
+\paragraph{430 (2)}
+\begin{align*}
+  {}_5 \mathrm{P}_4 &= 5 \cdot 4 \cdot 3 \cdot 2 \nr
+  &= 120
+\end{align*}
+
+\paragraph{430 (3)}
+\begin{align*}
+  {}_6 \mathrm{P}_2 &= 6 \cdot 5 \nr
+  &= 30
+\end{align*}
+
+\paragraph{430 (4)}
+\begin{align*}
+  {}_6 \mathrm{P}_4 &= 6 \cdot 5 \cdot 4 \cdot 3 \nr
+  &= 360
+\end{align*}
+
+\paragraph{431 (1)}
+\begin{align*}
+  5! &= 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 \nr
+  &= 120
+\end{align*}
+
+\paragraph{431 (2)}
+\begin{align*}
+  6! &= 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 \nr
+  &= 720
+\end{align*}
+
+\paragraph{431 (3)}
+\begin{align*}
+  \frac{10!}{8!} &= 10 \cdot 9 \nr
+  &= 90
+\end{align*}
+
+\paragraph{431 (4)}
+\begin{align*}
+  \frac{(n+1)!}{n!} &= n + 1
+\end{align*}
+
+\paragraph{432}
+\begin{align*}
+  \intertext{両端の並べ方が $2!$ 通り，ほかの並べ方が $3!$ 通りなので}
+  2! \times 3! &= 12 \text{ 通り}
+\end{align*}
+
+\paragraph{433 (1)}
+\begin{align*}
+  {}_5 \mathrm{P}_3 &= 5 \cdot 4 \cdot 3 \nr
+  &= 60
+\end{align*}
+
+\paragraph{433 (2)}
+\begin{align*}
+  3 \times 3! &= 18
+\end{align*}
+
+\paragraph{434}
+\begin{align*}
+  3^5 &= 243
+\end{align*}
+
+\paragraph{435}
+\begin{align*}
+  6^3 &= 216
+\end{align*}
+
+\paragraph{436 (1)}
+\begin{align*}
+  {}_7 \mathrm{C}_3 &= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2} \nr
+  &= 35
+\end{align*}
+
+\paragraph{436 (2)}
+\begin{align*}
+  {}_8 \mathrm{C}_3 &= \frac{8 \cdot 7 \cdot 6}{3 \cdot 2} \nr
+  &= 56
+\end{align*}
+
+\paragraph{436 (3)}
+\begin{align*}
+  {}_8 \mathrm{C}_5 &= {}_8 \mathrm{C}_3 \nr
+  &= 56
+\end{align*}
+
+\paragraph{436 (4)}
+\begin{align*}
+  {}_n \mathrm{C}_2 &= \frac{n(n-1)}{2}
+\end{align*}
+
+\paragraph{436 (5)}
+\begin{align*}
+  {}_n \mathrm{C}_{n-1} &= {}_n \mathrm{C}_1 \nr
+  &= n
+\end{align*}
+
+\paragraph{437 (1)}
+\begin{align*}
+  {}_9 \mathrm{C}_2 &= \frac{9 \cdot 8}{2} \nr
+  &= 36
+\end{align*}
+
+\paragraph{437 (2)}
+\begin{align*}
+  {}_5 \mathrm{C}_2 &= \frac{5 \cdot 4}{2} \nr
+  &= 10
+\end{align*}
+
+\paragraph{438 (1)}
+\begin{align*}
+  {}_{12} \mathrm{C}_5 &= \frac{12 \cdot 11 \cdot 10 \cdot 9 \cdot 8}{5 \cdot 4 \cdot 3 \cdot 2} \nr
+  &= 11 \cdot 9 \cdot 8 \nr
+  &= 792
+\end{align*}
+
+\paragraph{438 (2)}
+\begin{align*}
+  {}_7 \mathrm{C}_3 \times {}_5 \mathrm{C}_2 &= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2} \times \frac{5 \cdot 4}{2} \nr
+  &= 35 \times 10 \nr
+  &= 350
+\end{align*}
+
+\paragraph{439}
+\begin{align*}
+  (\text{左辺}) &= {}_9 \mathrm{C}_5 \nr
+  &= \frac{9 \cdot 8 \cdot 7 \cdot 6}{4 \cdot 3 \cdot 2} \nr
+  &= 3 \times 7 \times 6 \nr
+  &= 126 \nr
+  (\text{右辺}) &= {}_7 \mathrm{C}_3 + 2 \, {}_7 \mathrm{C}_4 + {}_7 \mathrm{C}_5 \nr
+  &= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2} + 2 \cdot \frac{7 \cdot 6 \cdot 5}{3 \cdot 2} + \frac{7 \cdot 6}{2} \nr
+  &= 35 + 70 + 21 \nr
+  &= 126 \nr
+  \intertext{よって，（左辺）$=$（右辺）が成り立つ。}
+\end{align*}
+
+\paragraph{440}
+\begin{align*}
+  \frac{8!}{3! \, 2! \, 3!} &= \frac{8 \cdot 7 \cdot 6 \cdot 5 \cdot 4}{3 \cdot 2 \cdot 2} \nr
+  &= 8 \cdot 7 \cdot 10 \nr
+  &= 560
+\end{align*}
+
+\paragraph{441 (1)}
+\begin{align*}
+  \frac{7!}{3! \, 2! \, 2!} &= \frac{7 \cdot 6 \cdot 5 \cdot 4}{2 \cdot 2} \nr
+  &= 210
+\end{align*}
+
+\paragraph{441 (2)}
+\begin{align*}
+  \intertext{W 2 個をまとめて 1 つと考え，[WW], R, R, R, B, B の並べ方を数えると}
+  \frac{6!}{3! \, 2!} &= \frac{6 \cdot 5 \cdot 4}{2} \nr
+  &= 60
+\end{align*}
+
+\paragraph{442 (1)}
+\begin{align*}
+  7! &= 5040
+\end{align*}
+
+\paragraph{442 (2)}
+\begin{align*}
+  3! \times 4! &= 6 \times 24 \nr
+  &= 144
+\end{align*}
+
+\paragraph{443 (1)}
+\begin{align*}
+  &(a+1)^5 \nr
+  &= a^5 + 5a^4 + {}_5 \mathrm{C}_2 \, a^3 + {}_5 \mathrm{C}_3 \, a^2 + 5a + 1 \nr
+  &= a^5 + 5a^4 + 10a^3 + 10a^2 + 5a + 1
+\end{align*}
+
+\paragraph{443 (2)}
+\begin{align*}
+  &(a+2b)^4 \nr
+  &= a^4 + 4a^3 \cdot 2b + {}_4 \mathrm{C}_2 \, a^2 (2b)^2 \nr
+  &\quad + 4a (2b)^3 + (2b)^4 \nr
+  &= a^4 + 8a^3 b + 24a^2 b^2 + 32ab^3 + 16b^4
+\end{align*}
+
+\paragraph{443 (3)}
+\begin{align*}
+  &(x-1)^6 \nr
+  &= x^6 - 6x^5 + {}_6 \mathrm{C}_2 \, x^4 - {}_6 \mathrm{C}_3 \, x^3 \nr
+  &\quad + {}_6 \mathrm{C}_4 \, x^2 - 6x + 1 \nr
+  &= x^6 - 6x^5 + 15x^4 - 20x^3 + 15x^2 - 6x + 1
+\end{align*}
+
+\paragraph{444}
+\begin{align*}
+  \intertext{$\left( 3x - \frac{y}{3} \right)^7$ の展開式の $x^4 y^3$ の項は}
+  &{}_7 \mathrm{C}_4 \, (3x)^4 \left( -\frac{y}{3} \right)^3 \nr
+  &= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2} \cdot (-1) \cdot 3^4 \cdot 3^{-3} \cdot x^4 y^3 \nr
+  &= -35 \times 3 x^4 y^3 \nr
+  &= -105 x^4 y^3
+\end{align*}
+
+\clearpage
+\begin{center}
+  \textbf{CHECK}\\
+\end{center}
+
+\paragraph{445}
+\begin{align*}
+  10800 &= 9 \times 1200 \nr
+  &= 10^2 \times 2^2 \times 3^3 \nr
+  &= 2^4 \times 3^3 \times 5^2 \nr
+  5 \times 4 \times 3 &= 60 \text{ 個}
+\end{align*}
+
+\paragraph{446}
+\begin{align*}
+  x^5 - x^2 &= x^2 (x^3 - 1) \nr
+  &= x^2 (x - 1)(x^2 + x + 1) \nr
+  3 \times 2 \times 2 &= 12 \text{ 個}
+\end{align*}
+
+\paragraph{447}
+\begin{align*}
+  y = 1 \text{ のとき } x \leqq \frac{16}{3} & \quad 5 \text{ 個} \nr
+  y = 2 \text{ のとき } x \leqq 4 & \quad 4 \text{ 個} \nr
+  y = 3 \text{ のとき } x \leqq \frac{8}{3} & \quad 2 \text{ 個} \nr
+  y = 4 \text{ のとき } x \leqq \frac{4}{3} & \quad 1 \text{ 個} \nr
+  \intertext{よって}
+  5 + 4 + 2 + 1 &= 12 \text{ 個}
+\end{align*}
+
+\paragraph{448 (1)}
+\begin{align*}
+  {}_{12} \mathrm{P}_2 &= 12 \times 11 \nr
+  &= 132
+\end{align*}
+
+\paragraph{448 (2)}
+\begin{align*}
+  \frac{12!}{10!} &= 12 \cdot 11 \nr
+  &= 132
+\end{align*}
+
+\paragraph{448 (3)}
+\begin{align*}
+  {}_{12} \mathrm{C}_9 &= {}_{12} \mathrm{C}_3 \nr
+  &= \frac{12 \cdot 11 \cdot 10}{3 \cdot 2} \nr
+  &= 220
+\end{align*}
+
+\paragraph{449}
+\begin{align*}
+  \intertext{(i) 一の位が $0$ のとき，ほかの位の並べ方は $5!$ 通りなので}
+  1 \times 5! &= 120 \nr
+  \intertext{(ii) 一の位が $2$ または $4$ のとき，最高位は $0$ 以外の $4$ 通り，残りの並べ方は $4!$ 通りなので}
+  2 \times 4 \times 4! &= 192 \nr
+  \intertext{(i), (ii) より}
+  120 + 192 &= 312 \text{ 個}
+\end{align*}
+
+\paragraph{450}
+\begin{align*}
+  \intertext{(i) 赤 2 個のとき}
+  {}_5 \mathrm{C}_2 \times {}_5 \mathrm{C}_1 \times 3! &= 300 \nr
+  \intertext{(ii) 赤 3 個のとき}
+  {}_5 \mathrm{C}_3 \times 3! &= 60 \nr
+  \intertext{(i), (ii) より}
+  300 + 60 &= 360 \text{ 通り}
+\end{align*}
+
+\paragraph{451}
+\begin{align*}
+  2 \times 4^3 &= 128
+\end{align*}
+
+\paragraph{452}
+\begin{align*}
+  {}_5 \mathrm{C}_3 &= 10
+\end{align*}
+
+\paragraph{453}
+\begin{align*}
+  &{}_6 \mathrm{C}_4 + {}_6 \mathrm{C}_3 \times {}_5 \mathrm{C}_1 \nr
+  &= 15 + 20 \times 5 \nr
+  &= 115
+\end{align*}
+
+\paragraph{454}
+\begin{align*}
+  \frac{5!}{2! \, 3!} &= \frac{5 \cdot 4}{2} \nr
+  &= 10
+\end{align*}
+
+\paragraph{455}
+\begin{align*}
+  \frac{8!}{3! \, 3!} &= \frac{8 \cdot 7 \cdot 6 \cdot 5 \cdot 4}{3 \cdot 2} \nr
+  &= 56 \times 20 \nr
+  &= 1120
+\end{align*}
+
+\paragraph{456}
+\begin{align*}
+  3 \times 4! &= 72
+\end{align*}
+
+\paragraph{457}
+\begin{align*}
+  &(2x-1)^4 \nr
+  &= 16x^4 - 4(2x)^3 + {}_4 \mathrm{C}_2 (2x)^2 - 4 \cdot 2x + 1 \nr
+  &= 16x^4 - 32x^3 + 24x^2 - 8x + 1
+\end{align*}
+
+\paragraph{458}
+\begin{align*}
+  &{}_7 \mathrm{C}_4 \cdot (2x)^4 \cdot (-3)^3 \nr
+  &= 35 \times 16x^4 \times (-27) \nr
+  &= -15120 x^4 \nr
+  \intertext{よって係数は $-15120$}
+\end{align*}
+
+\clearpage
+\begin{center}
+  \textbf{STEP UP}\\
+\end{center}
+
+\paragraph{459 (1)}
+\begin{align*}
+  \intertext{ABABABAA, BABABABB の 2 通り}
+\end{align*}
+
+\paragraph{459 (2)}
+\begin{align*}
+  \intertext{A が優勝する場合，第 5〜8 試合は B, A, A, A であり，第 1〜4 試合は}
+  &\text{ABAA, BBAA, AABA, BABA,} \nr
+  &\text{ABBA, BAAB, ABAB, BBAB} \nr
+  \intertext{の 8 通り。B が優勝する場合も同様なので}
+  8 \times 2 &= 16 \text{ 通り}
+\end{align*}
+
+\paragraph{459 (2) 別解}
+\begin{align*}
+  \intertext{A が優勝する場合，$\bigcirc\bigcirc\bigcirc\bigcirc$BAAA の $\bigcirc$ に A, B を入れる $2^4$ 通りから，途中で終わるものを除く。}
+  \intertext{5 試合目で終わるのは $\bigcirc$ABBB の 2 通り}
+  \intertext{4 試合目で終わるのは BAAA, ABBB の 2 通り}
+  \intertext{3 試合目で終わるのは AAA$\bigcirc$, BBB$\bigcirc$ の 4 通り}
+  \therefore \ 2^4 - (2 + 2 + 4) &= 8 \nr
+  8 \times 2 &= 16 \text{ 通り}
+\end{align*}
+
+\paragraph{460 (1)}
+\begin{align*}
+  {}_{12} \mathrm{C}_3 &= \frac{12 \cdot 11 \cdot 10}{3 \cdot 2} \nr
+  &= 220 \text{ 個}
+\end{align*}
+
+\paragraph{460 (2)}
+\begin{align*}
+  \intertext{正三角形は $4$ 個}
+  \intertext{正三角形でない二等辺三角形は}
+  4 \times 12 &= 48 \text{ 個} \nr
+  \intertext{二等辺三角形でない直角三角形は}
+  8 \times 6 &= 48 \text{ 個} \nr
+  \intertext{よって}
+  220 - 4 - 48 - 48 &= 120 \text{ 個}
+\end{align*}
+
+\paragraph{461 (1)}
+\begin{align*}
+  {}_{10} \mathrm{C}_3 &= \frac{10 \cdot 9 \cdot 8}{3 \cdot 2} \nr
+  &= 120 \text{ 個}
+\end{align*}
+
+\paragraph{461 (2)}
+\begin{align*}
+  6 \times 10 &= 60 \text{ 個}
+\end{align*}
+
+\paragraph{461 (3)}
+\begin{align*}
+  \intertext{二辺を共有する三角形は $10$ 個なので}
+  120 - 60 - 10 &= 50 \text{ 個}
+\end{align*}
+
+\paragraph{462}
+\begin{align*}
+  \intertext{(i) 除く 2 つの数が同じであるとき}
+  3 \times \frac{7!}{3! \, 3!} &= 3 \times \frac{7 \cdot 6 \cdot 5 \cdot 4}{6} \nr
+  &= 420 \nr
+  \intertext{(ii) 除く 2 つの数が異なるとき}
+  {}_3 \mathrm{C}_2 \times \frac{7!}{3! \, 2! \, 2!} &= 3 \times \frac{7 \cdot 6 \cdot 5 \cdot 4}{2 \cdot 2} \nr
+  &= 630 \nr
+  \intertext{(i), (ii) より}
+  420 + 630 &= 1050 \text{ 通り}
+\end{align*}
+
+\paragraph{463 (1)}
+\begin{align*}
+  \intertext{(i) $0$ を含む場合}
+  \intertext{数の選択が ${}_5 \mathrm{C}_3$ 通り，千の位が $3$ 通り，ほかが $3!$ 通りなので}
+  {}_5 \mathrm{C}_3 \times 3 \times 3! &= 180 \nr
+  \intertext{(ii) $0$ を含まない場合}
+  {}_5 \mathrm{C}_4 \times 4! &= 120 \nr
+  \intertext{(i), (ii) より}
+  180 + 120 &= 300 \text{ 個}
+\end{align*}
+
+\paragraph{463 (2)}
+\begin{align*}
+  1\square\square\square \quad & 5 \times 4 \times 3 = 60 \text{ 個} \quad 60 \text{ 番まで} \nr
+  2\square\square\square \quad & 60 \text{ 個} \quad 120 \text{ 番まで} \nr
+  30\square\square \quad & 4 \times 3 = 12 \text{ 個} \quad 132 \text{ 番まで} \nr
+  310\square \quad & 3 \text{ 個} \quad 135 \text{ 番まで} \nr
+  \intertext{よって $3120$ が $136$ 番目}
+\end{align*}
+
+\paragraph{463 (3)}
+\begin{align*}
+  1\square\square\square \quad & 5 \times 4 \times 3 = 60 \text{ 個} \nr
+  20\square\square \quad & 4 \times 3 = 12 \text{ 個} \quad 72 \text{ 番まで} \nr
+  21\square\square \quad & 12 \text{ 個} \quad 84 \text{ 番まで} \nr
+  23\square\square \quad & 12 \text{ 個} \quad 96 \text{ 番まで} \nr
+  240\square \quad & 3 \text{ 個} \quad 99 \text{ 番まで} \nr
+  \intertext{よって $100$ 番目は $2410$}
+\end{align*}
+
+\paragraph{464 (1)}
+\begin{align*}
+  &{}_n \mathrm{C}_0 - {}_n \mathrm{C}_1 + {}_n \mathrm{C}_2 - {}_n \mathrm{C}_3 + \cdots + (-1)^n \, {}_n \mathrm{C}_n \nr
+  &= (1 - 1)^n \nr
+  &= 0
+\end{align*}
+
+\paragraph{464 (2)}
+\begin{align*}
+  &{}_{2n} \mathrm{C}_0 + {}_{2n} \mathrm{C}_1 + {}_{2n} \mathrm{C}_2 + \cdots \nr
+  &\quad + {}_{2n} \mathrm{C}_{2n-1} + {}_{2n} \mathrm{C}_{2n} \nr
+  &= (1 + 1)^{2n} \nr
+  &= 2^{2n} \quad \cdots \text{①} \nr
+  &{}_{2n} \mathrm{C}_0 - {}_{2n} \mathrm{C}_1 + {}_{2n} \mathrm{C}_2 - \cdots \nr
+  &\quad - {}_{2n} \mathrm{C}_{2n-1} + {}_{2n} \mathrm{C}_{2n} \nr
+  &= (1 - 1)^{2n} \nr
+  &= 0 \quad \cdots \text{②} \nr
+  \intertext{①, ② を辺々足して}
+  &2 \left( {}_{2n} \mathrm{C}_0 + {}_{2n} \mathrm{C}_2 + \cdots + {}_{2n} \mathrm{C}_{2n} \right) = 2^{2n} \nr
+  &{}_{2n} \mathrm{C}_0 + {}_{2n} \mathrm{C}_2 + \cdots + {}_{2n} \mathrm{C}_{2n} = 2^{2n-1}
+\end{align*}
+
+\paragraph{465 (1)}
+\begin{align*}
+  \intertext{$\bigcirc$ 12 個と $|$ 3 本の並べ方を数えて}
+  \frac{15!}{12! \, 3!} &= \frac{15 \cdot 14 \cdot 13}{3 \cdot 2} \nr
+  &= 5 \times 7 \times 13 \nr
+  &= 455
+\end{align*}
+
+\paragraph{465 (2)}
+\begin{align*}
+  \intertext{$\bigcirc$ 8 個と $|$ 3 本の並べ方を数えて}
+  \frac{11!}{8! \, 3!} &= \frac{11 \cdot 10 \cdot 9}{3 \cdot 2} \nr
+  &= 165
+\end{align*}
+
+\paragraph{466 (1)}
+\begin{align*}
+  {}_9 \mathrm{C}_2 &= 36
+\end{align*}
+
+\paragraph{466 (2)}
+\begin{align*}
+  &{}_9 \mathrm{C}_7 + {}_9 \mathrm{C}_8 + {}_9 \mathrm{C}_9 \nr
+  &= \frac{9 \cdot 8}{2} + 9 + 1 \nr
+  &= 46
+\end{align*}
+
+\paragraph{466 (3)}
+\begin{align*}
+  &{}_9 \mathrm{C}_1 + {}_9 \mathrm{C}_2 + {}_9 \mathrm{C}_3 + \cdots + {}_9 \mathrm{C}_9 \nr
+  &= \left( {}_9 \mathrm{C}_0 + {}_9 \mathrm{C}_1 + \cdots + {}_9 \mathrm{C}_9 \right) - {}_9 \mathrm{C}_0 \nr
+  &= (1 + 1)^9 - 1 \nr
+  &= 2^9 - 1 \nr
+  &= 512 - 1 \nr
+  &= 511
+\end{align*}
+
+\paragraph{467 (1)}
+\begin{align*}
+  &2^8 - 2 \nr
+  &= 254
+\end{align*}
+
+\paragraph{467 (2)}
+\begin{align*}
+  \intertext{1 つが空になる場合が $3(2^8 - 2)$ 通り，2 つが空になる場合が $3$ 通りなので}
+  &3^8 - 3(2^8 - 2) - 3 \nr
+  &= 9^4 - 762 - 3 \nr
+  &= 9 (9^3 - 85) \nr
+  &= 9 \times (729 - 85) \nr
+  &= 9 \times 644 \nr
+  &= 5796
+\end{align*}
+
+\end{document}
