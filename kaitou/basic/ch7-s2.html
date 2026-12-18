@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+    <link rel="icon" href="../../img/Thumbnail.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>§2 数列　解答例｜7章 場合の数と数列｜とどろき英数塾</title>
+    <meta name="description" content="新 基礎数学 改訂版（大日本図書）問題集「7章 §2 数列」の途中式つき解答例。等差数列・等比数列・和の記号Σ・階差数列・漸化式・数学的帰納法を扱います。">
+    <link rel="canonical" href="https://todoroki.fyi/kaitou/basic/ch7-s2.html">
+    <link rel="stylesheet" href="../../css/sanitize.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/tex.css">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:title" content="§2 数列　解答例｜新 基礎数学 改訂版（大日本図書）">
+    <meta property="og:description" content="新 基礎数学 改訂版（大日本図書）問題集「7章 §2 数列」の途中式つき解答例。等差数列・等比数列・和の記号Σ・階差数列・漸化式・数学的帰納法を扱います。">
+    <meta property="og:image" content="../../img/Thumbnail.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="とどろき英数塾">
+    <meta property="og:url" content="https://todoroki.fyi/kaitou/basic/ch7-s2.html">
+</head>
+<body id="top" class="u-fixed-bg">
+    <div id="wrapper">
+        <header class="p-header">
+            <div class="l-inner p-header__inner">
+                <div class="p-header__logo">
+                    <a href="../../">
+                        <h1 class="p-header__ttl">とどろき英数塾</h1>
+                    </a>
+                </div>
+                <div class="p-header__menu-wrapper">
+                    <button type="button" id="js-hamburger" class="p-header__hamburger c-hamburger" aria-label="メニューを開閉する" aria-controls="global-nav" aria-expanded="false">
+                        <span class="c-hamburger__line"></span>
+                    </button>
+                    <nav id="global-nav" class="p-header__menu">
+                        <ul class="p-header__menu-list">
+                            <li class="p-header__menu-item u-bold"><a href="../../index_old.html" lang="ja">旧版へ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#basic" lang="ja">基礎数学</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#linear" lang="ja">線形代数</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#integ1" lang="ja">微分積分Ⅰ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#integ2" lang="ja">微分積分Ⅱ</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#probab" lang="ja">確率統計</a></li>
+                            <li class="p-header__menu-item"><a href="../../index.html#applied" lang="ja">応用数学</a></li>
+                            <li class="p-header__menu-item u-bold"><a href="../../contact.html" lang="ja">連絡先</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="p-header__sns">
+                    <a href="https://discord.com/invite/dCeU9BKnT7" target="_blank" rel="noopener noreferrer">
+                        <img src="../../img/discord-mark-black.svg" alt="" width="22" height="18">
+                        <span class="p-header__discord">高専生のDiscord</span>
+                    </a>
+                    <br>
+                    <a href="../../about.html" target="_self">
+                        <span class="p-header__discord">運営者情報</span>
+                    </a>
+                    <br>
+                    <a href="../../privacy.html" target="_self">
+                        <span class="p-header__discord">プライバシーポリシー</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main class="l-top-main">
+            <div class="header-white"></div>
+            <div class="tex-container">
+                <article class="tex-page">
+                    <div class="tex-page__head">
+                        <div class="title">§2 数列　解答例</div>
+                        <p class="tex-page__meta">
+                            新 基礎数学 改訂版（大日本図書）　7章 場合の数と数列
+                        </p>
+                        <p class="tex-page__links">
+                            問題集 468~510　／　<a href="../../math_pdf_file/basic_mathematics/Chapter7/pdf/%E7%AC%AC7%E7%AB%A0%C2%A72%E6%95%B0%E5%88%97_468~510.pdf" target="_blank" rel="noopener">PDF版を開く</a>　／　<a href="../../index.html#basic">一覧へもどる</a>
+                        </p>
+                    </div>
+                    <div class="tex-page__body">
+<div class="tex-heading"><strong>7章 場合の数と数列</strong><br>
+  <strong>2　数列</strong><br>
+  <strong>BASIC</strong></div><h2 class="tex-number">468 (1)</h2><div class="tex-math">\begin{align*}
+a_1 = -1, \ a_2 = 1, \ a_3 = 3, \ a_4 = 5, \ a_5 = 7
+\end{align*}</div><h2 class="tex-number">468 (2)</h2><div class="tex-math">\begin{align*}
+&amp;b_1 = -2, \ b_2 = 4, \ b_3 = -8, \nr
+  &amp;b_4 = 16, \ b_5 = -32
+\end{align*}</div><h2 class="tex-number">468 (3)</h2><div class="tex-math">\begin{align*}
+&amp;c_1 = \frac{1}{2}, \ c_2 = \frac{1}{6}, \ c_3 = \frac{1}{12}, \nr
+  &amp;c_4 = \frac{1}{20}, \ c_5 = \frac{1}{30}
+\end{align*}</div><h2 class="tex-number">469 (1)</h2><div class="tex-math">\begin{align*}
+&amp;a_1 = -1, \ a_2 = 1, \ a_3 = -1, \nr
+  &amp;a_4 = 1, \ a_5 = -1, \ a_6 = 1 \nr
+  &amp;b_1 = 1, \ b_2 = 2, \ b_3 = 4, \nr
+  &amp;b_4 = 8, \ b_5 = 16, \ b_6 = 32
+\end{align*}</div><h2 class="tex-number">469 (2)</h2><div class="tex-math">\begin{align*}
+c_n &amp;= \frac{1}{3} \left\{ (-1)^n + 2^{n-1} \right\} \nr
+  c_1 &amp;= \frac{1}{3} \times 0 = 0 \nr
+  c_2 &amp;= \frac{1}{3} \times (1 + 2) = 1 \nr
+  c_3 &amp;= \frac{1}{3} \times (-1 + 4) = 1 \nr
+  c_4 &amp;= \frac{1}{3} \times (1 + 8) = 3 \nr
+  c_5 &amp;= \frac{1}{3} \times (-1 + 16) = 5 \nr
+  c_6 &amp;= \frac{1}{3} \times (1 + 32) = 11
+\end{align*}</div><h2 class="tex-number">470 (1)</h2><div class="tex-math">\begin{align*}
+(17 - 3) \times \frac{1}{2} &amp;= 7 \quad \text{公差は } 7
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+&amp;3, \ 10, \ 17, \ 24, \ 31
+\end{align*}</div><h2 class="tex-number">470 (2)</h2><div class="tex-math">\begin{align*}
+(1 - 9) \times \frac{1}{4} &amp;= -2 \quad \text{公差は } -2
+\end{align*}</div><p class="tex-intertext">よって</p><div class="tex-math">\begin{align*}
+&amp;9, \ 7, \ 5, \ 3, \ 1
+\end{align*}</div><h2 class="tex-number">471 (1)</h2><div class="tex-math">\begin{align*}
+a_n = 7n - 61
+\end{align*}</div><h2 class="tex-number">471 (2)</h2><div class="tex-math">\begin{align*}
+-12 &amp;= 7n - 61 \nr
+  7n &amp;= 49 \nr
+  n &amp;= 7 \quad \text{第 7 項}
+\end{align*}</div><h2 class="tex-number">471 (3)</h2><div class="tex-math">\begin{align*}
+7n - 61 &amp;&gt; 0 \nr
+  n &amp;&gt; \frac{61}{7} = 8.7\cdots \nr
+  n &amp;\geqq 9 \quad \text{第 9 項}
+\end{align*}</div><h2 class="tex-number">472 (1)</h2><div class="tex-math">\begin{align*}
+a_n &amp;= 4n - 1 \nr
+  a_{10} &amp;= 39
+\end{align*}</div><p class="tex-intertext">和は</p><div class="tex-math">\begin{align*}
+\frac{1}{2} \times 10 \times (3 + 39) &amp;= 210
+\end{align*}</div><h2 class="tex-number">472 (2)</h2><p class="tex-intertext">一般項は \(3n - 5\)．末項は</p><div class="tex-math">\begin{align*}
+3n - 5 &amp;= 43 \nr
+  n &amp;= 16 \quad \text{第 16 項}
+\end{align*}</div><p class="tex-intertext">和は</p><div class="tex-math">\begin{align*}
+\frac{1}{2} \times 16 \times (-2 + 43) &amp;= 8 \times 41 \nr
+  &amp;= 328
+\end{align*}</div><h2 class="tex-number">472 (3)</h2><p class="tex-intertext">等差数列 \(4 \times 25, \ \cdots, \ 4 \times 50\) の 26 項の和は</p><div class="tex-math">\begin{align*}
+\frac{1}{2} \times 26 \times (100 + 200) &amp;= 13 \times 300 \nr
+  &amp;= 3900
+\end{align*}</div><h2 class="tex-number">473 (1)</h2><p class="tex-intertext">一般項は \(6n - 91\)．和は</p><div class="tex-math">\begin{align*}
+\frac{1}{2} \times 10 \times \{ -85 + (-31) \} &amp;= 5 \times (-116) \nr
+  &amp;= -580
+\end{align*}</div><h2 class="tex-number">473 (2)</h2><p class="tex-intertext">第 \(n\) 項までの和は \(\frac{1}{2} \times n \times \{ -85 + (6n - 91) \}\) なので</p><div class="tex-math">\begin{align*}
+\frac{n}{2} (6n - 176) &amp;&gt; 0 \nr
+  n (3n - 88) &amp;&gt; 0 \nr
+  n &amp;&gt; \frac{88}{3} = 29.3\cdots \nr
+  &amp; \text{第 30 項}
+\end{align*}</div><h2 class="tex-number">474 (1)</h2><div class="tex-math">\begin{align*}
+r^3 &amp;= \frac{-24}{3} \nr
+  r &amp;= -2 \nr
+  \therefore \ &amp;3, \ -6, \ 12, \ -24, \ 48
+\end{align*}</div><h2 class="tex-number">474 (2)</h2><div class="tex-math">\begin{align*}
+r^4 &amp;= \frac{-\frac{1}{4}}{-4} = \frac{1}{16} \nr
+  r &amp;= \pm \frac{1}{2} \nr
+  \therefore \ &amp;-4, \ \pm 2, \ -1, \ \pm \frac{1}{2}, \ -\frac{1}{4} \quad (\text{複号同順})
+\end{align*}</div><h2 class="tex-number">474 (3)</h2><div class="tex-math">\begin{align*}
+r^2 &amp;= 9 \nr
+  r &amp;= \pm 3 \nr
+  \therefore \ &amp;\pm \frac{1}{3}, \ 1, \ \pm 3, \ 9, \ \pm 27 \quad (\text{複号同順})
+\end{align*}</div><h2 class="tex-number">475 (1)</h2><p class="tex-intertext">\(a_n = 5 \cdot r^{n-1}\) とおくと</p><div class="tex-math">\begin{align*}
+40 &amp;= 5 \cdot r^3 \nr
+  r &amp;= 2 \nr
+  a_n &amp;= 5 \cdot 2^{n-1} \nr
+  a_{10} &amp;= 5 \cdot 2^9 \nr
+  &amp;= 5 \times 512 \nr
+  &amp;= 2560
+\end{align*}</div><h2 class="tex-number">475 (2)</h2><p class="tex-intertext">\(a_n = a_1 \cdot r^{n-1}\) とおくと</p><div class="tex-math">\begin{align*}
+4 &amp;= a_1 \cdot r \quad \cdots \text{①} \nr
+  \frac{1}{2} &amp;= a_1 \cdot r^4 \quad \cdots \text{②}
+\end{align*}</div><p class="tex-intertext">①を②に代入して</p><div class="tex-math">\begin{align*}
+\frac{1}{2} &amp;= 4 r^3 \nr
+  r &amp;= \frac{1}{2}, \quad a_1 = 8 \nr
+  a_n &amp;= 8 \left( \frac{1}{2} \right)^{n-1} \nr
+  a_{10} &amp;= 8 \cdot \left( \frac{1}{2} \right)^9 \nr
+  &amp;= 2^{-6} \nr
+  &amp;= \frac{1}{64}
+\end{align*}</div><h2 class="tex-number">476 (1)</h2><div class="tex-math">\begin{align*}
+\frac{3^8 - 1}{3 - 1} &amp;= \frac{1}{2} \times (6561 - 1) \nr
+  &amp;= 3280
+\end{align*}</div><h2 class="tex-number">476 (2)</h2><div class="tex-math">\begin{align*}
+\frac{1 - \left( -\frac{1}{3} \right)^8}{1 - \left( -\frac{1}{3} \right)} &amp;= \frac{1 - \frac{1}{3^8}}{\frac{4}{3}} \nr
+  &amp;= \frac{3}{4} \times \frac{3^8 - 1}{3^8} \nr
+  &amp;= \frac{1}{4} \times \frac{6560}{2187} \nr
+  &amp;= \frac{1640}{2187}
+\end{align*}</div><h2 class="tex-number">477 (1)</h2><div class="tex-math">\begin{align*}
+a_n = 2 \cdot 3^{n-1}
+\end{align*}</div><h2 class="tex-number">477 (2)</h2><div class="tex-math">\begin{align*}
+4374 &amp;= 2 \cdot 3^{n-1} \nr
+  2187 &amp;= 3^{n-1} \nr
+  3^7 &amp;= 3^{n-1} \nr
+  n &amp;= 8 \quad \text{第 8 項}
+\end{align*}</div><h2 class="tex-number">477 (3)</h2><div class="tex-math">\begin{align*}
+2 \cdot \frac{3^8 - 1}{3 - 1} &amp;= 6560
+\end{align*}</div><h2 class="tex-number">478 (1)</h2><div class="tex-math">\begin{align*}
+\sum_{k=1}^{5} k &amp;= 1 + 2 + 3 + 4 + 5 \nr
+  &amp;= \frac{1}{2} \times 5 \times 6 \nr
+  &amp;= 15
+\end{align*}</div><h2 class="tex-number">478 (2)</h2><div class="tex-math">\begin{align*}
+\sum_{i=1}^{7} (2i - 3) &amp;= -1 + 1 + 3 + 5 + 7 + 9 + 11 \nr
+  &amp;= \frac{1}{2} \times 7 \times (-1 + 11) \nr
+  &amp;= 35
+\end{align*}</div><h2 class="tex-number">478 (3)</h2><div class="tex-math">\begin{align*}
+\sum_{k=1}^{n} 3 \cdot 2^{k-1} &amp;= 3 + 6 + 12 + \cdots + 3 \cdot 2^{n-1} \nr
+  &amp;= 3 \cdot \frac{2^n - 1}{2 - 1} \nr
+  &amp;= 3 \cdot 2^n - 3
+\end{align*}</div><h2 class="tex-number">479 (1)</h2><div class="tex-math">\begin{align*}
+\sum_{k=1}^{30} (k + 20)
+\end{align*}</div><h2 class="tex-number">479 (2)</h2><div class="tex-math">\begin{align*}
+\sum_{k=1}^{6} \left( -\frac{1}{3} \right)^{k-1}
+\end{align*}</div><h2 class="tex-number">480 (1)</h2><div class="tex-math">\begin{align*}
+\sum_{k=1}^{n} k(k+1) &amp;= \sum_{k=1}^{n} (k^2 + k) \nr
+  &amp;= \frac{n}{6}(n+1)(2n+1) + \frac{n}{2}(n+1) \nr
+  &amp;= \frac{n}{6}(n+1) \{ (2n+1) + 3 \} \nr
+  &amp;= \frac{n}{3}(n+1)(n+2)
+\end{align*}</div><h2 class="tex-number">480 (2)</h2><div class="tex-math">\begin{align*}
+(\text{与式}) &amp;= \sum_{k=1}^{n} k(2k-1) \nr
+  &amp;= \sum_{k=1}^{n} (2k^2 - k) \nr
+  &amp;= \frac{n}{3}(n+1)(2n+1) - \frac{n}{2}(n+1) \nr
+  &amp;= \frac{n}{6}(n+1) \{ 2(2n+1) - 3 \} \nr
+  &amp;= \frac{n}{6}(n+1)(4n-1)
+\end{align*}</div><h2 class="tex-number">480 (3)</h2><div class="tex-math">\begin{align*}
+(\text{与式}) &amp;= \sum_{k=1}^{n} (2k)^2 \nr
+  &amp;= \sum_{k=1}^{n} 4k^2 \nr
+  &amp;= \frac{2}{3} n(n+1)(2n+1)
+\end{align*}</div><h2 class="tex-number">481 (1)</h2><div class="tex-math">\begin{align*}
+a_1 = 1, \quad a_{n+1} = 2a_n + 3
+\end{align*}</div><h2 class="tex-number">481 (2)</h2><div class="tex-math">\begin{align*}
+a_1 = 3, \quad a_{n+1} = -2a_n + 1
+\end{align*}</div><h2 class="tex-number">481 (3)</h2><div class="tex-math">\begin{align*}
+a_1 = 2, \quad a_{n+1} = (a_n - 2)^3
+\end{align*}</div><h2 class="tex-number">481 (4)</h2><div class="tex-math">\begin{align*}
+a_1 = -1, \quad a_{n+1} = (2a_n - 1)^2
+\end{align*}</div><h2 class="tex-number">482 (1)</h2><div class="tex-math">\begin{align*}
+a_1 &amp;= 2 \nr
+  a_2 &amp;= 3 \times 2 - 1 = 5 \nr
+  a_3 &amp;= 3 \times 5 - 1 = 14 \nr
+  a_4 &amp;= 3 \times 14 - 1 = 41 \nr
+  a_5 &amp;= 3 \times 41 - 1 = 122
+\end{align*}</div><h2 class="tex-number">482 (2)</h2><div class="tex-math">\begin{align*}
+b_1 &amp;= 3 \nr
+  b_2 &amp;= 3 + (2 - 1) = 4 \nr
+  b_3 &amp;= 4 + (4 - 1) = 7 \nr
+  b_4 &amp;= 7 + (6 - 1) = 12 \nr
+  b_5 &amp;= 12 + (8 - 1) = 19
+\end{align*}</div><h2 class="tex-number">483 (1)</h2><div class="tex-math">\begin{align*}
+a_{k+1} &amp;= 5a_k + 2
+\end{align*}</div><p class="tex-intertext">\(\alpha = 5\alpha + 2\) より \(\alpha = -\frac{1}{2}\) なので</p><div class="tex-math">\begin{align*}
+a_{k+1} + \frac{1}{2} &amp;= 5 \left( a_k + \frac{1}{2} \right)
+\end{align*}</div><p class="tex-intertext">\(\left\{ a_k + \frac{1}{2} \right\}\) は公比 5 の等比数列なので</p><div class="tex-math">\begin{align*}
+a_k + \frac{1}{2} &amp;= \left( a_1 + \frac{1}{2} \right) \cdot 5^{k-1} \nr
+  a_k &amp;= \frac{1}{2} \cdot 5^{k-1} - \frac{1}{2} \nr
+  &amp;= \frac{1}{2} \left( 5^{k-1} - 1 \right)
+\end{align*}</div><h2 class="tex-number">483 (2)</h2><div class="tex-math">\begin{align*}
+b_{k+1} &amp;= b_k + k
+\end{align*}</div><p class="tex-intertext">i) \(k \geqq 2\) のとき</p><div class="tex-math">\begin{align*}
+b_k &amp;= b_1 + \sum_{i=1}^{k-1} i \nr
+  &amp;= 3 + \frac{1}{2} k(k-1) \nr
+  &amp;= \frac{1}{2} k^2 - \frac{1}{2} k + 3
+\end{align*}</div><p class="tex-intertext">ii) \(k = 1\) のとき</p><div class="tex-math">\begin{align*}
+b_1 &amp;= 3
+\end{align*}</div><p class="tex-intertext">i), ii) より</p><div class="tex-math">\begin{align*}
+b_k &amp;= \frac{1}{2} k^2 - \frac{1}{2} k + 3
+\end{align*}</div><h2 class="tex-number">484</h2><p class="tex-intertext">[I] \(n = 1\) のとき</p><div class="tex-math">\begin{align*}
+n^2 + 3n &amp;= 4 \quad \text{となり成り立つ}
+\end{align*}</div><p class="tex-intertext">[II] \(n = k\) (\(k\)：自然数) のとき成り立つと仮定する</p><div class="tex-math">\begin{align*}
+k^2 + 3k &amp;= 2l \quad (l\text{：整数}) \quad \cdots (*)
+\end{align*}</div><p class="tex-intertext">\(n = k + 1\) のときを考える</p><div class="tex-math">\begin{align*}
+&amp;(k+1)^2 + 3(k+1) \nr
+  &amp;= k^2 + 5k + 4 \nr
+  &amp;= (2l - 3k) + 5k + 4 \quad (\because (*)) \nr
+  &amp;= 2l + 2k + 4 \nr
+  &amp;= 2(l + k + 2)
+\end{align*}</div><p class="tex-intertext">より \(n = k + 1\) のときも成り立つ．</p><p class="tex-intertext">[I], [II] より，すべての自然数 \(n\) に対し成り立つ．</p><h2 class="tex-number">485</h2><p class="tex-intertext">[I] \(n = 1\) のとき成り立つ．</p><p class="tex-intertext">[II] \(n = k\) (\(k\)：自然数) のとき成り立つと仮定する</p><div class="tex-math">\begin{align*}
+a_k &amp;= \frac{1}{2k - 1} \quad \cdots (*)
+\end{align*}</div><p class="tex-intertext">漸化式より</p><div class="tex-math">\begin{align*}
+a_{k+1} &amp;= \frac{a_k}{2a_k + 1} \nr
+  &amp;= \frac{\frac{1}{2k-1}}{\frac{2}{2k-1} + 1} \quad (\because (*)) \nr
+  &amp;= \frac{1}{2 + 2k - 1} \nr
+  &amp;= \frac{1}{2(k+1) - 1}
+\end{align*}</div><p class="tex-intertext">より \(n = k + 1\) のときも成り立つ．</p><p class="tex-intertext">[I], [II] より，すべての自然数 \(n\) に対し \(a_n = \frac{1}{2n-1}\)</p><hr class="tex-pagebreak"><div class="tex-heading"><strong>CHECK</strong></div><h2 class="tex-number">486 (1)</h2><div class="tex-math">\begin{align*}
+a_n &amp;= \frac{n}{2n - 1} \nr
+  a_1 &amp;= 1 \nr
+  a_2 &amp;= \frac{2}{3} \nr
+  a_3 &amp;= \frac{3}{5} \nr
+  a_4 &amp;= \frac{4}{7} \nr
+  a_5 &amp;= \frac{5}{9}
+\end{align*}</div><h2 class="tex-number">486 (2)</h2><div class="tex-math">\begin{align*}
+b_n &amp;= 1 - 2^n \nr
+  b_1 &amp;= 1 - 2 = -1 \nr
+  b_2 &amp;= 1 - 4 = -3 \nr
+  b_3 &amp;= 1 - 8 = -7 \nr
+  b_4 &amp;= 1 - 16 = -15 \nr
+  b_5 &amp;= 1 - 32 = -31
+\end{align*}</div><h2 class="tex-number">487 (1)</h2><p class="tex-intertext">公差は</p><div class="tex-math">\begin{align*}
+\frac{-70 - (-82)}{3} &amp;= 4 \nr
+  a_n &amp;= 4n - 86
+\end{align*}</div><h2 class="tex-number">487 (2)</h2><div class="tex-math">\begin{align*}
+4n - 86 &amp;&gt; 0 \nr
+  n &amp;&gt; 21.5 \nr
+  n &amp;\geqq 22 \quad \text{第 22 項}
+\end{align*}</div><h2 class="tex-number">487 (3)</h2><div class="tex-math">\begin{align*}
+\sum_{k=1}^{n} a_k &amp;= \sum_{k=1}^{n} (4k - 86) \nr
+  &amp;= 2n(n+1) - 86n \nr
+  &amp;= 2n \{ (n+1) - 43 \} \nr
+  &amp;= 2n(n - 42) &gt; 0
+\end{align*}</div><p class="tex-intertext">より \(n &lt; 0, \ 42 &lt; n\) なので</p><div class="tex-math">\begin{align*}
+&amp; \text{第 43 項}
+\end{align*}</div><h2 class="tex-number">488 (1)</h2><div class="tex-math">\begin{align*}
+r^3 &amp;= \frac{54}{2} \nr
+  r &amp;= 3 \nr
+  \therefore \ &amp;2, \ 6, \ 18, \ 54, \ 162
+\end{align*}</div><h2 class="tex-number">488 (2)</h2><div class="tex-math">\begin{align*}
+r^2 &amp;= \frac{\frac{3}{4}}{3} \nr
+  &amp;= \frac{1}{4} \nr
+  r &amp;= \pm \frac{1}{2} \nr
+  \therefore \ &amp;\pm 6, \ 3, \ \pm \frac{3}{2}, \ \frac{3}{4}, \ \pm \frac{3}{8} \quad (\text{複号同順})
+\end{align*}</div><h2 class="tex-number">489 (1)</h2><p class="tex-intertext">公比 \(r = -3\) より</p><div class="tex-math">\begin{align*}
+a_n &amp;= 2 \cdot (-3)^{n-1}
+\end{align*}</div><h2 class="tex-number">489 (2)</h2><div class="tex-math">\begin{align*}
+-4374 &amp;= 2 \cdot (-3)^{n-1} \nr
+  -2187 &amp;= (-3)^{n-1} \nr
+  (-3)^{n-1} &amp;= -3^7 = (-3)^7 \nr
+  n - 1 &amp;= 7 \nr
+  n &amp;= 8 \quad \text{第 8 項}
+\end{align*}</div><h2 class="tex-number">489 (3)</h2><div class="tex-math">\begin{align*}
+\sum_{k=1}^{8} 2 \cdot (-3)^{k-1} &amp;= 2 \cdot \frac{1 - (-3)^8}{1 - (-3)} \nr
+  &amp;= \frac{1}{2} (1 - 6561) \nr
+  &amp;= -3280
+\end{align*}</div><h2 class="tex-number">490 (1)</h2><div class="tex-math">\begin{align*}
+\sum_{k=1}^{4} (k^2 - 2k + 1) &amp;= \sum_{k=1}^{4} (k - 1)^2 \nr
+  &amp;= 0 + 1 + 4 + 9 \nr
+  &amp;= 14
+\end{align*}</div><h2 class="tex-number">490 (2)</h2><div class="tex-math">\begin{align*}
+\sum_{k=1}^{6} (-2)^{k-1} &amp;= 1 - 2 + 4 - 8 + 16 - 32 \nr
+  &amp;= \frac{1 - (-2)^6}{1 - (-2)} \nr
+  &amp;= \frac{1}{3} (1 - 64) \nr
+  &amp;= -21
+\end{align*}</div><h2 class="tex-number">491</h2><div class="tex-math">\begin{align*}
+&amp;\sum_{k=1}^{n} (2k - 1)(k + 1) \nr
+  &amp;= \sum_{k=1}^{n} (2k^2 + k - 1) \nr
+  &amp;= \frac{n}{3}(n+1)(2n+1) + \frac{n}{2}(n+1) - n \nr
+  &amp;= \frac{n}{6} \{ 2(n+1)(2n+1) + 3(n+1) - 6 \} \nr
+  &amp;= \frac{n}{6} \{ 2(2n^2 + 3n + 1) + 3n - 3 \} \nr
+  &amp;= \frac{n}{6} (4n^2 + 9n - 1)
+\end{align*}</div><h2 class="tex-number">492</h2><div class="tex-math">\begin{align*}
+a_1 = -2, \quad a_{n+1} = (-2a_n + 1)^2
+\end{align*}</div><h2 class="tex-number">493</h2><p class="tex-intertext">\(a_{n+1} = n a_n + 1\) より</p><div class="tex-math">\begin{align*}
+a_1 &amp;= 2 \nr
+  a_2 &amp;= a_1 + 1 = 3 \nr
+  a_3 &amp;= 2 \cdot a_2 + 1 = 7 \nr
+  a_4 &amp;= 3 \cdot a_3 + 1 = 22 \nr
+  a_5 &amp;= 4 \cdot a_4 + 1 = 89
+\end{align*}</div><h2 class="tex-number">494</h2><p class="tex-intertext">i) \(n = 1\) のとき</p><div class="tex-math">\begin{align*}
+b_1 &amp;= 3
+\end{align*}</div><p class="tex-intertext">ii) \(n \geqq 2\) のとき</p><div class="tex-math">\begin{align*}
+b_n &amp;= b_1 + \sum_{k=1}^{n-1} 2^k \nr
+  &amp;= 3 + 2 \cdot \sum_{k=1}^{n-1} 2^{k-1} \nr
+  &amp;= 3 + 2 \cdot \frac{2^{n-1} - 1}{2 - 1} \nr
+  &amp;= 3 + 2^n - 2 \nr
+  &amp;= 2^n + 1
+\end{align*}</div><p class="tex-intertext">i), ii) より，すべての自然数 \(n\) に対し \(b_n = 2^n + 1\)</p><h2 class="tex-number">495</h2><p class="tex-intertext">[I] \(n = 1\) のとき</p><div class="tex-math">\begin{align*}
+4^1 - 1 &amp;= 3 \quad \text{となり成り立つ}
+\end{align*}</div><p class="tex-intertext">[II] \(n = k\) (\(k\)：自然数) のとき成り立つと仮定する</p><div class="tex-math">\begin{align*}
+4^k - 1 &amp;= 3m \quad (m\text{：整数})
+\end{align*}</div><p class="tex-intertext">\(n = k + 1\) のときを考える</p><div class="tex-math">\begin{align*}
+4^{k+1} - 1 &amp;= 4 \cdot 4^k - 1 \nr
+  &amp;= 4(3m + 1) - 1 \nr
+  &amp;= 4 \cdot 3m + 3 \nr
+  &amp;= 3(4m + 1)
+\end{align*}</div><p class="tex-intertext">より 3 の倍数である．</p><p class="tex-intertext">[I], [II] より，すべての自然数 \(n\) について成り立つ．</p><h2 class="tex-number">496</h2><p class="tex-intertext">[I] \(n = 1\) のとき成り立つ．</p><p class="tex-intertext">[II] \(n = k\) (\(k\)：自然数) のとき成り立つと仮定する</p><div class="tex-math">\begin{align*}
+a_k &amp;= \frac{3}{2^{k+1} - 3} \quad \cdots (*)
+\end{align*}</div><p class="tex-intertext">漸化式より</p><div class="tex-math">\begin{align*}
+a_{k+1} &amp;= \frac{a_k}{a_k + 2} \nr
+  &amp;= \frac{\frac{3}{2^{k+1} - 3}}{\frac{3}{2^{k+1} - 3} + 2} \quad (\because (*)) \nr
+  &amp;= \frac{3}{3 + 2(2^{k+1} - 3)} \nr
+  &amp;= \frac{3}{2^{(k+1)+1} - 3}
+\end{align*}</div><p class="tex-intertext">より \(n = k + 1\) のときも成り立つ．</p><p class="tex-intertext">[I], [II] より，すべての自然数 \(n\) について成り立つ．</p><hr class="tex-pagebreak"><div class="tex-heading"><strong>STEP UP</strong></div><h2 class="tex-number">497 (1)</h2><div class="tex-math">\begin{align*}
+a_n &amp;= a \cdot r^{n-1} \nr
+  S_n &amp;= a \cdot \frac{r^n - 1}{r - 1}
+\end{align*}</div><p class="tex-intertext">\(S_{10} = -31 S_5\) より</p><div class="tex-math">\begin{align*}
+a \cdot \frac{r^{10} - 1}{r - 1} &amp;= -31 \cdot a \cdot \frac{r^5 - 1}{r - 1} \nr
+  (r^5 + 1)(r^5 - 1) &amp;= -31 (r^5 - 1) \nr
+  r^5 + 1 &amp;= -31 \quad (\because r \neq 1) \nr
+  r^5 &amp;= -32 \nr
+  r &amp;= -2
+\end{align*}</div><h2 class="tex-number">497 (2)</h2><p class="tex-intertext">項数を \(n\) とすると</p><div class="tex-math">\begin{align*}
+3 \cdot r^{n-1} &amp;= 768 \nr
+  3 \cdot \frac{r^n - 1}{r - 1} &amp;= 513
+\end{align*}</div><p class="tex-intertext">より</p><div class="tex-math">\begin{align*}
+r^{n-1} &amp;= 256 \quad \cdots \text{①} \nr
+  r^n - 1 &amp;= 171 (r - 1) \quad \cdots \text{②}
+\end{align*}</div><p class="tex-intertext">①を②に代入して</p><div class="tex-math">\begin{align*}
+256 r - 1 &amp;= 171 r - 171 \nr
+  85 r &amp;= -170 \nr
+  r &amp;= -2
+\end{align*}</div><p class="tex-intertext">①より</p><div class="tex-math">\begin{align*}
+(-2)^{n-1} &amp;= 256 = (-2)^8 \nr
+  n &amp;= 9
+\end{align*}</div><p class="tex-intertext">よって，公比 \(-2\)，項数 \(9\)</p><h2 class="tex-number">498 (1)</h2><div class="tex-math">\begin{align*}
+a_n &amp;= n^2 + n \nr
+  a_{2k} &amp;= (2k)^2 + 2k \nr
+  &amp;= 4k^2 + 2k
+\end{align*}</div><h2 class="tex-number">498 (2)</h2><div class="tex-math">\begin{align*}
+\sum_{k=1}^{n} a_{2k} &amp;= \sum_{k=1}^{n} (4k^2 + 2k) \nr
+  &amp;= \frac{2}{3} n(n+1)(2n+1) + n(n+1) \nr
+  &amp;= \frac{n}{3}(n+1) \{ 2(2n+1) + 3 \} \nr
+  &amp;= \frac{n}{3}(n+1)(4n+5)
+\end{align*}</div><h2 class="tex-number">499</h2><div class="tex-math">\begin{align*}
+&amp;\sum_{k=1}^{n} \frac{1}{k(k+2)} \nr
+  &amp;= \sum_{k=1}^{n} \frac{1}{2} \left( \frac{1}{k} - \frac{1}{k+2} \right) \nr
+  &amp;= \frac{1}{2} \left\{ \left( 1 - \frac{1}{3} \right) + \left( \frac{1}{2} - \frac{1}{4} \right) \right. \nr
+  &amp;\quad + \left( \frac{1}{3} - \frac{1}{5} \right) + \cdots \nr
+  &amp;\quad + \left( \frac{1}{n-1} - \frac{1}{n+1} \right) \nr
+  &amp;\quad \left. + \left( \frac{1}{n} - \frac{1}{n+2} \right) \right\} \nr
+  &amp;= \frac{1}{2} \left( 1 + \frac{1}{2} - \frac{1}{n+1} - \frac{1}{n+2} \right) \nr
+  &amp;= \frac{1}{2} \cdot \frac{1}{2(n+1)(n+2)} \nr
+  &amp;\quad \cdot \{ 3(n+1)(n+2) - 2(n+2) - 2(n+1) \} \nr
+  &amp;= \frac{1}{4(n+1)(n+2)} (3n^2 + 9n + 6 - 4n - 6) \nr
+  &amp;= \frac{1}{4(n+1)(n+2)} (3n^2 + 5n) \nr
+  &amp;= \frac{n(3n+5)}{4(n+1)(n+2)}
+\end{align*}</div><h2 class="tex-number">500</h2><div class="tex-math">\begin{align*}
+&amp;\sum_{k=1}^{n} \frac{k}{(k+1)!} \nr
+  &amp;= \sum_{k=1}^{n} \left( \frac{1}{k!} - \frac{1}{(k+1)!} \right) \nr
+  &amp;= \left( 1 - \frac{1}{2!} \right) + \left( \frac{1}{2!} - \frac{1}{3!} \right) + \cdots \nr
+  &amp;\quad + \left( \frac{1}{n!} - \frac{1}{(n+1)!} \right) \nr
+  &amp;= 1 - \frac{1}{(n+1)!}
+\end{align*}</div><h2 class="tex-number">501 (1)</h2><div class="tex-math">\begin{align*}
+(\text{左辺}) &amp;= \frac{1}{\sqrt{k+1} + \sqrt{k}} \times \frac{\sqrt{k+1} - \sqrt{k}}{\sqrt{k+1} - \sqrt{k}} \nr
+  &amp;= \frac{\sqrt{k+1} - \sqrt{k}}{k + 1 - k} \nr
+  &amp;= \sqrt{k+1} - \sqrt{k} \nr
+  &amp;= (\text{右辺})
+\end{align*}</div><h2 class="tex-number">501 (2)</h2><div class="tex-math">\begin{align*}
+&amp;\sum_{k=1}^{n} \frac{1}{\sqrt{k+1} + \sqrt{k}} \nr
+  &amp;= \sum_{k=1}^{n} \left( \sqrt{k+1} - \sqrt{k} \right) \nr
+  &amp;= (\sqrt{2} - 1) + (\sqrt{3} - \sqrt{2}) + \cdots \nr
+  &amp;\quad + (\sqrt{n+1} - \sqrt{n}) \nr
+  &amp;= \sqrt{n+1} - 1
+\end{align*}</div><h2 class="tex-number">502</h2><div class="tex-math">\begin{align*}
+S_n &amp;= 1 \cdot 1 + 3 \cdot 2 + 5 \cdot 2^2 + \cdots \ret + (2n-1) \cdot 2^{n-1} \nr
+  2S_n &amp;= 1 \cdot 2 + 3 \cdot 2^2 + \cdots + (2n-3) \cdot 2^{n-1} \ret + (2n-1) \cdot 2^n
+\end{align*}</div><p class="tex-intertext">辺々引くと</p><div class="tex-math">\begin{align*}
+-S_n &amp;= 1 + 2 \cdot 2 + 2 \cdot 2^2 + \cdots + 2 \cdot 2^{n-1} \ret - (2n-1) \cdot 2^n \nr
+  -S_n &amp;= 1 + 4 \cdot \frac{2^{n-1} - 1}{2 - 1} \ret - (2n-1) \cdot 2^n \nr
+  S_n &amp;= -1 - 2^{n+1} + 4 + (2n-1) \cdot 2^n \nr
+  &amp;= (2n - 3) \cdot 2^n + 3
+\end{align*}</div><h2 class="tex-number">503 (1)</h2><div class="tex-math">\begin{align*}
+a_{n+1} &amp;= 2a_n + 1
+\end{align*}</div><p class="tex-intertext">\(\alpha = 2\alpha + 1\) より \(\alpha = -1\) なので</p><div class="tex-math">\begin{align*}
+a_{n+1} + 1 &amp;= 2 (a_n + 1)
+\end{align*}</div><p class="tex-intertext">\(\{ a_n + 1 \}\) は公比 2 の等比数列なので</p><div class="tex-math">\begin{align*}
+a_n + 1 &amp;= (a_1 + 1) \cdot 2^{n-1} \nr
+  a_n &amp;= 2 \cdot 2^{n-1} - 1 \nr
+  &amp;= 2^n - 1
+\end{align*}</div><h2 class="tex-number">503 (2)</h2><div class="tex-math">\begin{align*}
+a_{n+1} &amp;= 3a_n - 2
+\end{align*}</div><p class="tex-intertext">\(\alpha = 3\alpha - 2\) より \(\alpha = 1\) なので</p><div class="tex-math">\begin{align*}
+a_{n+1} - 1 &amp;= 3 (a_n - 1)
+\end{align*}</div><p class="tex-intertext">\(\{ a_n - 1 \}\) は公比 3 の等比数列なので</p><div class="tex-math">\begin{align*}
+a_n - 1 &amp;= (a_1 - 1) \cdot 3^{n-1} \nr
+  a_n &amp;= 3^{n-1} + 1
+\end{align*}</div><h2 class="tex-number">503 (3)</h2><div class="tex-math">\begin{align*}
+a_{n+1} &amp;= -2a_n + 1
+\end{align*}</div><p class="tex-intertext">\(\alpha = -2\alpha + 1\) より \(\alpha = \frac{1}{3}\) なので</p><div class="tex-math">\begin{align*}
+a_{n+1} - \frac{1}{3} &amp;= -2 \left( a_n - \frac{1}{3} \right)
+\end{align*}</div><p class="tex-intertext">\(\left\{ a_n - \frac{1}{3} \right\}\) は公比 \(-2\) の等比数列なので</p><div class="tex-math">\begin{align*}
+a_n - \frac{1}{3} &amp;= \left( a_1 - \frac{1}{3} \right) \cdot (-2)^{n-1} \nr
+  a_n &amp;= \frac{5}{3} \cdot (-2)^{n-1} + \frac{1}{3}
+\end{align*}</div><h2 class="tex-number">504</h2><p class="tex-intertext">[I] \(n = 1\) のとき</p><div class="tex-math">\begin{align*}
+(\text{左辺}) &amp;= x &gt; 2 \nr
+  (\text{右辺}) &amp;= 2
+\end{align*}</div><p class="tex-intertext">より成り立つ．</p><p class="tex-intertext">[II] \(n = k\) (\(k\)：自然数) のとき成り立つと仮定する</p><div class="tex-math">\begin{align*}
+x^k &amp;&gt; 2^k \quad \cdots (*)
+\end{align*}</div><p class="tex-intertext">\(n = k + 1\) のときを考える</p><div class="tex-math">\begin{align*}
+&amp;(\text{左辺}) - (\text{右辺}) \nr
+  &amp;= x^{k+1} - 2^{k+1} \nr
+  &amp;= x \cdot x^k - 2^{k+1} \nr
+  &amp;&gt; x \cdot 2^k - 2 \cdot 2^k \quad (\because (*)) \nr
+  &amp;= (x - 2) \cdot 2^k \nr
+  &amp;&gt; 0 \quad (\because x &gt; 2)
+\end{align*}</div><p class="tex-intertext">より \(n = k + 1\) のときも成り立つ．</p><p class="tex-intertext">[I], [II] より，すべての自然数 \(n\) について成り立つ．</p><h2 class="tex-number">505 (1)</h2><p class="tex-intertext">[I] \(n = 5\) のとき</p><div class="tex-math">\begin{align*}
+(\text{左辺}) &amp;= 2^5 = 32 \nr
+  (\text{右辺}) &amp;= 5^2 = 25
+\end{align*}</div><p class="tex-intertext">より成り立つ．</p><p class="tex-intertext">[II] \(n = k\) (\(k \geqq 5\)) のとき成り立つと仮定する</p><div class="tex-math">\begin{align*}
+2^k &amp;&gt; k^2 \quad \cdots (*)
+\end{align*}</div><p class="tex-intertext">\(n = k + 1\) のときを考える</p><div class="tex-math">\begin{align*}
+&amp;(\text{左辺}) - (\text{右辺}) \nr
+  &amp;= 2^{k+1} - (k+1)^2 \nr
+  &amp;= 2 \cdot 2^k - (k+1)^2 \nr
+  &amp;&gt; 2 k^2 - (k^2 + 2k + 1) \quad (\because (*)) \nr
+  &amp;= k^2 - 2k - 1 \nr
+  &amp;= (k - 1)^2 - 2 \nr
+  &amp;&gt; 0 \quad (\because k \geqq 5)
+\end{align*}</div><p class="tex-intertext">より \(n = k + 1\) のときも成り立つ．</p><p class="tex-intertext">[I], [II] より，5 以上の自然数 \(n\) について成り立つ．</p><h2 class="tex-number">505 (2)</h2><p class="tex-intertext">[I] \(n = 2\) のとき</p><div class="tex-math">\begin{align*}
+(\text{左辺}) &amp;= \frac{1}{4} \nr
+  (\text{右辺}) &amp;= \frac{1}{2}
+\end{align*}</div><p class="tex-intertext">より成り立つ．</p><p class="tex-intertext">[II] \(n = k\) (\(k \geqq 2\)) のとき成り立つと仮定する</p><div class="tex-math">\begin{align*}
+&amp;\frac{1}{2^2} + \frac{1}{3^2} + \cdots + \frac{1}{k^2} &lt; \frac{k-1}{k} \quad \cdots (*)
+\end{align*}</div><p class="tex-intertext">\(n = k + 1\) のときを考える</p><div class="tex-math">\begin{align*}
+&amp;(\text{右辺}) - (\text{左辺}) \nr
+  &amp;= \frac{k}{k+1} - \left( \frac{1}{2^2} + \frac{1}{3^2} + \cdots \right. \nr
+  &amp;\quad \left. + \frac{1}{k^2} + \frac{1}{(k+1)^2} \right) \nr
+  &amp;&gt; \frac{k}{k+1} - \frac{k-1}{k} - \frac{1}{(k+1)^2} \ret (\because (*)) \nr
+  &amp;= \frac{1}{k(k+1)^2} \{ k^2(k+1) \ret - (k-1)(k+1)^2 - k \} \nr
+  &amp;= \frac{1}{k(k+1)^2} \{ k^3 + k^2 \ret - (k^2 - 1)(k+1) - k \} \nr
+  &amp;= \frac{1}{k(k+1)^2} \{ k^3 + k^2 \ret - (k^3 + k^2 - k - 1) - k \} \nr
+  &amp;= \frac{1}{k(k+1)^2} \nr
+  &amp;&gt; 0
+\end{align*}</div><p class="tex-intertext">より \(n = k + 1\) のときも成り立つ．</p><p class="tex-intertext">[I], [II] より，2 以上の自然数 \(n\) について成り立つ．</p><h2 class="tex-number">506</h2><p class="tex-intertext">[I] \(n = 1\) のとき</p><div class="tex-math">\begin{align*}
+(\text{左辺}) &amp;= 1^2 + 2 \cdot 1^3 + 5 \cdot 1^4 = 8 \nr
+  (\text{右辺}) &amp;= 1 \cdot 2^3 = 8
+\end{align*}</div><p class="tex-intertext">より成り立つ．</p><p class="tex-intertext">[II] \(n = j\) (\(j\)：自然数) のとき成り立つと仮定する</p><div class="tex-math">\begin{align*}
+&amp;\sum_{k=1}^{j} k^2 + 2 \sum_{k=1}^{j} k^3 + 5 \sum_{k=1}^{j} k^4 \nr
+  &amp;= j^2 (j+1)^3 \quad \cdots (*)
+\end{align*}</div><p class="tex-intertext">\(n = j + 1\) のときを考える</p><div class="tex-math">\begin{align*}
+&amp;(\text{左辺}) \nr
+  &amp;= \sum_{k=1}^{j+1} k^2 + 2 \sum_{k=1}^{j+1} k^3 + 5 \sum_{k=1}^{j+1} k^4 \nr
+  &amp;= \sum_{k=1}^{j} k^2 + 2 \sum_{k=1}^{j} k^3 + 5 \sum_{k=1}^{j} k^4 \ret + (j+1)^2 + 2(j+1)^3 + 5(j+1)^4 \nr
+  &amp;= j^2 (j+1)^3 \quad (\because (*)) \ret + (j+1)^2 \{ 1 + 2(j+1) \ret + 5(j+1)^2 \} \nr
+  &amp;= (j+1)^2 \{ j^2(j+1) + 1 + 2j + 2 \ret + 5(j^2 + 2j + 1) \} \nr
+  &amp;= (j+1)^2 (j^3 + 6j^2 + 12j + 8) \nr
+  &amp;= (j+1)^2 (j+2)^3 \nr
+  &amp;= (j+1)^2 \{ (j+1) + 1 \}^3 \nr
+  &amp;= (\text{右辺})
+\end{align*}</div><p class="tex-intertext">より \(n = j + 1\) のときも成り立つ．</p><p class="tex-intertext">[I], [II] より，すべての自然数 \(n\) について成り立つ．</p><hr class="tex-pagebreak"><div class="tex-heading"><strong>PLUS</strong></div><h2 class="tex-number">507</h2><div class="tex-math">\begin{align*}
+\frac{8!}{4! \, 2! \, 2!} \cdot x^4 y^2 z^2 &amp;= \frac{8 \cdot 7 \cdot 6 \cdot 5}{2 \cdot 2} x^4 y^2 z^2 \nr
+  &amp;= 420 x^4 y^2 z^2
+\end{align*}</div><p class="tex-intertext">よって係数は</p><div class="tex-math">\begin{align*}
+&amp;420
+\end{align*}</div><h2 class="tex-number">508</h2><div class="tex-math">\begin{align*}
+\frac{6!}{2! \, 3! \, 1!} \cdot x^2 \cdot y^3 \cdot 2^1 &amp;= \frac{6 \cdot 5 \cdot 4}{2} \cdot 2 \cdot x^2 y^3 \nr
+  &amp;= 120 x^2 y^3
+\end{align*}</div><p class="tex-intertext">よって係数は</p><div class="tex-math">\begin{align*}
+&amp;120
+\end{align*}</div><h2 class="tex-number">509 (1)</h2><p class="tex-intertext">i) \(n = 1\) のとき</p><div class="tex-math">\begin{align*}
+a_1 &amp;= 7
+\end{align*}</div><p class="tex-intertext">ii) \(n \geqq 2\) のとき</p><div class="tex-math">\begin{align*}
+a_n &amp;= a_1 + \sum_{k=1}^{n-1} (4k + 1) \nr
+  &amp;= 7 + 2n(n-1) + (n-1) \nr
+  &amp;= 2n^2 - n + 6
+\end{align*}</div><p class="tex-intertext">i), ii) より，すべての自然数 \(n\) に対し \(a_n = 2n^2 - n + 6\)</p><h2 class="tex-number">509 (2)</h2><p class="tex-intertext">i) \(n = 1\) のとき</p><div class="tex-math">\begin{align*}
+a_1 &amp;= 0
+\end{align*}</div><p class="tex-intertext">ii) \(n \geqq 2\) のとき</p><div class="tex-math">\begin{align*}
+a_n &amp;= a_1 + \sum_{k=1}^{n-1} k^2 \nr
+  &amp;= 0 + \frac{n}{6}(n-1)(2n-1) \nr
+  &amp;= \frac{n}{6}(n-1)(2n-1)
+\end{align*}</div><p class="tex-intertext">i), ii) より，すべての自然数 \(n\) に対し \(a_n = \frac{n}{6}(n-1)(2n-1)\)</p><h2 class="tex-number">509 (3)</h2><p class="tex-intertext">i) \(n = 1\) のとき</p><div class="tex-math">\begin{align*}
+a_1 &amp;= 1
+\end{align*}</div><p class="tex-intertext">ii) \(n \geqq 2\) のとき</p><div class="tex-math">\begin{align*}
+a_n &amp;= a_1 + \sum_{k=1}^{n-1} \frac{1}{k(k+1)} \nr
+  &amp;= 1 + \sum_{k=1}^{n-1} \left( \frac{1}{k} - \frac{1}{k+1} \right) \nr
+  &amp;= 1 + \left\{ \left( \frac{1}{1} - \frac{1}{2} \right) + \left( \frac{1}{2} - \frac{1}{3} \right) + \cdots \right. \nr
+  &amp;\quad \left. + \left( \frac{1}{n-1} - \frac{1}{n} \right) \right\} \nr
+  &amp;= 1 + 1 - \frac{1}{n} \nr
+  &amp;= 2 - \frac{1}{n}
+\end{align*}</div><p class="tex-intertext">i), ii) より，すべての自然数 \(n\) に対し \(a_n = 2 - \frac{1}{n}\)</p><h2 class="tex-number">510</h2><p class="tex-intertext">もとの数列を \(\{ a_n \}\)，階差数列を \(\{ b_n \}\) とする．</p><div class="tex-math">\begin{align*}
+\{ a_n \} &amp;: 1, \ 3, \ 7, \ 13, \ 21 \nr
+  \{ b_n \} &amp;: 2, \ 4, \ 6, \ 8 \nr
+  b_n &amp;= 2n
+\end{align*}</div><p class="tex-intertext">i) \(n = 1\) のとき</p><div class="tex-math">\begin{align*}
+a_1 &amp;= 1
+\end{align*}</div><p class="tex-intertext">ii) \(n \geqq 2\) のとき</p><div class="tex-math">\begin{align*}
+a_n &amp;= a_1 + \sum_{k=1}^{n-1} 2k \nr
+  &amp;= 1 + n(n-1) \nr
+  &amp;= n^2 - n + 1
+\end{align*}</div><p class="tex-intertext">i), ii) より，すべての自然数 \(n\) に対し \(a_n = n^2 - n + 1\)</p>
+                    </div>
+                    <p class="tex-page__note">
+                        ブラウザ上での描画のため、PDF版とは体裁が異なる場合があります。<br>
+                        ここに記す解法が最適なものとは限りません。途中式の丸写しはあなたのためになりません。学習の参考程度にご活用ください。<br>
+                        誤字・誤値等にお気づきの際は<a href="../../contact.html">連絡先</a>までご連絡ください。
+                    </p>
+                </article>
+            </div>
+        </main>
+    </div><!-- /#wrapper -->
+    <script>window.__TEX_MACROS = {"Re":"\\operatorname{Re}","Im":"\\operatorname{Im}","proof":"\\textbf{証明}　","qed":"{\\rule{0.5zw}{1zh}}","E":"\\mathrm{e}","D":"\\mathrm {d}","I":"\\mathrm {i}","LHS":"(\\mathrm{LHS})","RHS":"(\\mathrm{RHS})","hc":"\\mathrm{h.c.}","cc":"\\mathrm{c.c.}","ret":"\\notag\\\\&\\qquad","nr":"\\notag\\\\","Arg":"\\operatorname{Arg}","for":["\\quad\\mathrm{for\\ \\ }#1",1],"sgn":"\\operatorname{sgn}","Tr":"\\operatorname{Tr}","AAA":"\\mathaccent 23\\mathrm{A}","abs":["{\\left\\rvert #1 \\right\\lvert}",1]};</script>
+    <script src="../../js/script.js"></script>
+    <script src="../../js/tex-page.js"></script>
+</body>
+</html>
